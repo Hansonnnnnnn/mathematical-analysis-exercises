@@ -265,7 +265,17 @@ async function toolbox(p) {
   if (!await p.isVisible(tools)) await p.click('#toggle-toolbox');
   await p.fill(field,'Given  and y.');
   await select(p,6);
+  const searchStatus = p.locator(tools + ' .tb-live');
+  await search.fill('integral');
+  const integrals = await p.locator(tools + ' .tb-symbol').count();
+  assert(integrals > 1);
+  assert.equal(await searchStatus.textContent(),integrals + ' matches');
+  await search.fill('nosuchsymbolxyz');
+  assert.equal(await searchStatus.textContent(),'0 matches');
+  await search.fill('');
+  assert.equal(await searchStatus.textContent(),'');
   await search.fill('fraction');
+  assert.equal(await searchStatus.textContent(),'1 match');
   await p.click(symbol('ff'));
   assert.equal(await value(p),'Given $\\frac{}{}$ and y.');
   assert(await p.locator(field).evaluate(e=>e===document.activeElement));

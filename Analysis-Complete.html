@@ -2407,7 +2407,8 @@ const Toolbox=(()=>{
     stylePin(b,item);fragment.append(b);
    }
    grid.append(fragment);scroll.scrollTop=stored;
-   if(term)message.textContent=list.length+' matches';
+   if(term)message.textContent=list.length===1?'1 match':list.length+' matches';
+   else if(!keepScroll)message.textContent='';
    describe(null);
   }
   let category=groups[0];
