@@ -1,0 +1,10 @@
+#search-form{display:flex;align-items:center;gap:8px;margin:20px 0;font:16px/1.5 Arial,sans-serif}
+#search-input{flex:1 1 auto;min-width:0;width:100%}
+#search-form button{flex:none}
+#search-results .note{margin-bottom:8px}
+#search-results .note a{text-decoration:underline}
+@media(max-width:420px){
+ #search-form{gap:6px}
+ #search-form button{padding-inline:8px}
+}
+@media print{#search-form{display:none}}

@@ -79,8 +79,11 @@ async function importData(file){
   }
   const resume=other.session&&other.session.ids.every(n=>byId.has(n));
   if(!confirm('Merge '+fmt(Object.keys(other.flags).length)+' marked problems? Stars are combined. Imported statuses take precedence.'+(resume?' This replaces the current practice set.':'')))return;
+  if(!canSave)throw Error('Storage unavailable');
+  try{localStorage.setItem(KEY,JSON.stringify({format:'analysis-marks-v1',flags:next,session:resume?other.session:session}))}
+  catch{note.textContent='Could not save the import. Existing marks have not changed.';return}
   marks=next;if(resume)session=other.session;
-  saveState();route();
+  route();
   $('import-note').textContent='Backup imported.'+(off?' '+off+' records outside this edition have been kept.':'')+(other.session&&!resume?' The saved set requires the full archive.':'');
  }catch{note.textContent='This is not a valid Analysis backup. Existing marks have not changed.'}
 }
@@ -91,6 +94,7 @@ function resumeLink(){return resumable()?elink(setURL(session.pos),'Resume pract
 function index(){
  const rows=topics.slice(1).map((t,j)=>{const k=j+1;return '<tr><td>0'+k+'</td><td>'+elink(topicURL(k),t)+'</td><td class="num">'+fmt(pages[k].length)+'</td><td class="practice">'+elink(practicePath(k),'Practice','aria-label="Practice '+t+'"')+'</td></tr>'}).join('');
  app.innerHTML='<section class="home"><h1>Mathematical Analysis</h1><div class="actions">'+myLink+elink(practicePath(),'Practice')+resumeLink()+'</div><table><thead><tr><th>No.</th><th>Topic</th><th class="num">Problems</th><th class="practice"></th></tr></thead><tbody>'+rows+'</tbody><tfoot><tr><td></td><td>Total</td><td class="num">'+fmt(catalog.length)+'</td><td class="practice"></td></tr></tfoot></table><p class="note">'+(hasFull?fmt(Object.keys(edited).length)+' edited problems. Other entries may require a source excerpt. Estimated ratings are marked “est.”':'Edited exercises · English editions')+'</p></section>';
+ Search.mount(0,1);
 }
 function table(rows,p,makeLink,back=''){
  if(!rows.length)return '<p class="note">No problems match these filters. Open a problem to mark it.</p>';
@@ -104,6 +108,7 @@ function table(rows,p,makeLink,back=''){
 function list(k,p){
  document.title=topics[k]+' · Mathematical Analysis';
  app.innerHTML=nav(topics[k],myLink)+'<div class="mast"><h1>'+topics[k]+'</h1><div class="actions">'+elink(practicePath(k),'Practice')+resumeLink()+'</div></div>'+table(pages[k],p,n=>topicURL(k,n));
+ Search.mount(k,p);
 }
 function select(name,label,options,selected){
  return '<label>'+label+'<select id="'+name+'">'+options.map((s,i)=>'<option value="'+i+'"'+(i===selected?' selected':'')+'>'+s+'</option>').join('')+'</select></label>';
@@ -114,11 +119,20 @@ const myURL=(p,k,lo,hi,no=1)=>'my/'+p+'/'+slugs[k]+'/'+lo+'/'+hi+'/'+no;
 function my(pool,k,lo,hi,page){
  document.title='My Problems · Mathematical Analysis';
  const total=i=>catalog.reduce((c,r)=>c+!!((marks[r[0]]||0)&poolFlags[i]),0);
- const tabs=pools.slice(1).map((s,i)=>elink(myURL(i+1,k,lo,hi),['☆ ','? ','✓ '][i]+s+' ('+fmt(total(i+1))+')',i+1===pool?'aria-current="page"':'')).join('');
+ const tabs=pools.slice(1).map((s,i)=>elink(myURL(i+1,k,lo,hi),['☆ ','? ','✓ '][i]+s+' ('+fmt(total(i+1))+')',i+1===pool?'aria-current="page"':'')).join('')+elink(myURL(4,k,lo,hi),'My Solutions',pool===4?'aria-current="page"':'');
  const rows=pages[k].filter(r=>((marks[r[0]]||0)&poolFlags[pool])&&((r[6]>=lo&&r[6]<=hi)||(!r[6]&&lo===1&&hi===7)));
  const link=n=>myURL(pool,k,lo,hi,n);
- app.innerHTML=nav('My Problems')+'<div class="mast"><h1>My Problems</h1><div class="actions">'+(pool!==3?elink(practicePath(k,pool,lo,hi),'Practice'):'')+resumeLink()+'</div></div><div class="categories">'+tabs+'</div><div class="filters" id="my-filter">'+select('topic','Topic',topics,k)+bounds(lo,hi)+'</div>'+
- table(rows,page,link,'/'+link(page))+'<div class="data"><p class="note">Marks are saved in this browser. Export a backup before changing files, devices or browsers.</p><div class="actions"><button id="export">Export Data</button><button id="import">Import Data</button><input id="file" type="file" accept=".json,application/json" hidden></div><p id="import-note" class="note" role="status"></p></div>';
+ app.innerHTML=nav('My Problems')+'<div class="mast"><h1>My Problems</h1><div class="actions">'+(pool<3?elink(practicePath(k,pool,lo,hi),'Practice'):'')+resumeLink()+'</div></div><div class="categories">'+tabs+'</div><div class="filters" id="my-filter">'+select('topic','Topic',topics,k)+bounds(lo,hi)+'</div>'+
+ (pool===4?'<section id="written" aria-live="polite">Loading…</section>':table(rows,page,link,'/'+link(page)))+Backup.panel;
+ if(pool===4){
+  const written=$('written');
+  Notebook.problems().then(numbers=>{
+   const ids=new Set(numbers);
+   const matches=pages[k].filter(r=>ids.has(r[0])&&r[6]>=lo&&r[6]<=hi);
+   written.innerHTML=matches.length?table(matches,page,link,'/'+link(page)):'<p class="note">No solutions or drafts match these filters. Open a problem and choose Write Solution.</p>';
+  }).catch(()=>written.textContent='Cannot read solutions in this browser. Check the site storage settings.');
+ }
+ Backup.bind();
  $('my-filter').onchange=e=>{
   const [a,b]=limits(),v=e.target.id==='min'?a:b;
   location.hash=myURL(pool,+$('topic').value,a>b?v:a,a>b?v:b);
@@ -183,7 +197,7 @@ function problem(r,practicing=false,back=''){
  const [n,k,b,c,num,title,d]=r,pg=1+Math.floor(pages[k].indexOf(r)/size);
  active=n;const t=++ticket;
  const context=practicing?session:null;
- const topicLink=elink(topicURL(k,pg),topics[k]),marksLink=back?elink(back,'My Problems'):myLink;
+ const topicLink=elink(topicURL(k,pg),topics[k]),marksLink=back.startsWith('search/')?elink(back,'Search results')+' / '+myLink:back?elink(back,back.startsWith('my/4/')?'My Solutions':'My Problems'):myLink;
  const links=context?[elink(practicePath(context.topic,context.pool,context.lo,context.hi),'Practice'),topicLink,marksLink]:[topicLink,marksLink];
  document.title='Problem '+id(n)+' · '+title;
  const grade=star(d,!edited[n]);
@@ -202,6 +216,7 @@ function problem(r,practicing=false,back=''){
  refreshMarks();
  for(const btn of app.querySelectorAll('[data-mark]'))btn.onclick=()=>toggle(n,+btn.dataset.mark);
  fitMath();
+ Solutions.mount(n,t);
 }
 function showSet(key,p,done){
  if(!resumable()||session.key!==key){
@@ -217,21 +232,37 @@ function showSet(key,p,done){
  problem(byId.get(session.ids[session.pos]),true);
 }
 const num=(s,def,a=1,b=99999)=>{let n=Number(s);return Number.isSafeInteger(n)&&n>=a&&n<=b?n:def};
+/* APP_MODULES */
+let shownHash='',leaving=false;
 function route(){
+ if(leaving)return;
+ if(Solutions.editing()){
+  leaving=true;
+  Solutions.leave().then(ok=>{
+   leaving=false;
+   if(ok)route();
+   else history.replaceState(null,'',shownHash||'#');
+  });
+  return;
+ }
+ Solutions.cleanup();
+ shownHash=location.hash;
  active=0;ticket++;document.title='Mathematical Analysis';
  let [kind,x,y,z,w,v,...other]=location.hash.slice(1).split('/');
  const k=slugs.indexOf(x),p=num(y,1);
- if(kind==='topic'&&k>0)list(k,p);
+ if(kind==='search')Search.route();
+ else if(kind==='topic'&&k>0)list(k,p);
  else if(kind==='problem'&&byId.has(+x)){
-  const back=y==='my'?myURL(num(z,1,1,3),Math.max(slugs.indexOf(w),0),num(v,1,1,7),num(other[0],7,1,7),num(other[1],1)):'';
+  const back=y==='my'?myURL(num(z,1,1,4),Math.max(slugs.indexOf(w),0),num(v,1,1,7),num(other[0],7,1,7),num(other[1],1)):y==='search'?Search.back([y,z,w,v,...other]):'';
   problem(byId.get(+x),false,back);
  }
- else if(kind==='my')my(num(x,1,1,3),Math.max(0,slugs.indexOf(y)),num(z,1,1,7),num(w,7,1,7),num(v,1));
+ else if(kind==='my')my(num(x,1,1,4),Math.max(0,slugs.indexOf(y)),num(z,1,1,7),num(w,7,1,7),num(v,1));
  else if(kind==='practice')practice(Math.max(0,k),num(y,0,0,2),num(z,1,1,7),num(w,7,1,7));
  else if(kind==='set'||kind==='finish')showSet(x,p,kind==='finish');
  else index();
  const msg=document.createElement('div');msg.id='issue';msg.className='notice';msg.setAttribute('role','status');msg.textContent=issue;app.prepend(msg);
  window.scrollTo(0,0);
+ Search.restore();
 }
 window.addEventListener('hashchange',route);
 window.addEventListener('resize',fitMath);

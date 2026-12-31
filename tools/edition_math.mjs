@@ -1,10 +1,26 @@
 import fs from 'node:fs';
 import {pathToFileURL} from 'node:url';
+import {createRequire} from 'node:module';
 import path from 'node:path';
 import os from 'node:os';
 const dir=path.join(os.homedir(),'.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/@oai/artifact-tool/dist/chunks');
-let tex;
-try{tex=await import('katex')}catch{tex=await import(pathToFileURL(path.join(dir,fs.readdirSync(dir).find(f=>/^katex-.*\.mjs$/.test(f)))));}
+let tex,browser;
+try{
+  tex=await import('katex');
+  const dist=path.dirname(createRequire(import.meta.url).resolve('katex'));
+  browser=fs.readFileSync(path.join(dist,'katex.min.js'),'utf8');
+}catch(err){
+  if(!fs.existsSync(dir))throw err;
+  const file=path.join(dir,fs.readdirSync(dir).find(f=>/^katex-.*\.mjs$/.test(f)));
+  tex=await import(pathToFileURL(file));
+  // The fallback build ships the same KaTeX module as a bundled ESM chunk.
+  const js=fs.readFileSync(file,'utf8'), end=js.lastIndexOf('export{');
+  const name=js.slice(end).match(/(\w+) as default/)[1];
+  const body=js.slice(0,end).replace(/^import .*?;\s*const require = .*?;\s*import"[^"]+";/,'');
+  if(end<0||body.includes('import.meta'))throw Error('Install the katex npm package');
+  browser='window.katex=(()=>{'+body+'\nreturn '+name+'})();';
+}
+fs.writeFileSync('cache/katex-browser.js',browser);
 const inp=JSON.parse(fs.readFileSync('cache/edition-formulas.json','utf8'));
 const result={},failed={};
 const escape=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('\n','<br>');

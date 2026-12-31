@@ -1,0 +1,28 @@
+.solutions{margin-top:28px;padding-top:20px;border-top:1px solid #bbb}
+.solutions .actions{gap:10px 14px}
+.solutions .note,.solutions h2,.solutions h3,.solutions a{overflow-wrap:anywhere}
+.solutions .note{margin:10px 0}
+.solutions .note:empty{margin:0}
+.solutions h3{font-weight:normal;font-size:22px;margin:0 0 3px}
+.solutions fieldset{min-width:0;padding:0;margin:0;border:0}
+.solutions textarea,.solutions input[type=text]{width:100%;color:#111;background:white;border:1px solid #999;border-radius:2px;padding:10px;font:16px/1.5 Arial,sans-serif}
+.solutions textarea{display:block;resize:vertical;min-height:175px;font:16px/1.55 Consolas,monospace}
+.solutions .field{display:block;font:15px/1.5 Arial,sans-serif;margin:14px 0 4px}
+.solutions .entry,#editor{border-top:1px solid #ddd;padding:18px 0 4px;margin-top:18px}
+.solutions .answer{white-space:pre-wrap;overflow-wrap:anywhere;margin:1em 0;line-height:1.7;font-size:20px}
+.answer .display,.answer .inline{white-space:normal}
+.answer .invalid{font:16px/1.5 Consolas,monospace;text-decoration:underline dotted;text-underline-offset:3px}
+.solutions .file{min-width:0;margin:12px 0}
+.solutions .file img{max-height:70vh;object-fit:contain;object-position:left;margin:10px 0}
+.solutions .file a{max-width:100%}
+.solutions .file button,.solutions .drafts button,.solutions .entry button{border:0;padding:4px 0;min-height:30px;background:transparent;color:#111;text-decoration:underline;text-underline-offset:4px}
+.solutions .file button:hover,.solutions .drafts button:hover,.solutions .entry button:hover{text-decoration-thickness:2px}
+.solutions .drafts{margin-top:14px}
+#solution-status,#solution-msg{font:15px/1.5 Arial,sans-serif;overflow-wrap:anywhere}
+#solution-msg:empty{display:none}
+#solution-status[data-error]{font-weight:bold}
+#solution-status{display:block;min-height:1.5em;margin:12px 0 4px}
+#solution-attachments:empty{display:none}
+#editor .tools{margin:12px 0}
+@media(max-width:500px){.solutions .actions{gap:10px}.solutions .answer{font-size:18px}}
+@media print{#editor,.solutions .drafts,#solution-msg{display:none}}
