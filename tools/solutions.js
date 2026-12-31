@@ -1,6 +1,5 @@
 const Solutions=(()=>{
  let editor=null,urls=new Set();
- const macros={'\\R':'\\mathbb{R}','\\N':'\\mathbb{N}','\\Z':'\\mathbb{Z}','\\Q':'\\mathbb{Q}','\\C':'\\mathbb{C}'};
  const date=t=>new Date(t).toLocaleString('en-US',{dateStyle:'medium',timeStyle:'short'});
  const bytes=n=>n>=1048576?(n/1048576).toFixed(1)+' MiB':Math.max(1,Math.ceil(n/1024))+' KiB';
  const node=(tag,parent,cls='',text='')=>{
@@ -8,33 +7,6 @@ const Solutions=(()=>{
  };
  function button(parent,cls,text,action){
   const b=node('button',parent,cls,text);b.type='button';b.onclick=action;return b;
- }
- // Only KaTeX output is markup. User text, filenames and parsing errors are text nodes.
- function render(parent,text){
-  parent.replaceChildren();
-  let start=0,i=0,failed=false,count=0;
-  const plain=s=>parent.append(document.createTextNode(s));
-  while(i<text.length){
-   if(text[i]==='\\'&&text[i+1]==='$'){plain(text.slice(start,i)+'$');i+=2;start=i;continue}
-   if(text[i]!=='$'){i++;continue}
-   const display=text[i+1]==='$',sep=display?'$$':'$',begin=i+sep.length;
-   let j=begin;
-   while(j<text.length&&!text.startsWith(sep,j))j+=text[j]==='\\'?2:1;
-   if(j>=text.length){failed=true;break}
-   plain(text.slice(start,i));
-   const raw=text.slice(begin,j);start=j+sep.length;
-   try{
-    if(!raw.trim()||raw.length>8000||++count>400)throw Error();
-    const markup=katex.renderToString(raw,{displayMode:display,output:'mathml',trust:false,strict:'ignore',
-      throwOnError:true,maxSize:20,maxExpand:500,macros:{...macros}});
-    node('span',parent,display?'display':'inline').innerHTML=markup;
-   }catch{
-    failed=true;node('span',parent,'invalid',text.slice(i,start));
-   }
-   i=start;
-  }
-  plain(text.slice(start));
-  if(failed)node('p',parent,'note','Some math could not be rendered. Your original input is preserved.');
  }
  function release(container){
   for(const a of container.querySelectorAll('a[data-local]'))if(urls.delete(a.href))URL.revokeObjectURL(a.href);
@@ -83,7 +55,7 @@ const Solutions=(()=>{
     const el=node('section',historyBox,'entry');
     node('h3',el,'',r.title||'Solution '+(entries.length-i));
     node('div',el,'note',date(r.updated));
-    render(node('div',el,'answer'),r.text);
+    ProofView.history(node('div',el,'answer'),r.text);
     for(const f of r.files)fileView(f,el);
     const controls=node('div',el,'actions');
     button(controls,'edit-solution','Edit',()=>start(r));
@@ -147,17 +119,9 @@ const Solutions=(()=>{
     if(blob&&files.includes(f))blobs.set(f.id,blob);
    }catch{/* Saving will report any missing attachment and preserve the draft. */}
   }));
-  box.innerHTML='<fieldset><legend class="note">Only in this browser. Back up your work in My Problems.</legend>'+
-   '<label class="field" for="solution-title">Title (optional)</label><input id="solution-title" type="text" maxlength="200" autocomplete="off">'+
-   '<label class="field" for="solution-text">Solution</label><textarea rows="9" id="solution-text" maxlength="200000" spellcheck="false" placeholder="Write a proof or paste a screenshot."></textarea>'+
-   '<p class="note">Use $…$ for inline math and $$…$$ for display math. PNG, JPEG, WebP or PDF up to 50 MiB each.</p>'+
-   '<div class="actions tools"><button id="solution-preview" aria-expanded="false" aria-controls="preview-content">Preview</button><button id="attach-files">Attach Files</button>'+
-   '<input id="solution-files" type="file" accept="image/png,image/jpeg,image/webp,application/pdf" multiple hidden></div>'+
-   '<div id="preview-content" class="answer" hidden></div><div id="solution-attachments"></div><p class="note" id="file-note" role="status"></p>'+
-   '<div id="solution-status" role="status"></div><div class="actions"><button class="primary" id="save-solution">Save Solution</button><button id="cancel-solution" title="Close and keep the draft">Cancel</button>'+
-   '<button id="rescue" hidden>Download draft</button><button id="abandon" hidden>Discard unsaved changes</button></div></fieldset>';
+  box.innerHTML=Studio.template(problem);
   const title=$('solution-title'),body=$('solution-text'),fileInput=$('solution-files'),filesBox=$('solution-attachments'),
-   note=$('file-note'),status=$('solution-status'),preview=$('solution-preview'),view=$('preview-content'),
+   note=$('file-note'),status=$('solution-status'),
    fieldset=box.querySelector('fieldset'),rescue=$('rescue'),abandon=$('abandon');
   title.value=record.title;body.value=record.text;
   const snapshot=()=>({...record,files:[...files],title:title.value,text:body.value,updated:Date.now()});
@@ -194,7 +158,7 @@ const Solutions=(()=>{
    closing=(async()=>{
     await reading;
     if(!await save(publish)){fieldset.disabled=false;closing=null;return false}
-    editor=null;
+    desk.destroy();editor=null;
     close((publish?'Solution saved.':persisted?'Draft saved.':'')+(conflict?' A concurrent edit was kept separately.':''));
     return true;
    })();
@@ -224,14 +188,8 @@ const Solutions=(()=>{
     fileWork--;attachments();note.textContent=failures.join(' ');
    });
   }
-  function hidePreview(){
-   view.hidden=true;preview.textContent='Preview';preview.setAttribute('aria-expanded','false');
-  }
-  body.oninput=()=>{hidePreview();changed()};title.oninput=changed;
-  preview.onclick=()=>{
-   if(!view.hidden)return hidePreview();
-   render(view,body.value);view.hidden=false;preview.textContent='Hide Preview';preview.setAttribute('aria-expanded','true');
-  };
+  // The plain textarea is authoritative even if a preview or a helper fails.
+  body.oninput=changed;title.oninput=changed;
   $('attach-files').onclick=()=>fileInput.click();
   fileInput.onchange=()=>{add([...fileInput.files]);fileInput.value=''};
   body.onpaste=e=>{
@@ -253,12 +211,13 @@ const Solutions=(()=>{
   };
   abandon.onclick=async()=>{
    if(!confirm('Discard unsaved changes and keep the last saved version?'))return;
-   fieldset.disabled=true;await reading;clearTimeout(timer);await pending;editor=null;close('Editor closed.');
+   fieldset.disabled=true;await reading;clearTimeout(timer);await pending;desk.destroy();editor=null;close('Editor closed.');
   };
   if(!initial&&!files.length)Notebook.probe().catch(()=>{
    if(body.isConnected&&!version)state('Local storage is unavailable. Download your draft before leaving.',true);
   });
-  attachments();body.focus();
+  attachments();
+  const desk=Studio.mount(box,problem);
   return {dirty,finish,flush:()=>{if(!closing&&dirty())save(false)}};
  }
  window.addEventListener('beforeunload',e=>{

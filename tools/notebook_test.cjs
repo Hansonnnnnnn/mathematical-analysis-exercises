@@ -74,7 +74,6 @@ async function create(p) {
     {name: 'proof.png', mimeType: 'image/png', buffer: png}
   ]);
   await p.waitForFunction(async () => (await Notebook.list(872)).some(r => r.draft && r.files.length === 2 && r.text === document.querySelector('#solution-text').value));
-  await p.click('#solution-preview');
   await p.waitForSelector('#preview-content math');
   assert.equal(await p.locator('#preview-content math').count(), 2);
   await p.click('#save-solution');
@@ -215,8 +214,8 @@ async function failures(context, url) {
   await q.waitForFunction(() => /failed|could not|not saved|unsaved|full/i.test(document.querySelector('#solution-status').textContent));
   assert.equal(await q.inputValue('#solution-text'), text);
   await waitRecords(q, 11, []);
-  await q.click('#solution-preview');
   await q.waitForSelector('#preview-content');
+  await q.locator('#preview-content').filter({hasText:'<img src=x onerror=alert(1)>'}).waitFor();
   assert.equal(await q.locator('#preview-content img, #preview-content a, #preview-content script').count(), 0);
   await q.evaluate(() => { window.simulateFull = false; });
   await q.click('#save-solution');

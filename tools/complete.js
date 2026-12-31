@@ -185,7 +185,7 @@ function practice(k,pool,lo,hi){
  choices();
 }
 function fitMath(){
- const nodes=app.querySelectorAll('article .inline,article .display');
+ const nodes=app.querySelectorAll('article .statement .inline,article .statement .display');
  for(const node of nodes)node.style.fontSize='';
  for(const node of nodes){
   if(node.scrollWidth<=node.clientWidth+1)continue;

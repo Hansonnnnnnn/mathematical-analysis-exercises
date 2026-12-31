@@ -6,7 +6,16 @@
 
 首页搜索全部题目，章节页只搜当前章节。可输入 `#00872`、`Tao 12.1.8`、`Rudin compact` 或 `Heine-Borel`。多个关键词需要同时匹配，范围包括标题、完整题干、作者、书名、章节和原题号。支持部分中文术语和数学符号，不判断公式的代数等价性。个人解答、草稿和附件不会被搜索。
 
-在题目下点 Write Solution，输入文字和用 `$…$` 或 `$$…$$` 包围的 LaTeX 数学公式。Preview 使用随站提供的 KaTeX。也可以粘贴图片或添加 PNG、JPEG、WebP 和 PDF，每份解答最多 100 个附件，单个不超过 50 MiB。仅添加附件也可以保存。请只打开可信的文件。
+### 写证明
+
+在题目下点 **Write Solution**。宽屏显示数学工具箱、输入区和实时预览。窄屏用 **Toolbox** 打开符号面板，手机将预览放在输入区下方。**Focus** 切换专注模式，点题号可以查阅原题。关闭工具箱或预览可以腾出更多书写空间。
+
+- **鼠标和触屏**　工具箱含 12 类、200 个符号及结构。可以按名称、命令或部分中文关键词查找。先选中 `x+1` 再点分数，它会成为分子，光标进入分母。点 Next 或按 Tab 填写下一处。Shift 点击可收藏，触屏用 Edit favorites。星形和时钟按钮分别查看收藏和最近使用。
+- **键盘**　输入 `$` 开始行内公式，连续两次输入 `$` 开始独立公式。输入 `\fr` 后按 Tab 插入分数，在数学环境里也可用 `ff`。用方向键选命令，Tab 确认或跳到下一处，Shift+Tab 返回，Esc 关闭提示。按 Ctrl 或 ⌘ 加 `/` 打开可搜索的快捷输入表，按 Ctrl 或 ⌘ 加 Enter 保存解答。
+- **实时预览**　支持 `$…$`、`$$…$$`、`\(…\)` 和 `\[…\]`。点预览中的公式可选中相应源码。渲染使用内置 KaTeX，可离线工作。未完成、不支持或超出限制的公式会保留原文。每份解答最多渲染 400 个公式，每个公式最多 8,000 个输入字符。
+- **个人设置**　右侧设置按钮可关闭智能输入或同步滚动。运算符转换默认关闭，可选择开启。工具箱收藏、最近使用和编辑偏好单独存放在本机浏览器，不随解答 ZIP 迁移。
+
+还可以粘贴图片或添加 PNG、JPEG、WebP 和 PDF，每份解答最多 100 个附件，单个不超过 50 MiB。仅添加附件也可以保存。请只打开可信的文件。
 
 输入时会自动保存草稿。Cancel 保留草稿，Discard 删除草稿。Save Solution 才会正式提交。用 Write Solution 新增另一种解法，用 Edit 修改已有解答。每次打开题目都默认隐藏解答，选择 Show Solutions 再查看。My Problems 下的 My Solutions 包含有草稿或已保存解答的题目。
 
@@ -41,7 +50,11 @@
 Practice
 Open the HTML file in a current browser with JavaScript and native MathML support. No account or server is needed. Search the archive or the current topic by ID, book, exercise number or words in the title and statement. Search never reads personal work.
 
-Write Solution accepts plain text, KaTeX math, pasted images and PDF attachments. Cancel keeps a draft. Save Solution commits the entry. Use Show Solutions to reveal work, or My Problems → My Solutions to find problems with saved work. Multiple attempts are supported. Files can be up to 50 MiB each.
+Write Solution opens a plain-text editor with a searchable toolbox and a live KaTeX preview. Select text before inserting a fraction to make it the numerator. Click a rendered formula to select its source. Type `ff`, `limn`, `RR` or `eps` inside math and press Tab to expand. Use Tab and Shift+Tab to move through fields. Ctrl or ⌘ plus `/` opens the shortcut guide. Ctrl or ⌘ plus Enter saves. Smart input and synchronized scrolling can be turned off. Operator replacement is opt-in. Editor preferences, favorite symbols and recent symbols stay on this browser and are separate from ZIP backups.
+
+Write Solution also accepts pasted images and PDF attachments. Cancel keeps a draft. Save Solution commits the entry. Use Show Solutions to reveal work, or My Problems → My Solutions to find problems with saved work. Multiple attempts are supported. Files can be up to 50 MiB each.
+
+After `python tools/rebuild.py --release`, run the browser checks with Node.js, Playwright and Chrome from the repository root. Run `node tools/writing_test.cjs` for the input engine and `node tools/studio_test.cjs` for full editing workflows. The existing notebook, search and archive suites cover persistence, compatibility and browsing.
 
 Data stays in this browser profile and origin. It is not synced or access-controlled. Private browsing, different files, low disk space or clearing site data can affect retention. Keep a private copy of the unencrypted ZIP from My Problems → Export All Data. Import All Data merges an unmodified backup, including drafts and attachments. Export Data and Import Data still handle the older progress-only JSON format.
 

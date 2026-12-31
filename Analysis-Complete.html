@@ -199,6 +199,261 @@ details .note{margin:.8em 0}
 @media(max-width:500px){.solutions .actions{gap:10px}.solutions .answer{font-size:18px}}
 @media print{#editor,.solutions .drafts,#solution-msg{display:none}}
 
+/* Keep the archive's reading measure. Only the open editor uses the margins. */
+main.desk-active{width:min(100% - 56px,1760px);margin-bottom:24px}
+.desk-active article{max-width:none}
+.desk-active article>:not(.solutions){max-width:790px;margin-inline:auto}
+.desk-active .solutions{border:0;padding:0;margin-top:20px}
+/* Keep the question immediately above the writing surface, including on a
+   short laptop display. Preserve the original source and practice controls. */
+.desk-active:not(.desk-focused) article{display:flex;flex-direction:column}
+.desk-active:not(.desk-focused) article>:not(.solutions){width:100%}
+.desk-active article>hr{display:none}
+.desk-active article>.source{margin-block:15px 0}
+.desk-active #body{order:1}
+.desk-active #body .statement{margin:12px 0 0}
+.desk-active article>.controls{order:2;margin-block:10px 0;padding-top:8px}
+.desk-active .solutions{order:3}
+.desk-active #editor{padding:16px 0 0;scroll-margin-block:10px}
+.desk-focused .solutions,.desk-focused #editor,main.desk-focused{margin-top:0;border:0}
+.desk-focused article>:not(.solutions){display:none}
+.studio{--line:#d9d9d9;--pane:clamp(370px,58svh,680px);--face:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;--pad:clamp(16px,1.6vw,28px);font:15px/1.45 var(--face)}
+.desk-focused .studio{--pane:max(370px,calc(100dvh - 174px))}
+.desk-header,.desk-name,.desk-switches,.desk-bottom,.desk-done,.desk-extras,.pane-head,.math-actions,#slot-controls,.desk-header button,.desk-grid .pane-head button,.desk-bottom button{display:flex;align-items:center}
+.desk-header{justify-content:space-between;gap:12px 20px;margin:0 0 14px}
+.desk-name{flex:1;min-width:0;gap:14px}
+.studio #solution-title{font:normal 22px/1.3 Georgia,"Times New Roman",serif;min-width:0;border:0;padding:5px 0;min-height:38px;background:transparent;text-overflow:ellipsis}
+.studio #solution-title::placeholder{color:#696969}
+.studio #solution-title:focus{outline:0;box-shadow:inset 0 -1px #333}
+.studio button,.studio input{touch-action:manipulation}
+.studio button{transition:background-color .1s,color .1s}
+.studio svg{flex:none}
+.desk-switches,.desk-extras,.desk-done{gap:6px}
+.desk-header button,.desk-bottom button,.studio .pane-head button,#close-settings{
+ border:1px solid transparent;border-radius:5px;white-space:nowrap;justify-content:center;gap:7px;
+ font:500 14px/1.25 var(--face);padding:8px 11px;min-height:36px;color:#323232;background:transparent
+}
+.desk-header button[aria-pressed=true],.desk-header button[aria-expanded=true]{background:#f1f1f1;border-color:#ddd;color:#111}
+.desk-header button:hover,.desk-bottom button:hover,.studio .pane-head button:hover,#close-settings:hover{background:#e9e9e9;color:#111}
+.desk-header #editor-options{padding-inline:9px}
+.studio #reference-toggle{min-height:34px;border:1px solid var(--line)}
+#reference{max-height:32svh;overflow:auto;border-block:1px solid var(--line);margin:4px 0 16px}
+#reference .statement{margin:16px auto;max-width:790px}
+.desk-grid{
+ display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:minmax(0,1fr);
+ border:1px solid #bcbcbc;border-radius:7px;height:var(--pane);min-width:0
+}
+.studio.no-preview .desk-grid{grid-template-columns:minmax(0,1fr)}
+.desk-pane{min-width:0;min-height:0;display:flex;flex-direction:column}
+.desk-pane:nth-last-child(1){border-left:1px solid var(--line)}
+.pane-head{height:48px;flex:none;border-bottom:1px solid var(--line);padding-inline:var(--pad) 12px;gap:10px;font-size:14px;font-weight:600}
+.math-actions,#math-issue{margin-left:auto}
+.studio .pane-head button{min-height:30px;font-size:13px;padding:5px 7px;gap:5px;color:#474747}
+.math-actions span{font:14px/1.2 Consolas,monospace;color:#222}
+.studio #math-issue{white-space:normal;text-align:right;text-decoration:underline dotted;text-underline-offset:4px;font-size:13px}
+.write-body{position:relative;min-height:0;flex:1}
+.studio #solution-text,.studio #preview-content{display:block;min-height:0;width:100%;height:100%;margin:0;padding:18px var(--pad) 36px;overflow:auto;scrollbar-width:thin;tab-size:4}
+.studio #solution-text{resize:none;border:none;background:none;outline:none;border-radius:0 0 0 7px;font:16px/1.65 "SFMono-Regular",Consolas,"Liberation Mono",monospace;caret-color:black}
+.studio #solution-text::placeholder{color:#737373}
+.studio #solution-text:focus-visible{box-shadow:inset 0 2px 0 #202020}
+.studio #preview-content{flex:1;font:20px/1.72 Georgia,"Times New Roman",serif;overflow-anchor:none}
+.studio #preview-content:focus-visible{outline:1px solid #666;outline-offset:-2px}
+.studio #preview-content:empty:before{content:"Your typeset solution will appear here.";font:italic 18px/1.55 Georgia,"Times New Roman",serif;color:#737373}
+.studio #preview-content:empty{padding-top:15px}
+#preview-content :is(.inline,.display,.invalid){cursor:text}
+#preview-content :is(.inline,.display,.invalid):hover{background:#f3f3f3;border-radius:4px}
+#preview-content .at-caret:not(:hover){background:#f7f7f7;border-radius:4px}
+#preview-content .invalid[data-issue=incomplete]{text-decoration:none;color:#646464}
+.studio #preview-content .display,.solutions .answer .display{margin:.6em 0}
+.studio #preview-content .display:first-child{margin-top:0}
+.studio .desk-bottom{flex-wrap:wrap;gap:8px 16px;padding-top:14px}
+.desk-extras{margin-left:-8px}
+.studio #solution-status{margin:0 0 0 auto;font-size:13px;color:#616161;min-height:0}
+.studio #solution-status[data-error]{flex-basis:100%;color:#111}
+.desk-done{margin-left:0}
+.studio .desk-done button{padding:9px 16px}
+.studio #save-solution{border:1px solid #111;background:#111;color:#fff}
+.studio #save-solution:hover{background:#343434}
+.studio #editor-notice:empty,.studio #file-note:empty{display:none}
+.studio .desk-foot{margin:10px 0 0;color:#666;font-size:13px}
+#math-toolbox{min-width:0;min-height:0}
+#tool-shade{background:#0002;position:fixed;inset:0;z-index:39}
+@media(min-width:1100px){
+ .studio.with-toolbox .desk-grid{grid-template-columns:clamp(235px,18%,288px) minmax(0,1fr) minmax(0,1fr)}
+ .studio.with-toolbox.no-preview .desk-grid{grid-template-columns:clamp(235px,18%,288px) minmax(0,1fr)}
+ #math-toolbox{border-right:1px solid var(--line);border-radius:6px 0 0 6px}
+ .studio.with-toolbox #solution-text{border-radius:0}
+}
+@media(max-width:1099px){
+ main.desk-active{width:calc(100% - 36px)}
+ #math-toolbox{position:fixed;z-index:40;background:#fff;border:1px solid #bbb;box-shadow:0 8px 40px #0002;left:16px;top:max(12px,calc(50dvh - 300px));height:min(600px,100dvh - 24px);width:300px;border-radius:8px;overflow:hidden}
+}
+@media(max-width:767px){
+ main.desk-active{width:calc(100% - 28px)}
+ .desk-header{align-items:stretch;flex-direction:column;gap:10px}
+ .desk-switches{justify-content:space-between;gap:0}
+ .desk-switches button,.desk-bottom button,.desk-header #editor-options{padding-inline:8px;font-size:14px;gap:5px;min-height:39px}
+ .studio #solution-title{font-size:20px}
+ .studio{--pad:14px}
+ .studio .desk-grid{height:auto;grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto}
+ .desk-pane{height:clamp(230px,35svh,410px)}
+ .studio.no-preview .write-pane{height:clamp(290px,60svh,610px)}
+ .desk-focused .desk-pane{height:clamp(230px,calc(50svh - 120px),540px)}
+ .desk-pane:nth-last-child(1){border-left:0;border-top:1px solid #bcbcbc}
+ .pane-head{height:43px;gap:4px;padding-right:6px}
+ .studio #solution-text{padding-top:12px;font-size:16px;line-height:1.52;border-radius:0}
+ .studio #preview-content{font-size:18px;padding-top:12px}
+ .studio .pane-head button{min-height:36px}
+ .studio .desk-bottom{gap:6px 10px;padding-top:10px}
+ .desk-done{margin-left:auto}
+ .studio .desk-done button{padding:9px 12px}
+ .studio #solution-status{max-width:100%;flex-basis:100%;order:3;text-align:right}
+ #keyboard-help span{display:none}
+ #math-toolbox{inset:auto 0 0;width:100%;height:min(64dvh,520px);border:0;border-radius:12px 12px 0 0;padding-bottom:env(safe-area-inset-bottom)}
+}
+@media(max-width:450px){
+ .desk-switches button,.desk-header #editor-options{font-size:13px;padding-inline:6px}
+ .desk-extras{gap:0}
+ .studio .desk-done button{font-size:13px;padding-inline:9px}
+ .studio .pane-head .math-actions button{padding-inline:5px}
+ .studio #slot-controls:not([hidden])+.math-actions button{font-size:0;gap:0}
+}
+@media(max-width:365px){
+ .desk-switches button{padding-inline:5px;font-size:13px}
+ .desk-switches #toggle-focus svg,.desk-extras #keyboard-help{display:none}
+ .studio .desk-done button{padding-inline:7px}
+ .desk-done{gap:2px}
+ .studio .desk-bottom{gap:5px}
+}
+#studio-settings,#shortcut-guide{
+ border:1px solid #ccc;border-radius:10px;width:min(458px,100% - 26px);max-height:calc(100dvh - 36px);
+ padding:22px 26px;font:15px/1.45 var(--face);color:#171717;background:#fff;box-shadow:0 14px 60px #0002
+}
+#studio-settings::backdrop{background:#0004}
+#studio-settings header,#shortcut-guide header{display:flex;align-items:center;justify-content:space-between;gap:12px}
+#studio-settings :is(h2,h3),#shortcut-guide h2{font:normal 24px/1.2 Georgia,serif;margin:0}
+#studio-settings h3{font-size:21px;margin:22px 0 12px;padding-top:16px;border-top:1px solid var(--line)}
+#studio-settings label{display:flex;gap:10px;align-items:center;font-weight:550;margin-top:14px;cursor:pointer}
+#studio-settings p,#shortcut-guide p{font-size:14px;line-height:1.5;color:#505050;margin:8px 0}
+#studio-settings label+p{margin:3px 0 0 26px}
+#studio-settings dl{display:grid;grid-template-columns:1fr auto;gap:7px 8px;font-size:14px}
+#studio-settings dd{margin:0;text-align:right}
+#studio-settings kbd,#shortcut-guide kbd{font:13px/1.35 var(--face);padding:2px 5px;border:1px solid #ccc;border-radius:4px}
+#close-settings,#close-guide{display:flex;padding:6px;margin-right:-7px}
+#close-guide{border:none;align-items:center}
+#shortcut-guide{width:min(540px,100% - 26px)}
+#shortcut-guide::backdrop{background:#0004}
+#guide-search{width:100%;margin:6px 0 12px;font-size:16px;padding:8px;border-radius:5px}
+#guide-list{height:clamp(135px,46dvh,460px);overflow:auto;overscroll-behavior:contain;scrollbar-width:thin}
+#guide-list button{display:grid;align-items:center;grid-template-columns:86px 1fr minmax(0,38%);gap:8px;min-height:42px;padding:6px;width:100%;font-size:14px;text-align:left;border:none;border-radius:0;border-bottom:1px solid #eee}
+#guide-list button:focus-visible{outline-offset:-2px}
+#guide-list button:hover{color:#111;background:#f3f3f3}
+#guide-list button kbd{font:14px/1.35 Consolas,monospace;justify-self:start}
+#guide-list code{font:13px/1.4 Consolas,monospace;text-overflow:ellipsis;white-space:nowrap;overflow:hidden;color:#555;text-align:right}
+#guide-list.no-hits::after{content:"No shortcuts found.";color:#555}
+@media(max-width:460px){
+ #shortcut-guide,#studio-settings{padding:16px}
+ #guide-list button{grid-template-columns:80px 1fr}
+ #guide-list code{display:none}
+}
+@media(max-width:1099px){
+ .studio.with-keyboard #math-toolbox{
+  top:calc(var(--visible-top) + 6px);bottom:auto;height:calc(var(--usable) - 12px);border-radius:8px
+ }
+}
+@media(max-width:767px){
+ .studio.with-keyboard .desk-pane{height:max(130px,calc((var(--usable) - 32px)/2))}
+ .studio.with-keyboard.no-preview .write-pane{height:max(150px,calc(var(--usable) - 38px))}
+ .studio.with-keyboard .pane-head{height:38px}
+}
+@media(max-width:767px) and (max-height:480px){
+ #math-toolbox{height:calc(100dvh - 12px)}
+}
+
+/* Desktop sidebar and collapsible narrow-screen symbol palette. */
+.tb-palette{
+ display:flex;flex-direction:column;width:100%;height:100%;min-width:0;min-height:0;
+ font:14px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;color:#151515;background:white;border-radius:inherit;
+}
+.tb-palette :is(button,select,input){margin:0;color:inherit;font:inherit;box-shadow:none;min-width:0}
+.tb-palette button{display:flex;align-items:center;justify-content:center;border:0;padding:0;background:white;border-radius:4px}
+.tb-palette button:hover{color:#111;background:#eee}
+.tb-palette button:active{background:#ddd}
+.tb-palette :focus-visible{outline:2px solid #171717;outline-offset:-2px}
+.tb-palette .tb-search{padding:0 13px;display:flex;align-items:center;gap:9px;border-bottom:1px solid #ddd;flex:0 0 48px}
+.tb-palette .tb-search:focus-within{border-bottom-color:#222}
+.tb-palette .tb-search svg{color:#666;flex-shrink:0}
+.tb-palette .tb-search input[type=search]{background:transparent;border:0;outline:none;flex:auto;padding:0;min-height:35px;width:0}
+.tb-palette .tb-search input::placeholder{color:#676767;opacity:1}
+.tb-palette button.tb-close{display:none}
+@media(max-width:1099px){
+ .tb-palette button.tb-close{display:flex;flex:0 0 40px;height:40px;margin-right:-8px}
+}
+.tb-palette .tb-nav{display:flex;align-items:center;gap:2px;padding:8px 8px 6px}
+.tb-palette .tb-nav select{
+ flex:auto;min-width:0;max-width:100%;min-height:34px;font-size:13px;font-weight:600;
+ padding:4px;border:1px solid #dedede;border-radius:4px;text-overflow:ellipsis;
+}
+.tb-palette .tb-nav select:hover{background:#f4f4f4}
+.tb-palette .tb-nav button{color:#555;flex:0 0 33px;min-height:33px}
+.tb-palette .tb-nav button[aria-pressed=true],.tb-palette button.tb-edit[aria-pressed=true]{background:#181818;color:#fff}
+.tb-palette .tb-scroll{position:relative;overflow:auto;flex:1 1 auto;min-height:0;scrollbar-width:thin;overscroll-behavior:contain}
+.tb-palette .tb-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;padding:1px 10px 10px}
+.tb-palette .tb-symbol{position:relative;min-height:42px;font-size:19px;line-height:1.25;padding:4px 1px;background:#f7f7f7;color:#111}
+.tb-palette .tb-symbol:hover{background:#e9e9e9}
+.tb-palette .tb-symbol:active{background:#d9d9d9}
+.tb-palette .tb-symbol .katex{pointer-events:none;display:block;line-height:1.15}
+.tb-palette .tb-symbol math{font-family:"Cambria Math","STIX Two Math",math}
+.tb-palette .tb-span2{grid-column:span 2;font-size:17px}
+.tb-palette .tb-span4{grid-column:span 4;font-size:17px}
+.tb-palette .tb-pinned::after,.tb-palette .tb-pinning button::after{
+ content:"★";position:absolute;top:2px;right:2px;font:10px/1.1 "Segoe UI Symbol",sans-serif;color:#222;
+}
+.tb-palette .tb-pinning button:not(.tb-pinned)::after{content:"☆";color:#777}
+.tb-palette .tb-pinning button.tb-pinned{box-shadow:inset 0 0 0 1px #555}
+.tb-palette .tb-blank{padding:4px 14px;color:#555;font-size:13px;line-height:1.6}
+.tb-palette .tb-info{padding:7px 12px;border-top:1px solid #ddd;font-size:12px;color:#5a5a5a}
+.tb-palette .tb-hint{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:5px;align-content:center;min-height:36px;white-space:pre-line}
+.tb-palette .tb-hint :is(span,code){white-space:nowrap;text-overflow:ellipsis;min-width:0;overflow:hidden}
+.tb-palette .tb-hint span{color:#222;font-weight:500}
+.tb-palette .tb-hint code{grid-column:1/-1}
+.tb-palette .tb-hint :is(kbd,code){font:12px/1.5 Consolas,"SFMono-Regular",monospace}
+.tb-palette button.tb-edit{min-height:29px;padding:3px 6px;gap:6px;margin-left:-5px;color:#333}
+.tb-palette .tb-edit svg{width:14px;height:14px}
+.tb-palette .tb-live{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:767px),(pointer:coarse){
+ .tb-palette .tb-symbol{min-height:44px}
+ .tb-palette .tb-nav button{flex:0 0 40px;min-height:40px}
+ .tb-palette .tb-search input[type=search]{font-size:16px}
+ .tb-palette button.tb-edit{min-height:36px}
+}
+@media(max-width:767px) and (max-height:460px){
+ .tb-palette .tb-hint{display:none}
+ .tb-palette .tb-info{padding-block:2px}
+}
+
+.writing-caret{
+ position:fixed;top:0;left:0;visibility:hidden;pointer-events:none;box-sizing:border-box;
+ white-space:pre-wrap;overflow-wrap:break-word;overflow:hidden;max-height:100vh
+}
+#writing-suggestions{
+ position:fixed;z-index:1000;box-sizing:border-box;width:292px;overflow-y:auto;overflow-x:hidden;
+ font:14px/1.45 Arial,sans-serif;color:#151515;background:#fff;border:1px solid #b4b4b4;border-radius:6px;
+ box-shadow:0 3px 12px #0001;padding:3px;overscroll-behavior:contain;scrollbar-width:thin
+}
+#writing-suggestions [role=option]{
+ display:flex;align-items:center;gap:10px;min-height:38px;padding:5px 7px;cursor:pointer;
+ border-radius:3px;user-select:none;touch-action:manipulation
+}
+#writing-suggestions [aria-selected=true]{background:#171717;color:#fff}
+#writing-suggestions [aria-selected=false]:hover{background:#eee}
+.writing-symbol{display:grid;place-items:center;overflow:hidden;font:17px Georgia,serif;flex:0 0 44px;max-height:44px}
+.writing-symbol math[display=block]{padding:0;margin:0}
+.writing-trigger{font:15px Consolas,monospace;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.writing-detail{margin-left:auto;font-size:13px;opacity:.8;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+@media(pointer:coarse){#writing-suggestions [role=option]{min-height:44px}}
+@media print{#writing-suggestions,.writing-caret{display:none}}
+
 </style>
 </head>
 <body>
@@ -1084,7 +1339,7 @@ function practice(k,pool,lo,hi){
  choices();
 }
 function fitMath(){
- const nodes=app.querySelectorAll('article .inline,article .display');
+ const nodes=app.querySelectorAll('article .statement .inline,article .statement .display');
  for(const node of nodes)node.style.fontSize='';
  for(const node of nodes){
   if(node.scrollWidth<=node.clientWidth+1)continue;
@@ -1776,9 +2031,1475 @@ const Backup=(()=>{
  return {panel,bind,download,build,fileType,unpack};
 })();
 
+// The editor, mouse palette and command suggestions all use these templates.
+// «…» denotes an editable range; none of these markers enter saved content.
+const Toolbox=(()=>{
+ const items=[],groups=[],t=String.raw;
+ function group(name){groups.push(name)}
+ function add(key,name,tex,command,preview,span=1,tags='',display=false){
+  const id=({pow:'power',sub:'subscript'})[key]||key;
+  if(command===undefined&&/^\\[a-zA-Z]+$/.test(tex))command=tex;
+  const mode=key==='inline'||key==='display'?key:undefined;
+  items.push({id,name,group:groups[groups.length-1],key,tex,command,preview,span,tags,display,mode});
+ }
+ function symbol(key,name,code,tags=''){add(key,name,'\\'+code,undefined,undefined,1,tags)}
+
+ group('Common');
+ add('ff','Fraction',t`\frac{«»}{«»}`,t`\frac`,t`\frac{a}{b}`,1,'division numerator 分数');
+ add('pow','Power','«x»^{«n»}',null,null,1,'exponent superscript 上标');
+ add('sub','Subscript','«x»_{«n»}',null,null,1,'index 下标');
+ add('sqrt','Square root',t`\sqrt{«»}`,t`\sqrt`,t`\sqrt{x}`,1,'radical √ 根号');
+ add('abs','Absolute value',t`\lvert «» \rvert`,t`\lvert`,t`|x|`,1,'absolute bars modulus 绝对值');
+ add('norm','Norm',t`\lVert «» \rVert`,t`\lVert`,t`\lVert x\rVert`,1,'length 范数');
+ add('root','Nth root',t`\sqrt[«n»]{«x»}`,null,null,1,'radical 根式');
+ symbol('infy','Infinity','infty','∞ infinite 无穷');
+ symbol('le','Less than or equal','leq','≤ <= 小于等于');
+ symbol('ge','Greater than or equal','geq','≥ >= 大于等于');
+ symbol('ne','Not equal','neq','≠ != 不等于');
+ symbol('approx','Approximately equal','approx','≈ 约等于');
+ symbol('pm','Plus or minus','pm','± +- 正负');
+ symbol('times','Times','times','× multiply cross product 乘');
+ symbol('dotp','Dot product','cdot','· multiply 乘');
+ symbol('equiv','Equivalent','equiv','≡ identical congruent 等价');
+ symbol('cdots','Centered dots','cdots','ellipsis … ⋯ 省略号');
+ symbol('dots','Low dots','ldots','ellipsis … 省略号');
+ symbol('circ','Composition','circ','∘ ring 复合');
+ symbol('qed','End of proof','Box','□ q.e.d. 证毕');
+ add('inline','Inline math','«»',null,t`\$x\$`,2,'dollars $ 行内公式');
+ add('display','Display math','«»',null,t`\$\$x\$\$`,2,'block dollars $$ 独立公式',true);
+
+ group('Greek Letters');
+ for(const [name,glyph] of [
+  ['alpha','α'],['beta','β'],['gamma','γ'],['delta','δ'],['varepsilon','ε'],['epsilon','ϵ'],
+  ['zeta','ζ'],['eta','η'],['theta','θ'],['iota','ι'],['kappa','κ'],
+  ['lambda','λ'],['mu','μ'],['nu','ν'],['xi','ξ'],['pi','π'],['rho','ρ'],
+  ['sigma','σ'],['tau','τ'],['upsilon','υ'],['phi','ϕ'],['varphi','φ'],['chi','χ'],
+  ['psi','ψ'],['omega','ω'],['Gamma','Γ'],['Delta','Δ'],['Theta','Θ'],['Lambda','Λ'],
+  ['Xi','Ξ'],['Pi','Π'],['Sigma','Σ'],['Upsilon','Υ'],['Phi','Φ'],['Psi','Ψ'],['Omega','Ω']
+ ]){
+  const upper=name[0]===name[0].toUpperCase();
+  const title=(upper?'Capital ':'')+name.toLowerCase().replace(/^var/,'variant ');
+  symbol(({varepsilon:'eps',delta:'del'})[name]||name,title[0].toUpperCase()+title.slice(1),name,glyph+' 希腊字母');
+ }
+
+ group('Logic');
+ symbol('fa','For all','forall','∀ every 任意');
+ symbol('ex','There exists','exists','∃ 存在');
+ symbol('nex','Does not exist','nexists','∄ 不存在');
+ add('unique','Unique existence',t`\exists!`,null,null,1,'∃! 存在唯一');
+ symbol('and','Logical and','land','∧ 且');
+ symbol('or','Logical or','lor','∨ 或');
+ symbol('neg','Negation','neg','¬ not 非');
+ symbol('therefore','Therefore','therefore','∴ 所以');
+ symbol('to','Right arrow','to','→ tends maps rightarrow 趋于 箭头');
+ symbol('left','Left arrow','leftarrow','← 箭头');
+ symbol('mapsto','Maps to','mapsto','↦ 映射');
+ symbol('because','Because','because','∵ 因为');
+ symbol('implies','Implies','implies','⇒ ⟹ Rightarrow 推出');
+ symbol('iff','If and only if','iff','⇔ ⟺ Leftrightarrow 等价 当且仅当');
+ symbol('impliedby','Implied by','impliedby','⇐ ⟸ Leftarrow 推出');
+ symbol('both','Two-way arrow','leftrightarrow','↔ 双向');
+
+ group('Sets');
+ for(const [letter,name,glyph,cn] of [
+  ['N','Natural numbers','ℕ','自然数'],['Z','Integers','ℤ','整数'],['Q','Rational numbers','ℚ','有理数'],
+  ['R','Real numbers','ℝ','实数'],['C','Complex numbers','ℂ','复数']
+ ])add(letter+letter,name,t`\mathbb{${letter}}`,'\\'+letter,null,1,glyph+' '+cn+' mathbb');
+ add('pset','Power set',t`\mathcal{P}(«A»)`,null,null,2,'subsets 幂集');
+ symbol('emp','Empty set','emptyset','∅ 空集');
+ symbol('in','Element of','in','∈ belongs 属于');
+ symbol('notin','Not an element of','notin','∉ 不属于');
+ symbol('subset','Subset','subset','⊂ 包含 子集');
+ symbol('subeq','Subset or equal','subseteq','⊆ 包含 子集');
+ symbol('cup','Union','cup','∪ 并集');
+ symbol('cap','Intersection','cap','∩ 交集');
+ symbol('diff','Set difference','setminus','∖ 差集');
+ add('comp','Complement','«A»^{c}',null,null,1,'补集');
+ symbol('empty','Alternate empty set','varnothing','∅ 空集');
+ symbol('supset','Superset','supset','⊃ 超集');
+ symbol('supeq','Superset or equal','supseteq','⊇ 超集');
+ symbol('proper','Proper subset','subsetneq','⊊ 真子集');
+ add('bcu','Indexed union',t`\bigcup_{«i=1»}^{«n»} «A_i»`,t`\bigcup`,null,2,'并集');
+ add('bca','Indexed intersection',t`\bigcap_{«i=1»}^{«n»} «A_i»`,t`\bigcap`,null,2,'交集');
+ add('set','Set builder',t`\left\{«x» \mid «P(x)»\right\}`,null,null,4,'集合');
+
+ group('Limits');
+ add('limn','Sequence limit',t`\lim_{«n»\to «\infty»}`,t`\lim`,null,2,'极限 无穷');
+ add('limx','Function limit',t`\lim_{«x»\to «a»}`,null,null,2,'极限 函数');
+ add('limr','Right-hand limit',t`\lim_{«x»\to «a»^{+}}`,null,null,2,'右极限');
+ add('liml','Left-hand limit',t`\lim_{«x»\to «a»^{-}}`,null,null,2,'左极限');
+ add('limsup','Limit superior',t`\limsup_{«n»\to «\infty»}`,t`\limsup`,null,2,'上极限');
+ add('liminf','Limit inferior',t`\liminf_{«n»\to «\infty»}`,t`\liminf`,null,2,'下极限');
+ add('seq','Sequence',t`(«x_n»)_{«n=1»}^{«\infty»}`,null,null,2,'数列');
+ add('subseq','Subsequence',t`(«x_{n_k}»)_{«k=1»}^{«\infty»}`,null,null,2,'子列');
+ add('conv','Converges to',t`«x_n» \to «x»`,null,null,2,'收敛');
+ add('nconv','Does not converge to',t`«x_n» \not\to «x»`,null,null,2,'发散 不收敛');
+ add('up','Increases to',t`«x_n» \uparrow «x»`,t`\uparrow`,null,2,'↑ 递增');
+ add('down','Decreases to',t`«x_n» \downarrow «x»`,t`\downarrow`,null,2,'↓ 递减');
+ add('sup','Supremum',t`\sup «A»`,t`\sup`,null,2,'上确界');
+ add('inf','Infimum',t`\inf «A»`,t`\inf`,null,2,'下确界');
+ add('min','Minimum',t`\min «A»`,t`\min`,null,2,'最小值');
+ add('max','Maximum',t`\max «A»`,t`\max`,null,2,'最大值');
+
+ group('Differentiation');
+ add('der','First derivative',"«f»'(«x»)",null,null,2,'prime 导数');
+ add('dder','Second derivative',"«f»''(«x»)",null,null,2,'二阶导数');
+ add('nder','Nth derivative','«f»^{(«n»)}(«x»)',null,null,2,'高阶导数');
+ add('ddx','Differentiation operator',t`\frac{d}{d«x»}`,null,null,2,'derivative 求导');
+ add('dydx','Derivative',t`\frac{d«y»}{d«x»}`,null,null,2,'微分 导数');
+ add('ddy','Second order derivative',t`\frac{d^2«y»}{d«x»^2}`,null,null,2,'二阶导数');
+ add('pd','Partial derivative',t`\frac{\partial «f»}{\partial «x»}`,null,null,2,'偏导');
+ add('pdd','Mixed partial derivative',t`\frac{\partial^2 «f»}{\partial «x»\partial «y»}`,null,null,2,'混合偏导');
+ symbol('partial','Partial','partial','∂ 偏导');
+ symbol('grad','Gradient','nabla','∇ grad 梯度');
+ add('lap','Laplacian',t`\Delta «f»`,null,null,2,'拉普拉斯');
+ add('df','Total derivative','D«f»(«x»)',null,null,2,'全微分');
+ add('hess','Hessian','D^2«f»(«x»)',null,null,2,'海森矩阵');
+
+ group('Integration');
+ symbol('int','Integral','int','∫ 积分');
+ symbol('iint','Double integral','iint','∬ 二重积分');
+ symbol('iiint','Triple integral','iiint','∭ 三重积分');
+ symbol('oint','Contour integral','oint','∮ 曲线积分');
+ add('intab','Definite integral',t`\int_{«a»}^{«b»} «f(x)»\,d«x»`,null,null,4,'积分');
+ add('intinf','Improper integral',t`\int_{«0»}^{«\infty»} «f(x)»\,d«x»`,null,null,4,'反常积分');
+ add('intr','Integral over the real line',t`\int_{-\infty}^{\infty} «f(x)»\,d«x»`,null,null,4,'积分');
+ add('intmu','Measure integral',t`\int_{«X»} «f»\,d«\mu»`,null,null,2,'Lebesgue 测度 积分');
+ add('intdg','Stieltjes integral',t`\int_{«a»}^{«b»} «f»\,d«g»`,null,null,2,'积分');
+ add('eval','Evaluate at bounds',t`\left.«F(x)»\right|_{«a»}^{«b»}`,null,null,2,'endpoint 积分');
+ add('dx','Differential',t`\,d«x»`,null,null,2,'微分');
+
+ group('Series');
+ symbol('sum','Sum','sum','∑ 求和');
+ symbol('prod','Product','prod','∏ 连乘');
+ add('binom','Binomial coefficient',t`\binom{«n»}{«k»}`,t`\binom`,null,2,'组合');
+ add('sumn','Infinite sum',t`\sum_{«n=1»}^{«\infty»}`,null,null,2,'级数 求和');
+ add('sumk','Finite sum',t`\sum_{«k=0»}^{«n»}`,null,null,2,'级数 求和');
+ add('prodn','Infinite product',t`\prod_{«n=1»}^{«\infty»}`,null,null,2,'连乘积');
+ add('prodk','Finite product',t`\prod_{«k=1»}^{«n»}`,null,null,2,'连乘积');
+ add('bigO','Big O','O(«x^n»)',null,null,2,'渐近');
+ add('littleo','Little o','o(«x^n»)',null,null,2,'渐近');
+ add('pows','Power series',t`\sum_{«n=0»}^{«\infty»} «a_n» «x»^n`,null,null,4,'幂级数');
+ add('taylor','Taylor polynomial',t`\sum_{k=0}^{«n»} \frac{«f»^{(k)}(«a»)}{k!}(«x-a»)^k`,null,null,4,'泰勒 多项式');
+
+ group('Topology');
+ add('closure','Closure',t`\overline{«A»}`,t`\overline`,null,1,'bar 闭包');
+ add('interior','Interior',t`«A»^{\circ}`,null,null,1,'内部');
+ add('boundary','Boundary',t`\partial «A»`,null,null,1,'边界');
+ add('derived','Derived set',"«A»'",null,null,1,'导集');
+ add('ball','Open ball','B_{«r»}(«x»)',null,null,2,'开球');
+ add('cball','Closed ball',t`\overline{B}_{«r»}(«x»)`,null,null,2,'闭球');
+ add('dist','Distance','d(«x»,«y»)',null,null,2,'metric 距离 度量');
+ add('diam','Diameter',t`\operatorname{diam}(«A»)`,null,null,2,'直径');
+ add('cl','Closure operator',t`\operatorname{cl}(«A»)`,null,null,2,'闭包');
+ add('intop','Interior operator',t`\operatorname{int}(«A»)`,null,null,2,'内部');
+ for(const [letter,name] of [['U','Open cover'],['T','Topology'],['B','Basis'],['F','Family']])
+  add('cal'+letter,name,t`\mathcal{${letter}}`,null,null,1,'拓扑');
+
+ group('Functions');
+ add('fn','Function between sets',t`«f»\colon «X» \to «Y»`,null,null,4,'函数 映射');
+ add('maps','Function rule',t`«x» \mapsto «f(x)»`,null,null,4,'映射');
+ add('pre','Preimage','«f»^{-1}(«A»)',null,null,2,'inverse image 原像');
+ add('compose','Composite function',t`«f» \circ «g»`,null,null,2,'复合函数');
+ add('cab','Continuous functions','C([«a»,«b»])',null,null,2,'连续函数');
+ add('ck','Differentiable functions',t`C^{«k»}(«\Omega»)`,null,null,2,'可微函数');
+ add('lp','Lp space','L^{«p»}(«X»)',null,null,2,'可积函数');
+ add('norminf','Supremum norm',t`\lVert «f» \rVert_{\infty}`,null,null,2,'范数');
+ add('uc','Uniform convergence',t`«f_n» \rightrightarrows «f»`,t`\rightrightarrows`,null,2,'一致收敛');
+ add('inner','Inner product',t`\langle «f», «g»\rangle`,t`\langle`,null,2,'内积');
+ add('restriction','Restriction',t`\left.«f»\right|_{«A»}`,null,null,2,'限制');
+ add('indicator','Indicator function',t`\mathbf{1}_{«A»}`,null,null,2,'characteristic 示性函数');
+
+ group('Matrices');
+ add('vec','Vector',t`\vec{«v»}`,t`\vec`,null,1,'向量');
+ add('trans','Transpose',t`«A»^{\mathsf T}`,null,null,1,'转置');
+ add('inv','Inverse','«A»^{-1}',null,null,1,'逆矩阵');
+ add('det','Determinant',t`\det «A»`,t`\det`,null,1,'行列式');
+ add('matrix','Matrix 2 × 2',t`\begin{pmatrix}«a» & «b» \\ «c» & «d»\end{pmatrix}`,null,null,2,'matrix pmatrix 矩阵');
+ add('bmat','Bracket matrix',t`\begin{bmatrix}«a» & «b» \\ «c» & «d»\end{bmatrix}`,null,null,2,'矩阵');
+ add('mat3','Matrix 3 × 3',t`\begin{pmatrix}«a» & «b» & «c» \\ «d» & «e» & «f» \\ «g» & «h» & «i»\end{pmatrix}`,null,null,4,'矩阵');
+ add('col','Column vector',t`\begin{pmatrix}«x» \\ «y»\end{pmatrix}`,null,null,2,'列向量');
+ add('row','Row vector',t`\begin{pmatrix}«x» & «y»\end{pmatrix}`,null,null,2,'行向量');
+ add('jac','Jacobian','J_{«f»}(«x»)',null,null,2,'雅可比');
+ add('vmat','Determinant 2 × 2',t`\begin{vmatrix}«a» & «b» \\ «c» & «d»\end{vmatrix}`,null,null,2,'行列式');
+
+ group('Structures');
+ add('paren','Parentheses',t`\left(«x»\right)`,t`\left`,null,2,'round brackets 小括号');
+ add('bracket','Square brackets',t`\left[«x»\right]`,null,null,2,'中括号');
+ add('brace','Braces',t`\left\{«x»\right\}`,null,null,2,'curly brackets 大括号');
+ add('floor','Floor',t`\lfloor «x» \rfloor`,t`\lfloor`,null,1,'取整 下取整');
+ add('ceil','Ceiling',t`\lceil «x» \rceil`,t`\lceil`,null,1,'上取整');
+ add('overbr','Overbrace',t`\overbrace{«a+\cdots+a»}^{«n»}`,t`\overbrace`,null,2,'上括号');
+ add('underbr','Underbrace',t`\underbrace{«a+\cdots+a»}_{«n»}`,t`\underbrace`,null,2,'下括号');
+ add('txt','Text in math',t`\text{«text»}`,t`\text`,null,2,'文字');
+ add('bf','Bold',t`\mathbf{«x»}`,t`\mathbf`,null,1,'粗体');
+ add('bb','Blackboard bold',t`\mathbb{«A»}`,t`\mathbb`,null,1,'双线体');
+ add('cal','Calligraphic',t`\mathcal{«A»}`,t`\mathcal`,null,1,'花体');
+ add('hat','Hat',t`\hat{«x»}`,t`\hat`,null,1,'帽');
+ add('tilde','Tilde',t`\tilde{«x»}`,t`\tilde`,null,1,'波浪号');
+ add('bar','Bar',t`\bar{«x»}`,t`\bar`,null,1,'上划线');
+ add('cases','Piecewise function',t`\begin{cases}«a», & «x\ge 0» \\ «b», & «x<0»\end{cases}`,null,null,4,'cases 分段函数',true);
+ add('align','Aligned equations',t`\begin{aligned}«A» &= «B» \\ &= «C»\end{aligned}`,null,null,4,'align 多行 对齐',true);
+
+ // MathML Core browsers may ignore mathvariant on a single letter. Mirror
+ // the public corpus renderer, including the legacy letterlike code points.
+ const legacy={
+  'double-struck':{C:'ℂ',H:'ℍ',N:'ℕ',P:'ℙ',Q:'ℚ',R:'ℝ',Z:'ℤ'},
+  script:{B:'ℬ',E:'ℰ',F:'ℱ',H:'ℋ',I:'ℐ',L:'ℒ',M:'ℳ',R:'ℛ',e:'ℯ',g:'ℊ',o:'ℴ'},
+  bold:{}
+ };
+ const start={'double-struck':0x1d538,script:0x1d49c,bold:0x1d400};
+ const macros={};
+ for(const c of 'RNZQC')macros['\\'+c]=t`\mathbb{${c}}`;
+ function math(tex,options={}){
+  return katex.renderToString(tex,{
+   displayMode:!!options.displayMode,output:'mathml',trust:false,strict:'ignore',
+   throwOnError:true,maxSize:20,maxExpand:500,macros:{...macros}
+  }).replace(/<(mi|mn) mathvariant="(double-struck|script|bold)">([A-Za-z0-9])<\/\1>/g,
+   (original,tag,variant,c)=>{
+    const code=c.charCodeAt(0);
+    if(code<65&&variant==='script')return original;
+    const point=code<65?(variant==='bold'?0x1d7ce:0x1d7d8)+code-48:start[variant]+(code>=97?code-97+26:code-65);
+    const letter=legacy[variant][c]||String.fromCodePoint(point);
+    return '<'+tag+' mathvariant="normal">'+letter+'</'+tag+'>';
+   });
+ }
+ const previews=new WeakMap();
+ function label(item){
+  if(!previews.has(item))previews.set(item,math(item.preview||item.tex.replace(/[«»]/g,'')));
+  return previews.get(item);
+ }
+
+ const map=new Map(items.map(item=>[item.id,item]));
+ const values=item=>item.tex.replace(/[«»]/g,'');
+ const index=items.map(item=>({
+  item,exact:[item.key,item.command?.slice(1),item.name,item.tags.split(' ')[0]],
+  commands:values(item).match(/\\[A-Za-z]+/g)||[],
+  terms:[item.name,item.tags,item.key,item.command?.slice(1),item.group,values(item)]
+   .filter(Boolean).join(' ').replace(/\\/g,' ').toLowerCase()
+ }));
+ function search(query){
+  const q=query.trim().replace(/^\\/,'');
+  if(!q)return items;
+  const parts=q.toLowerCase().split(/[\\\s]+/).filter(Boolean);
+  const command='\\'+q,hasSlash=query.startsWith('\\');
+  const literal=[],exact=[],templates=[],prefix=[],first=[],rest=[];
+  for(const {item,terms,exact:keys,commands} of index){
+   // A search for \int should surface definite integrals before "integers".
+   if(query===item.command||query===values(item))literal.push(item);
+   else if(keys.includes(q))exact.push(item);
+   else if(commands.includes(command))templates.push(item);
+   else if(item.command?.startsWith(command))prefix.push(item);
+   else if(parts.every(part=>terms.includes(part))){
+    (terms.split(' ').some(word=>word.startsWith(parts[0]))?first:rest).push(item);
+   }
+  }
+  return hasSlash?[...literal,...templates,...prefix,...exact,...first,...rest]:
+    [...literal,...exact,...templates,...prefix,...first,...rest];
+ }
+
+ const storageKey='analysis.math-tools.v1';
+ const filter=rows=>Array.isArray(rows)?[...new Set(rows.filter(id=>map.has(id)))]:[];
+ function read(){
+  try{
+   const data=JSON.parse(localStorage.getItem(storageKey)||'{}');
+   return {favorites:filter(data?.favorites),recent:filter(data?.recent).slice(0,12)};
+  }catch{return {favorites:[],recent:[]}}
+ }
+ function write(favorites,recent){
+  try{localStorage.setItem(storageKey,JSON.stringify({favorites,recent}));return true}
+  catch{return false}
+ }
+ function record(item,recent){
+  if(!map.has(item.id)||recent[0]===item.id)return recent;
+  return [item.id,...recent.filter(id=>id!==item.id)].slice(0,12);
+ }
+ // Also track keyboard insertions made before the palette first opens.
+ function remember(item){
+  const {favorites,recent}=read(),updated=record(item,recent);
+  if(updated!==recent)write(favorites,updated);
+ }
+ const bookmark='<svg aria-hidden="true" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M10 1.8l2.55 5.3 5.84.78-4.25 4.06 1.05 5.8L10 15l-5.19 2.74 1.05-5.8-4.25-4.06 5.84-.78z"/></svg>';
+ const clock='<svg aria-hidden="true" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="10" cy="10" r="8"/><path d="M10 5v5l3 2"/></svg>';
+ function mount(container,insert){
+  const scope=new AbortController(), opts={signal:scope.signal};
+  const root=document.createElement('div');root.className='tb-palette';
+  root.innerHTML='<div class="tb-search"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="8" cy="8" r="6"/><path d="m13 13 5 5"/></svg>'+
+   '<input type="search" aria-label="Find symbol" placeholder="Find a symbol" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" maxlength="100">'+
+   '<button type="button" class="tb-close" aria-label="Close toolbox" title="Close toolbox"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>'+
+   '<div class="tb-nav"><select aria-label="Symbol category"></select>'+
+   '<button type="button" aria-label="Favorites" title="Favorites" aria-pressed="false">'+bookmark+'</button>'+
+   '<button type="button" aria-label="Recent" title="Recently used" aria-pressed="false">'+clock+'</button></div>'+
+   '<div class="tb-scroll"><div class="tb-grid" role="group" aria-label="Math symbols"></div><div class="tb-blank" hidden></div></div>'+
+   '<div class="tb-info"><div class="tb-hint"></div><button class="tb-edit" type="button" aria-label="Edit favorites" aria-pressed="false">'+bookmark+'<span>Edit favorites</span></button></div>'+
+   '<span class="tb-live" role="status"></span>';
+  container.replaceChildren(root);
+  const get=s=>root.querySelector(s),find=get('input'),select=get('select');
+  const [fav,rec]=root.querySelectorAll('.tb-nav button');
+  const grid=get('.tb-grid'),blank=get('.tb-blank'),scroll=get('.tb-scroll'),hint=get('.tb-hint'),edit=get('.tb-edit'),message=get('.tb-live');
+  for(const group of [...groups,'Favorites','Recent'])select.add(new Option(group,group));
+  let {favorites,recent}=read(),editing=false,previous='Common',blocked=false,composing=false;
+  function rememberHere(item){
+   const updated=record(item,recent);
+   if(updated===recent)return;
+   recent=updated;blocked=!write(favorites,recent);
+   // Keep the grid stable under the pointer. Reorder Recent on next open.
+  }
+  const shortcutFor=(item,tab)=>item.mode?(item.display?'$$':'$'):item.key+tab;
+  function describe(item){
+   hint.replaceChildren();
+   if(!item){
+    hint.textContent=editing?'Select symbols to add or remove.':blocked?'Preferences are temporary.':
+     matchMedia('(hover:hover)').matches?'Hover for LaTeX and shortcuts.\nShift + click to favorite.':
+     'Tap to insert at the cursor.\nChoose a category above.';
+    return;
+   }
+   const name=document.createElement('span'),cmd=document.createElement('code');
+   name.textContent=item.name;
+   const code=item.preview&&item.mode?item.preview.replace(/\\/g,''):values(item);
+   cmd.textContent=code;
+   cmd.title=code;
+   const shortcut=document.createElement('kbd');shortcut.textContent=shortcutFor(item,' ⇥');
+   hint.append(name,shortcut,cmd);
+  }
+  function stylePin(b,item){
+   const pinned=favorites.includes(item.id);
+   b.classList.toggle('tb-pinned',pinned);
+   if(editing)b.setAttribute('aria-pressed',String(pinned));
+   else b.removeAttribute('aria-pressed');
+   b.title=item.name+' · '+(editing?(pinned?'Remove from favorites':'Add to favorites'):shortcutFor(item,' + Tab'));
+  }
+  function togglePin(b,item){
+   const was=favorites.includes(item.id);
+   if(was)favorites=favorites.filter(id=>id!==item.id);else favorites.push(item.id);
+   blocked=!write(favorites,recent);stylePin(b,item);
+   message.textContent=item.name+(was?' removed from favorites.':' added to favorites.');
+   if(!editing&&select.value==='Favorites'&&!find.value.trim())draw(true);
+  }
+  function choose(b){
+   const item=map.get(b.dataset.id);
+   if(editing){togglePin(b,item);return}
+   insert(item);
+  }
+  function draw(keepScroll=false){
+   const stored=keepScroll?scroll.scrollTop:0;
+   const term=find.value.trim(),category=select.value;
+   const list=term?search(term):category==='Favorites'?favorites.map(k=>map.get(k)):
+    category==='Recent'?recent.map(k=>map.get(k)):items.filter(item=>item.group===category);
+   fav.setAttribute('aria-pressed',String(!term&&category==='Favorites'));
+   rec.setAttribute('aria-pressed',String(!term&&category==='Recent'));
+   if(term){
+    if(!select.querySelector('option[value=""]'))select.prepend(new Option('All categories',''));
+    select.value='';
+   }else select.querySelector('option[value=""]')?.remove();
+   grid.classList.toggle('tb-pinning',editing);
+   grid.replaceChildren();blank.hidden=!!list.length;
+   blank.textContent=term?'No matches. Try a name, symbol or command.':
+     category==='Favorites'?'Choose Edit favorites to save symbols here.':'Symbols you insert will appear here.';
+   const fragment=document.createDocumentFragment();
+   for(const item of list){
+    const b=document.createElement('button');
+    b.type='button';b.dataset.id=item.id;b.dataset.key=item.key;
+    b.className='tb-symbol tb-span'+item.span;b.tabIndex=fragment.childElementCount?-1:0;
+    b.setAttribute('aria-label',item.name);
+    try{b.innerHTML=label(item)}
+    catch{b.textContent=item.key}
+    stylePin(b,item);fragment.append(b);
+   }
+   grid.append(fragment);scroll.scrollTop=stored;
+   if(term)message.textContent=list.length+' matches';
+   describe(null);
+  }
+  let category=groups[0];
+  function open(name){
+   if(groups.includes(name))previous=name;
+   find.value='';category=name;select.value=name;draw();
+  }
+  function pinMode(on){
+   editing=on;
+   edit.setAttribute('aria-pressed',String(on));
+   edit.querySelector('span').textContent=on?'Done':'Edit favorites';
+   if(on&&!find.value.trim()&&category==='Favorites'&&!favorites.length)open(previous);
+   else draw(true);
+  }
+  function focusSymbol(button){
+   if(!button)return;
+   const old=grid.querySelector('[tabindex="0"]');
+   if(old)old.tabIndex=-1;
+   button.tabIndex=0;button.focus({preventScroll:true});
+   const top=button.offsetTop;
+   if(top<scroll.scrollTop)scroll.scrollTop=top;
+   else if(top+button.offsetHeight>scroll.scrollTop+scroll.clientHeight)
+    scroll.scrollTop=top+button.offsetHeight-scroll.clientHeight;
+  }
+  grid.addEventListener('keydown',e=>{
+   const b=e.target.closest('.tb-symbol');
+   if(!b||!['ArrowLeft','ArrowRight','ArrowUp','ArrowDown','Home','End'].includes(e.key))return;
+   e.preventDefault();let next;
+   if(e.key==='ArrowLeft')next=b.previousElementSibling;
+   else if(e.key==='ArrowRight')next=b.nextElementSibling;
+   else if(e.key==='Home')next=grid.firstElementChild;
+   else if(e.key==='End')next=grid.lastElementChild;
+   else{
+    const dir=e.key==='ArrowUp'?-1:1,x=b.offsetLeft+b.offsetWidth/2;
+    const candidates=[...grid.children].filter(el=>dir*(el.offsetTop-b.offsetTop)>0);
+    const score=el=>Math.abs(el.offsetTop-b.offsetTop)*1000+Math.abs(el.offsetLeft+el.offsetWidth/2-x);
+    next=candidates.sort((a,b)=>score(a)-score(b))[0];
+    if(!next&&dir===-1)find.focus();
+   }
+   focusSymbol(next);
+  });
+  grid.addEventListener('mousedown',e=>{if(e.target.closest('.tb-symbol'))e.preventDefault()});
+  grid.addEventListener('click',e=>{
+   const b=e.target.closest('.tb-symbol');if(!b)return;
+   if(e.shiftKey&&!editing)togglePin(b,map.get(b.dataset.id));
+   else choose(b);
+  });
+  for(const event of ['pointerover','focusin'])grid.addEventListener(event,e=>{
+   const b=e.target.closest('.tb-symbol');if(b)describe(map.get(b.dataset.id));
+  });
+  select.onchange=()=>open(select.value||category);
+  get('.tb-close').onclick=()=>document.getElementById('toggle-toolbox')?.click();
+  fav.onclick=()=>open(category==='Favorites'&&!find.value.trim()?previous:'Favorites');
+  rec.onclick=()=>open(category==='Recent'&&!find.value.trim()?previous:'Recent');
+  edit.onclick=()=>pinMode(!editing);
+  find.oncompositionstart=()=>{composing=true};
+  find.oncompositionend=()=>{composing=false;refresh()};
+  function refresh(){if(!composing){if(!find.value.trim())select.value=category;draw()}}
+  find.oninput=refresh;
+  find.onkeydown=e=>{
+   if(e.isComposing||composing||e.keyCode===229)return;
+   if(e.key==='ArrowDown'){e.preventDefault();focusSymbol(grid.firstElementChild)}
+   if(e.key==='Enter'&&find.value.trim()){
+    e.preventDefault();
+    if(grid.firstElementChild)choose(grid.firstElementChild);
+   }
+  };
+  root.addEventListener('keydown',e=>{
+   if(e.key!=='Escape'||composing||e.isComposing)return;
+   if(find.value){open(category);find.focus()}
+   else if(editing)pinMode(false);
+   else return;
+   e.preventDefault();e.stopPropagation();
+  });
+  window.addEventListener('storage',e=>{
+   if(e.key!==storageKey&&e.key!==null)return;
+   ({favorites,recent}=read());
+   if(!editing&&!find.value.trim()&&(category==='Favorites'||category==='Recent')){draw(true);return}
+   for(const b of grid.children)stylePin(b,map.get(b.dataset.id));
+  },opts);
+  draw();
+  function destroy(){scope.abort();root.remove()}
+  return {destroy,remember:rememberHere};
+ }
+ return {items,groups,mount,math,label,remember};
+})();
+
+
+// Smart edits only change the plain text of a single solution. No placeholder
+// syntax, completion state or undo history is ever part of the saved answer.
+const Writing=(()=>{
+ const operators={'->':'\\to','=>':'\\Rightarrow','<=>':'\\Leftrightarrow','!=':'\\neq',
+  '<=':'\\leq','>=':'\\geq','+-':'\\pm','...':'\\ldots','xx':'\\times'};
+ const openings={'(':')','[':']','{':'}'};
+ const escaped=(s,n)=>{let i=n;while(i&&s[i-1]==='\\')i--;return (n-i)%2===1};
+ // Stop *at* the caret. Between two paired dollars the delimiter is inline.
+ function mathAt(s,n){
+  let mode='';
+  for(let i=0;i<n;){
+   if(mode&&i+mode.length<=n&&s.startsWith(mode,i)){i+=mode.length;mode='';continue}
+   if(!mode&&s[i]==='$'){mode=i+1<n&&s[i+1]==='$'?'$$':'$';i+=mode.length;continue}
+   if(!mode&&s[i]==='\\'&&i+1<n){
+    if(s[i+1]==='(')mode='\\)';
+    else if(s[i+1]==='[')mode='\\]';
+   }
+   if((mode==='$'||mode==='\\)')&&s[i]==='\n'&&s[i+1]==='\n')mode='';
+   i+=s[i]==='\\'?2:1;
+  }
+  return mode;
+ }
+ function delimiters(s){
+  for(let i=0;i<s.length;i++){
+   if(s[i]==='\\'){if('()[]'.includes(s[i+1]))return true;i++}
+   else if(s[i]==='$')return true;
+  }
+  return false;
+ }
+ function textArgument(s,at){
+  // A real word such as "in" or "or" inside \text{…} is not a shortcut.
+  let depth=0;
+  for(let i=at-1;i>=0;i--){
+   if(s[i]==='}'&&!escaped(s,i))depth++;
+   else if(s[i]==='{'&&!escaped(s,i)){
+    if(depth)depth--;
+    else if(/\\(?:text(?:rm|sf|bf|it|tt|normal)?|operatorname|mbox)\*?$/.test(s.slice(Math.max(0,i-16),i)))return true;
+   }else if(s[i]==='$'&&!escaped(s,i))break;
+  }
+  return false;
+ }
+ function mount(body,options){
+  const {items,onUse=()=>{},onStep=()=>{},onNotice=()=>{}}=options;
+  let smart=options.smart!==false,autoOps=!!options.operators;
+  const listeners=new AbortController(),listen=(target,name,fn)=>target.addEventListener(name,fn,{signal:listeners.signal});
+  let closed=false,composing=false,internal=false,previous=body.value,before=null,ime=null;
+  let frames=[],pairs=[],separator=-1,lastLE=-1;
+  const selection=()=>[body.selectionStart,body.selectionEnd,body.selectionDirection];
+  const focus=()=>{if(document.activeElement!==body)body.focus({preventScroll:true})};
+  const capture=()=>({selection:selection(),frames,pairs,separator,lastLE});
+  const active=()=>frames[frames.length-1];
+  const valid=()=>!closed&&body.isConnected&&!body.matches(':disabled')&&!body.readOnly;
+  const stop=()=>{if(frames.length){frames=[];onStep(false)}};
+  const menu=document.createElement('div'),mirror=document.createElement('div');
+  menu.id='writing-suggestions';menu.hidden=true;
+  menu.setAttribute('role','listbox');menu.setAttribute('aria-label','Math completions');
+  body.setAttribute('aria-autocomplete','list');body.setAttribute('aria-controls',menu.id);
+  mirror.className='writing-caret';mirror.setAttribute('aria-hidden','true');
+  document.body.append(menu,mirror);
+
+  // A same-font mirror is only measured when a suggestion or an explicit
+  // insertion needs positioning, not on every character of an ordinary proof.
+  function caret(){
+   const style=getComputedStyle(body),rect=body.getBoundingClientRect();
+   for(const p of ['font','lineHeight','letterSpacing','padding','tabSize','wordSpacing','textIndent','wordBreak','overflowWrap'])
+    mirror.style[p]=style[p];
+   mirror.style.width=body.clientWidth+'px';
+   mirror.textContent=body.value.slice(0,body.selectionStart);
+   const mark=document.createElement('span');
+   mark.textContent=body.value.slice(body.selectionStart,body.selectionStart+64).split('\n')[0]||'\u200b';
+   mirror.append(mark);
+   const pos=mark.getClientRects()[0]||mark.getBoundingClientRect(),base=mirror.getBoundingClientRect();
+   const height=parseFloat(style.lineHeight)||22;
+   return {x:rect.left+body.clientLeft+pos.left-base.left-body.scrollLeft,
+    y:rect.top+body.clientTop+pos.top-base.top-body.scrollTop,height,rect};
+  }
+  function select(range,reveal=true){
+   focus();body.setSelectionRange(...range);
+   if(!reveal||body.scrollHeight<=body.clientHeight)return;
+   const {y,rect,height}=caret(),space=Math.min(height,body.clientHeight/5);
+   if(y<rect.top+space)body.scrollTop+=y-rect.top-space;
+   else if(y+height+space>rect.bottom)body.scrollTop+=y+height+space-rect.bottom;
+  }
+
+  // Use reversible text deltas. Programmatic textarea edits do not join the
+  // browser's native undo stack reliably. An expansion is exactly one action.
+  const undo=[],redo=[];
+  let cost=0;
+  function remember(old,start,removed,added,kind='',after=capture()){
+   if(removed===added)return;
+   const time=performance.now(),last=undo.at(-1);
+   redo.length=0;
+   if(kind==='typing'&&last?.kind===kind&&time-last.time<900&&last.start+last.added.length===start&&
+    last.after.selection[0]===start&&!removed&&!last.removed&&!/\s/.test(added+last.added.slice(-1))){
+    last.added+=added;last.after=after;last.time=time;
+   }else undo.push({old,after,start,removed,added,time,kind});
+   cost+=removed.length+added.length;
+   while(undo.length>350||cost>1800000){
+    const dropped=undo.shift();cost-=dropped.removed.length+dropped.added.length;
+   }
+  }
+  function reset(){
+   undo.length=redo.length=cost=0;pairs=[];separator=lastLE=-1;stop();hide();
+   previous=body.value;before=null;
+  }
+  function emit(type,data=null){
+   previous=body.value;before=null;internal=true;
+   try{body.dispatchEvent(new InputEvent('input',{bubbles:true,inputType:type,data}))}
+   finally{internal=false}
+  }
+  function replay(forward){
+   const source=forward?redo:undo,target=forward?undo:redo,edit=source.at(-1);
+   if(!edit||!valid()||composing)return;
+   const {start}=edit,restore=forward?edit.after:edit.old;
+   const remove=forward?edit.removed:edit.added,add=forward?edit.added:edit.removed;
+   if(previous!==body.value||body.value.slice(start,start+remove.length)!==remove){reset();return}
+   hide();target.push(source.pop());edit.kind='';
+   cost+=(forward?1:-1)*(remove.length+add.length);
+   body.setRangeText(add,start,start+remove.length,'end');
+   ({pairs,frames,separator,lastLE}=restore);
+   onStep(!!frames.length);select(restore.selection);emit(forward?'historyRedo':'historyUndo');
+  }
+  // Frames are immutable snapshots, ordered outermost first. Editing the
+  // current slot moves later stops, including those of enclosing snippets.
+  function rebase(start,end,length){
+   const delta=length-(end-start);
+   separator=lastLE=-1;
+   const updated=[];
+   for(const f of frames){
+    const [left,right]=f.slots[f.index];
+    if(start<left||end>right)break;
+    const slots=f.slots.map(([a,b],i)=>i<f.index?[a,b]:i===f.index?[a,b+delta]:[a+delta,b+delta]);
+    updated.push({...f,slots,exit:f.exit+delta});
+   }
+   if(frames.length&&!updated.length)onStep(false);
+   frames=updated;
+   const moved=[];
+   for(const p of pairs){
+    if(end<=p.a)moved.push({...p,a:p.a+delta,b:p.b+delta});
+    else if(start>=p.b+p.right.length)moved.push(p);
+    else if(start>=p.a+p.left.length&&end<=p.b)moved.push({...p,b:p.b+delta});
+   }
+   pairs=moved;
+  }
+  function reconcile(old,kind=''){
+   const a=previous,b=body.value;
+   if(a===b)return;
+   const [lo,hi]=old.selection;
+   let i=0,j=a.length,k=b.length;
+   while(i<lo&&i<k&&a[i]===b[i])i++;
+   while(j>hi&&k>i&&a[j-1]===b[k-1]){j--;k--}
+   // Backspace and word deletion can begin to the left of the old selection.
+   while(i<j&&i<k&&a[i]===b[i])i++;
+   while(j>i&&k>i&&a[j-1]===b[k-1]){j--;k--}
+   rebase(i,j,k-i);previous=b;
+   remember(old,i,a.slice(i,j),b.slice(i,k),kind);
+  }
+  function replace(start,end,text,range,opts={}){
+   if(!valid()||composing)return false;
+   if(body.maxLength>=0&&body.value.length+text.length-end+start>body.maxLength){
+    onNotice('This insertion would exceed the character limit.');return false;
+   }
+   if(previous!==body.value)reset();
+   hide();let old=capture(),removed=body.value.slice(start,end);
+   // Undo a conversion to the typed operator (e.g. "<="), not half of it.
+   // This intermediate state never enters the textarea or the saved draft.
+   if(opts.literal){
+    const raw=opts.literal,at=start+raw.length;
+    rebase(start,end,raw.length);
+    const after={...capture(),selection:[at,at,'none']};
+    remember(old,start,removed,raw,'',after);old=after;removed=raw;
+   }
+   rebase(start,start+removed.length,text.length);body.setRangeText(text,start,end,'end');
+   if(opts.frame){frames=[...frames,opts.frame];onStep(true)}
+   if(opts.pair)pairs=[...pairs.slice(-95),opts.pair];
+   if(opts.separate)separator=range[0];
+   if(opts.le)lastLE=range[0];
+   select(range,opts.reveal!==false);
+   remember(old,start,removed,text);
+   emit('insertReplacementText',text);
+   return true;
+  }
+  function step(reverse=false){
+   if(!valid()||composing||!frames.length)return false;
+   hide();const f=active(),i=f.index+(reverse?-1:1);
+   if(i<0){
+    if(frames.length===1){stop();return false}
+    frames=frames.slice(0,-1);return step(true);
+   }
+   if(i===f.slots.length){
+    frames=frames.slice(0,-1);onStep(!!frames.length);select([f.exit,f.exit]);
+   }else{
+    frames=[...frames.slice(0,-1),{...f,index:i}];select(f.slots[i]);
+   }
+   return true;
+  }
+
+  function insert(item,trigger=null){
+   if(!valid()||composing||!item)return false;
+   const s=body.value;
+   let [a,b]=selection(),value=s.slice(a,b);
+   if(trigger){a=trigger.start;b=trigger.end;value=''}
+   let mode=mathAt(s,a),wrap='',template=item.tex,selectedMode='',preserved=false;
+   const closers={'\\(':'\\)','\\[':'\\]'};
+   if(delimiters(value)){
+    const d=Object.keys(closers).find(x=>value.startsWith(x))||(value.startsWith('$$')?'$$':'$');
+    if(!mode&&value.startsWith(d)&&value.endsWith(closers[d]||d)&&value.length>=2*d.length&&!delimiters(value.slice(d.length,-d.length))){
+     selectedMode=d;value=value.slice(d.length,-d.length);
+    }else{
+     onNotice('Select text inside one formula, or select the entire formula.');return false;
+    }
+   }
+   // A literal symbol may replace an atom or a selected template field. Never
+   // silently remove a longer expression just because a symbol has no slots.
+   if(value&&!template.includes('«')){
+    const f=active(),slot=f?.slots[f.index];
+    const atom=/^(?:\\[a-zA-Z]+|[\p{L}\p{N}\p{S}])$/u.test(value);
+    if(!atom&&!(slot&&a===slot[0]&&b===slot[1])){
+     preserved=true;
+     if(!selectedMode){a=b;value=''}
+    }
+   }
+   // Reuse only a delimiter created by the palette at this insertion point.
+   // User-typed delimiters and completed display equations stay untouched.
+   const reuse=!trigger&&!mode&&!selectedMode&&!item.mode&&!item.display&&a===b&&
+    pairs.some(p=>p.palette&&p.b===a-1&&p.right==='$');
+   if(reuse){a--;b--;mode='$'}
+   if(item.mode){
+    const want=item.mode==='display'?'$$':'$';
+    if(mode){
+     onNotice('The cursor is already in a formula. Select the full formula to change its style.');
+     return false;
+    }
+    wrap=want;
+   }else if(!mode)wrap=selectedMode||(item.display?'$$':'$');
+   if(item.id==='power'||item.id==='subscript'){
+    if(value){if(item.id==='power'&&value.length>1)value='\\left('+value+'\\right)';else if(value.length>1)value='{'+value+'}'}
+    else if(mode&&/[a-zA-Z0-9}\])]$/.test(s.slice(Math.max(0,a-1),a)))template=template.replace(/^«x»/,'');
+   }
+   // Pad an adjacent TeX control word only when another letter would extend it.
+   const left=s.slice(Math.max(0,a-80),a),right=s[b]||'';
+   let text=wrap+(preserved&&selectedMode?value:''),at=0,filled=false;const slots=[];
+   for(const m of template.matchAll(/«([^»]*)»/g)){
+    text+=template.slice(at,m.index);
+    if(value&&!filled&&(item.id!=='root'||slots.length)){text+=value;filled=true}
+    else{
+     const from=a+text.length;text+=m[1];slots.push([from,a+text.length]);
+    }
+    at=m.index+m[0].length;
+   }
+   text+=template.slice(at)+(closers[wrap]||wrap);
+   if(mode&&/\\[a-zA-Z]+$/.test(left)&&/^[a-zA-Z]/.test(text)){
+    text=' '+text;for(const slot of slots){slot[0]++;slot[1]++}
+   }
+   if(mode&&/\\[a-zA-Z]+$/.test(text)&&/[a-zA-Z]/.test(right))text+=' ';
+   const exit=a+text.length+Number(reuse),range=slots[0]||[exit,exit];
+   const frame=slots.length?{slots,index:0,exit}:null;
+   const pair=wrap&&!closers[wrap]?{a,b:exit-wrap.length,left:wrap,right:wrap,palette:!trigger}:null;
+   const ok=replace(a,b,text,range,{frame,pair,separate:!frame&&/\\[a-zA-Z]+$/.test(text)});
+   if(ok){
+    onUse(item);
+    if(preserved)onNotice('Your selection was kept. The symbol was added after it.');
+   }
+   return ok;
+  }
+
+  // Completion UI has no focusable children, including on touch screens.
+  // Normal text never triggers a shorthand. Explicit commands work anywhere.
+  let candidates=[],index=0,match=null,raf=0;
+  const keys=items.filter(x=>x.key&&x.key.length>=2&&!x.mode);
+  const commands=items.filter(x=>/^\\[a-zA-Z]+$/.test(x.command));
+  function hide(){
+   candidates=[];match=null;menu.hidden=true;
+   body.removeAttribute('aria-activedescendant');
+   cancelAnimationFrame(raf);raf=0;
+  }
+  function position(){
+   raf=0;
+   if(menu.hidden)return;
+   const {rect,x,y,height}=caret(),v=window.visualViewport;
+   const left=v?.offsetLeft||0,top=v?.offsetTop||0;
+   const bottom=top+(v?.height||innerHeight),right=left+(v?.width||innerWidth);
+   if(y<rect.top-height||y>rect.bottom||y>bottom||y+height<top){hide();return}
+   const below=bottom-y-height-9,above=y-top-12;
+   const upward=below<Math.min(menu.scrollHeight+2,190)&&above>below;
+   if(Math.max(below,above)<38){hide();return}
+   menu.style.maxHeight=Math.min(224,upward?above:below)+'px';
+   menu.style.maxWidth=Math.max(80,right-left-16)+'px';
+   menu.style.left=Math.max(left+8,Math.min(x-5,right-menu.offsetWidth-8))+'px';
+   menu.style.top=(upward?y-menu.offsetHeight-7:y+height+2)+'px';
+  }
+  function reposition(){
+   if(!menu.hidden&&!raf)raf=requestAnimationFrame(position);
+  }
+  function highlight(i){
+   menu.children[index]?.setAttribute('aria-selected','false');
+   index=(i+candidates.length)%candidates.length;
+   const row=menu.children[index];row.setAttribute('aria-selected','true');
+   body.setAttribute('aria-activedescendant',row.id);
+   if(row.offsetTop<menu.scrollTop)menu.scrollTop=row.offsetTop;
+   if(row.offsetTop+row.offsetHeight>menu.scrollTop+menu.clientHeight)menu.scrollTop=row.offsetTop+row.offsetHeight-menu.clientHeight;
+  }
+  function complete(){
+   hide();
+   if(!smart||composing||document.activeElement!==body||!valid())return;
+   const [a,b]=selection(),s=body.value;
+   if(a!==b||/[a-zA-Z]/.test(s[b]||''))return;
+   const m=s.slice(Math.max(0,a-64),a).match(/\\?[a-zA-Z][a-zA-Z0-9]*$/);
+   if(!m)return;
+   const prefix=m[0],start=a-prefix.length,command=prefix.startsWith('\\');
+   if(command&&escaped(s,start))return;
+   if(!command&&(prefix.length<2||/[a-zA-Z0-9\\]/.test(s[start-1]||'')||!mathAt(s,start)||textArgument(s,start)))return;
+   const key=command?'command':'key';
+   const found=(command?commands:keys).filter(it=>it[key].startsWith(prefix));
+   if(!found.length)return;
+   found.sort((l,r)=>l[key].length-r[key].length);
+   if(!command&&!found.some(x=>x.key===prefix))return;
+   if(command&&found.length===1&&found[0].tex===prefix&&mathAt(s,start))return;
+   candidates=found.slice(0,7);match={start,end:b,prefix};
+   menu.replaceChildren();index=0;
+   for(const [i,item] of candidates.entries()){
+    const row=document.createElement('div');row.id='writing-option-'+i;row.setAttribute('role','option');
+    row.setAttribute('aria-selected','false');row.setAttribute('aria-label',item[key]+' · '+item.name);
+    const code=document.createElement('span'),detail=document.createElement('span'),math=document.createElement('span');
+    code.className='writing-trigger';code.textContent=item[key];
+    detail.className='writing-detail';detail.textContent=item.name;
+    math.className='writing-symbol';math.setAttribute('aria-hidden','true');
+    try{math.innerHTML=Toolbox.label(item)}catch{math.textContent=''}
+    row.append(math,code,detail);
+    row.onclick=()=>accept(i);
+    menu.append(row);
+   }
+   menu.hidden=false;menu.scrollTop=0;position();if(match)highlight(0);
+  }
+  function accept(i=index){
+   if(!match||body.selectionStart!==match.end||body.selectionEnd!==match.end||
+     body.value.slice(match.start,match.end)!==match.prefix){hide();return false}
+   return insert(candidates[i],match);
+  }
+  listen(menu,'pointerdown',e=>e.preventDefault());
+  listen(menu,'mousedown',e=>e.preventDefault());
+  listen(body,'blur',hide);
+  listen(body,'scroll',reposition);
+  listen(window,'scroll',reposition);listen(window,'resize',reposition);
+  if(window.visualViewport){
+   listen(visualViewport,'scroll',reposition);
+   listen(visualViewport,'resize',reposition);
+  }
+  function checkCaret(){
+   if(internal||composing||document.activeElement!==body||previous!==body.value)return;
+   const [a,b]=selection();
+   if(match&&(a!==match.end||b!==match.end))hide();
+   if(a!==separator||a!==b)separator=-1;
+   if(a!==lastLE||a!==b)lastLE=-1;
+   while(active()){
+    const f=active(),[lo,hi]=f.slots[f.index];
+    if(a>=lo&&b<=hi)break;
+    frames=frames.slice(0,-1);if(!frames.length)onStep(false);
+   }
+  }
+  listen(body,'selectionchange',checkCaret);
+  listen(body,'pointerup',checkCaret);
+  listen(body,'keyup',checkCaret);
+  listen(body,'keydown',e=>{
+   if(e.defaultPrevented||composing||e.isComposing||e.keyCode===229||!valid())return;
+   if((e.ctrlKey||e.metaKey)&&!e.altKey&&['z','y'].includes(e.key.toLowerCase())){
+    e.preventDefault();replay(e.shiftKey||e.key.toLowerCase()==='y');return;
+   }
+   if(e.ctrlKey||e.metaKey||e.altKey)return;
+   checkCaret();
+   if(match&&['ArrowUp','ArrowDown'].includes(e.key)){
+    e.preventDefault();highlight(index+(e.key==='ArrowUp'?-1:1));return;
+   }
+   if(e.key==='Escape'&&(match||active())){
+    e.preventDefault();e.stopPropagation();if(match)hide();else stop();return;
+   }
+   if(e.key==='Tab'){
+    if(match&&!e.shiftKey){e.preventDefault();accept();return}
+    if(step(e.shiftKey))e.preventDefault();
+   }else if(e.key!=='Shift')hide();
+  });
+
+  function smartKey(e){
+   const [a,b]=selection(),s=body.value,empty=a===b;
+   const pair=empty&&pairs.find(p=>p.b===a);
+   const k=e.data;
+   if(e.inputType==='deleteContentBackward'&&pair&&pair.a+pair.left.length===a){
+    e.preventDefault();replace(pair.a,a+pair.right.length,'',[pair.a,pair.a]);return;
+   }
+   if(e.inputType!=='insertText'||k?.length!==1)return;
+   if(escaped(s,a))return;
+   if(pair&&k===pair.right[0]){
+    e.preventDefault();
+    if(k==='$'&&pair.left==='$'&&pair.a===a-1){
+     replace(a-1,a+1,'$$$$',[a+1,a+1],{pair:{a:a-1,b:a+1,left:'$$',right:'$$'}});
+     // Replacing the whole inline pair invalidates its former single slot.
+    }else{
+     if(pair.right==='$$')pairs=pairs.map(p=>p===pair?{a:p.a,b:p.b+1,left:'$',right:'$'}:p);
+     else pairs=pairs.filter(p=>p!==pair);
+     select([a+1,a+1]);checkCaret();
+    }
+    return;
+   }
+   if(k==='$'||Object.hasOwn(openings,k)){
+    const mode=mathAt(s,a);
+    if(k==='$'?!!mode:!mode)return;
+    const selected=s.slice(a,b);
+    if(delimiters(selected))return;
+    const right=openings[k]||k;
+    e.preventDefault();
+    const next=empty?a+1:b+2;
+    replace(a,b,k+selected+right,[next,next],{pair:{a,b:b+1,left:k,right}});
+    return;
+   }
+   if(!empty)return;
+   if(autoOps&&'=>-.x'.includes(k)&&mathAt(s,a)){
+    const prev=s.slice(Math.max(0,a-4),a);
+    const converted=k==='>'&&lastLE===a&&prev==='\\leq';
+    const key=converted||k==='>'&&prev.endsWith('<=')?'<=>':
+     Object.keys(operators).find(x=>x.endsWith(k)&&prev.endsWith(x.slice(0,-1)));
+    if(key&&!(key==='xx'&&/\\[a-zA-Z]+$/.test(s.slice(Math.max(0,a-80),a)))){
+     const word=operators[key],start=a-(converted?4:key.length-1),end=start+word.length;
+     if(body.maxLength>=0&&s.length+word.length-(a-start)>body.maxLength)return;
+     e.preventDefault();replace(start,a,word,[end,end],{separate:true,le:key==='<=',literal:key});return;
+    }
+   }
+   if(separator===a&&/[a-zA-Z]/.test(k)){
+    e.preventDefault();replace(a,a,' '+k,[a+2,a+2]);
+   }
+  }
+  listen(body,'compositionstart',()=>{
+   hide();composing=true;ime=capture();before=null;
+  });
+  listen(body,'compositionend',()=>{
+   composing=false;reconcile(ime||capture());ime=before=null;
+  });
+  listen(body,'beforeinput',e=>{
+   if(composing||e.isComposing||internal||e.defaultPrevented)return;
+   if(previous!==body.value)reset();
+   checkCaret();hide();before=capture();
+   if(!e.cancelable)return;
+   if(e.inputType==='historyUndo'||e.inputType==='historyRedo'){
+    e.preventDefault();replay(e.inputType==='historyRedo');return;
+   }
+   if(smart)smartKey(e);
+  });
+  listen(body,'input',e=>{
+   if(internal||composing||e.isComposing)return;
+   const typing=e.inputType==='insertText'&&e.data?.length===1;
+   reconcile(before||{...capture(),selection:[0,previous.length,'none']},typing?'typing':'');
+   before=null;
+   if(typing)complete();else hide();
+  });
+  return {insert,step,setSmart(flag){smart=!!flag;hide();stop();pairs=[];separator=lastLE=-1},
+   setOperators(flag){autoOps=!!flag;lastLE=-1},
+   destroy(){
+    closed=true;listeners.abort();hide();menu.remove();mirror.remove();
+    body.removeAttribute('aria-controls');body.removeAttribute('aria-autocomplete');
+   }};
+ }
+ return {mount};
+})();
+
+// Plain text stays text. The only markup is MathML from the bounded KaTeX renderer.
+// History and the editor share delimiters, escaping and error recovery.
+const ProofView=(()=>{
+ const limit=400, maxInput=8000;
+ function* tokens(text){
+  let from=0,i=0,n=0,afterDisplay=false;
+  // A block already starts and ends its own line. Do not double the user's
+  // single line break around it, but preserve any extra blank lines.
+  function literal(end,beforeDisplay=false){
+   let s=text.slice(from,end).replace(/\\\$/g,'$');
+   if(afterDisplay)s=s.replace(/^[ \t]*\r?\n/,'');
+   if(beforeDisplay)s=s.replace(/\r?\n[ \t]*$/,'');
+   return {text:s};
+  }
+  while(i<text.length){
+   const start=i,ch=text[i];
+   let close='',display=false;
+   if(ch==='$'){
+    display=text[i+1]==='$';close=display?'$$':'$';
+   }else if(ch==='\\'){
+    if(text[i+1]==='(')close='\\)';
+    else if(text[i+1]==='['){display=true;close='\\]'}
+    else{i+=2;continue}
+   }else{i++;continue}
+   if(start>from)yield literal(start,display);
+   const left=start+close.length;
+   i=left;
+   while(i<text.length&&!text.startsWith(close,i)){
+    // Re-synchronize at a paragraph break after an unfinished inline expression.
+    if(!display&&text[i]==='\n'&&text[i+1]==='\n')break;
+    i+=text[i]==='\\'?2:1;
+   }
+   const right=Math.min(text.length,i);
+   const closed=text.startsWith(close,i);
+   if(closed)i+=close.length;
+   from=i;afterDisplay=display&&closed;
+   if(++n>limit){
+    yield {text:text.slice(start),issue:'limit',left:start,right:text.length};
+    return;
+   }
+   yield {text:text.slice(start,i),math:text.slice(left,right),display,left,right,
+          issue:!closed?'incomplete':right-left>maxInput?'limit':''};
+  }
+  if(from<text.length)yield literal(text.length);
+ }
+ function make(part){
+  if(part.left==null)return document.createTextNode(part.text);
+  const el=document.createElement('span');
+  if(!part.issue&&part.math.trim()){
+   try{
+    const html=Toolbox.math(part.math,{displayMode:part.display});
+    if(html.length>500000)throw Error();
+    el.className=part.display?'display':'inline';
+    el.innerHTML=html;
+    return el;
+   }catch{part.issue='invalid'}
+  }
+  part.issue||='incomplete';
+  el.textContent=part.text;el.className='invalid';
+  el.dataset.issue=part.issue;
+  return el;
+ }
+ function report(issue){
+  return issue==='limit'?'Formula limit reached. Original text shown.':
+    issue==='incomplete'?'Unfinished formula':'Check formula';
+ }
+ function history(parent,text){
+  const fragment=document.createDocumentFragment();
+  let issue='';
+  for(const t of tokens(text)){
+   fragment.append(make(t));issue||=t.issue;
+  }
+  parent.replaceChildren(fragment);
+  if(issue){
+   const note=document.createElement('p');note.className='note';
+   note.textContent='Some math could not be rendered. Your original input is preserved.';
+   parent.append(note);
+  }
+ }
+ function attach(input,view,flag,follow){
+  let dead=false,serial=0,timeout,frame,scrollFrame,warningTimer,composing=false;
+  let rendered=null,marked=null,failed=false,burst=0;
+  const events=new AbortController(),opts={signal:events.signal};
+  const positions=new WeakMap();
+  let ranges=[];
+  const mark=()=>{
+   if(dead||rendered!==input.value)return;
+   const here=ranges.find(t=>input.selectionStart>=t.left&&input.selectionEnd<=t.right)?.el;
+   if(marked!==here){
+    marked?.classList.remove('at-caret');marked=here;
+    marked?.classList.add('at-caret');
+   }
+  };
+  // A display equation may occupy six times the height of its source line.
+  // Match nearby formula centers instead of applying the same scroll fraction.
+  // Measure only when needed, reusing one text node, with O(log n) range reads.
+  const mirror=document.createElement('div'),sample=document.createTextNode('');
+  mirror.setAttribute('aria-hidden','true');mirror.append(sample);
+  mirror.style.cssText='position:fixed;visibility:hidden;pointer-events:none;left:0;top:0;z-index:-1;';
+  const ruler=document.createRange();
+  let measured=null,width=0;
+  function measure(){
+   if(!mirror.isConnected)document.body.append(mirror);
+   if(input.clientWidth!==width){
+    width=input.clientWidth;
+    const css=getComputedStyle(input);
+    for(const k of ['font','lineHeight','letterSpacing','wordSpacing','padding','tabSize','overflowWrap','whiteSpace','wordBreak'])
+     mirror.style[k]=css[k];
+    mirror.style.width=width+'px';
+   }
+   if(measured!==rendered){sample.data=rendered+'\u200b';measured=rendered}
+  }
+  function sourceY(pos){
+   ruler.setStart(sample,pos);ruler.setEnd(sample,pos+1);
+   const rect=ruler.getBoundingClientRect();
+   return rect.top+rect.height/2;
+  }
+  function align(){
+   if(dead||!follow.checked||!view.clientHeight||input.value!==rendered)return;
+   const end=view.scrollHeight-view.clientHeight;
+   if(end<=0)return;
+   const max=input.scrollHeight-input.clientHeight,y=input.scrollTop;
+   const caret=input.selectionEnd;
+   if((max>0&&max-y<=1)||(caret===rendered.length&&max-y<50&&document.activeElement===input)){
+    view.scrollTop=end;return;
+   }
+   if((max>0&&y<1)||caret===0&&(max===0||y<35&&document.activeElement===input)){view.scrollTop=0;return}
+   if(!ranges.length||rendered.length>80000){
+    view.scrollTop=end*(max>0?y/max:caret/Math.max(1,rendered.length));return;
+   }
+   measure();
+   const center=max>0?y+input.clientHeight/2:sourceY(caret);
+   const yAt=t=>sourceY(Math.floor((t.left+t.right)/2));
+   let lo=0,hi=ranges.length;
+   while(lo<hi){
+    const mid=(lo+hi)>>1;
+    if(yAt(ranges[mid])<center)lo=mid+1;else hi=mid;
+   }
+   const before=ranges[lo-1],after=ranges[lo];
+   const origin=view.getBoundingClientRect().top-view.scrollTop;
+   const output=t=>{
+    const r=t.el.getBoundingClientRect();return r.top+r.height/2-origin;
+   };
+   const a=before?yAt(before):0,b=after?yAt(after):input.scrollHeight;
+   const first=before?output(before):0,last=after?output(after):view.scrollHeight;
+   const fraction=Math.max(0,Math.min(1,(center-a)/Math.max(1,b-a)));
+   view.scrollTop=first+fraction*(last-first)-view.clientHeight/2;
+  }
+  function reveal(t){
+   if(!t||dead||input.value!==rendered)return;
+   // Measure only on an explicit jump. Fractional scroll ratios are inaccurate
+   // in long, wrapped lines, especially when a display spans several rows.
+   measure();const offset=sourceY(t.left);
+   input.focus({preventScroll:true});
+   input.setSelectionRange(t.left,t.right);
+   if(offset<input.scrollTop+12||offset>input.scrollTop+input.clientHeight-12)
+    input.scrollTop=Math.max(0,offset-input.clientHeight*.38);
+   const rect=input.getBoundingClientRect();
+   if(rect.bottom<80||rect.top>innerHeight*.72)input.scrollIntoView({block:'center'});
+   mark();
+  }
+  function paint(source,rev){
+   // Only the immediately preceding preview is retained. Reuse DOM nodes,
+   // including their horizontal scroll position, across edits and reordering.
+   const cache=new Map();
+   for(const t of ranges){
+    if(!cache.has(t.text))cache.set(t.text,[]);
+    cache.get(t.text).push(t.el);
+   }
+   const parts=tokens(source),next=[],nodes=[];
+   function chunk(){
+    if(dead||serial!==rev)return;
+    try{
+     const end=performance.now()+7;
+     for(;;){
+      const {value:t,done}=parts.next();
+      if(done)break;
+      if(t.left==null)nodes.push(make(t));
+      else{
+       const reused=cache.get(t.text)?.pop();
+       t.el=reused||make(t);
+       if(reused)t.issue=reused.dataset.issue||'';
+       nodes.push(t.el);next.push(t);
+      }
+      if(performance.now()>end){frame=requestAnimationFrame(chunk);return}
+     }
+     if(dead||serial!==rev||input.value!==source)return;
+     burst=0;
+     for(const t of next){
+      positions.set(t.el,t);t.el.title='Edit this formula';
+     }
+     const top=view.scrollTop;
+     // Replace plain text nodes in place on the common typing path.
+     if(nodes.length===view.childNodes.length&&nodes.every((e,i)=>e===view.childNodes[i]||
+         (e.nodeType===3&&view.childNodes[i].nodeType===3))){
+      nodes.forEach((e,i)=>{if(e.nodeType===3&&view.childNodes[i].data!==e.data)view.childNodes[i].data=e.data});
+     }else view.replaceChildren(...nodes);
+     view.scrollTop=top;
+     ranges=next;rendered=source;failed=false;
+     mark();align();
+     const bad=next.find(t=>t.issue);
+     if(bad)warningTimer=setTimeout(()=>{
+      if(dead||serial!==rev)return;
+      flag.hidden=false;flag.textContent=report(bad.issue);
+      flag.onclick=()=>reveal(bad);
+     },550);
+    }catch{
+     // Never interfere with editing, autosave or the stored proof.
+     failed=true;rendered=null;ranges=[];
+     view.textContent=source;
+     flag.hidden=false;flag.textContent='Retry preview';flag.onclick=()=>{failed=false;request(true)};
+    }
+   }
+   chunk();
+  }
+  function invalidate(){
+   ++serial;clearTimeout(timeout);clearTimeout(warningTimer);
+   cancelAnimationFrame(frame);flag.hidden=true;flag.onclick=null;
+  }
+  function request(immediate=false,quick=false){
+   invalidate();
+   if(dead||composing||view.closest('[hidden]'))return;
+   if(failed){
+    flag.hidden=false;flag.textContent='Retry preview';flag.onclick=()=>{failed=false;request(true)};
+    view.textContent=input.value;
+    return;
+   }
+   if(immediate)paint(input.value,serial);
+   else{
+    // Fast button feedback and bounded latency during sustained typing.
+    // Long proofs render in cancellable chunks instead of blocking input.
+    const now=performance.now();burst||=now;
+    const delay=quick?0:Math.max(0,Math.min(105,220-(now-burst)));
+    timeout=setTimeout(()=>paint(input.value,serial),delay);
+   }
+  }
+  view.addEventListener('click',e=>{
+   if(window.getSelection()?.toString())return;
+   const target=e.target.closest('.inline,.display,.invalid');
+   if(target)reveal(positions.get(target));
+  },opts);
+  input.addEventListener('compositionstart',()=>{composing=true;invalidate()},opts);
+  input.addEventListener('compositionend',()=>{composing=false;request()},opts);
+  input.addEventListener('input',e=>{if(!e.isComposing)request(false,e.inputType==='insertReplacementText')},opts);
+  function scheduleAlign(){
+   cancelAnimationFrame(scrollFrame);scrollFrame=requestAnimationFrame(align);
+  }
+  input.addEventListener('scroll',scheduleAlign,{...opts,passive:true});
+  input.addEventListener('keyup',e=>{
+   if(['Home','End','PageUp','PageDown'].includes(e.key)||input.scrollHeight===input.clientHeight&&e.key.startsWith('Arrow'))scheduleAlign();
+  },opts);
+  const resize=typeof ResizeObserver==='function'?new ResizeObserver(scheduleAlign):null;
+  resize?.observe(input);
+  for(const name of ['keyup','click','select','selectionchange'])input.addEventListener(name,mark,opts);
+  follow.addEventListener('change',align,opts);
+  request(true);
+  return {refresh:()=>request(true),destroy(){
+   dead=true;invalidate();cancelAnimationFrame(scrollFrame);events.abort();resize?.disconnect();mirror.remove();ranges=[];
+  }};
+ }
+ return {history,attach};
+})();
+
+// One textarea throughout all modes. Resizing, reading the exercise and
+// showing a preview never re-create the input or reset the undo stack.
+const Studio=(()=>{
+ const key='analysis.studio.preferences.v1';
+ function read(){
+  const prefs={smart:true,operators:false,follow:true,preview:true,panel:true};
+  try{
+   const config=JSON.parse(localStorage.getItem(key));
+   for(const k of Object.keys(prefs))if(typeof config?.[k]==='boolean')prefs[k]=config[k];
+  }catch{/* Editing works with site storage disabled. */}
+  return prefs;
+ }
+ const paths={
+  toolbox:'M3 4h18v16H3z M10 4v16 M6 8h1 M6 12h1 M6 16h1',
+  preview:'M2 12Q12-3 22 12Q12 27 2 12Z M15.5 12a3.5 3.5 0 1 1-7 0 3.5 3.5 0 1 1 7 0',
+  focus:'M9 4H4v5 M15 4h5v5 M9 20H4v-5 M15 20h5v-5',
+  restore:'M4 9h5V4 M20 9h-5V4 M4 15h5v5 M20 15h-5v5',
+  settings:'M4 6h5m4 0h7M4 12h10m4 0h2M4 18h2m4 0h10 M13 6a2 2 0 1 1-4 0 2 2 0 1 1 4 0 M18 12a2 2 0 1 1-4 0 2 2 0 1 1 4 0 M10 18a2 2 0 1 1-4 0 2 2 0 1 1 4 0',
+  attach:'M20 11l-8.2 8.2a5.5 5.5 0 0 1-7.8-7.8l9-9a3.8 3.8 0 0 1 5.4 5.4L9 17.2a2 2 0 0 1-2.8-2.8l8.6-8.6',
+  close:'M6 6l12 12M18 6L6 18',
+  keyboard:'M2 5h20v14H2z M5 9h.2 M8.5 9h.2 M12 9h.2 M15.5 9h.2 M19 9h.2 M5 12h.2 M8.5 12h.2 M12 12h.2 M15.5 12h.2 M19 12h.2 M8 15.5h8',
+  book:'M12 6v14M2 4q5-1 10 2 5-3 10-2v14q-5-1-10 2-5-3-10-2z',
+  left:'M19 12H5m6-6-6 6 6 6',right:'M5 12h14m-6-6 6 6-6 6'
+ };
+ const icon=name=>'<svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="'+paths[name]+'"/></svg>';
+ const options='<dialog id="studio-settings" aria-labelledby="settings-title">'+
+  '<header><h2 id="settings-title">Editor settings</h2><button id="close-settings" aria-label="Close settings">'+icon('close')+'</button></header>'+
+  '<label><input type="checkbox" id="smart-input">Smart input</label><p>Suggest commands, expand shortcuts and pair brackets as you type. Toolbox buttons work either way.</p>'+
+  '<label><input type="checkbox" id="operator-input">Operator shortcuts</label><p>In math, convert sequences like <code>-&gt;</code>, <code>&lt;=</code> and <code>!=</code> to LaTeX.</p>'+
+  '<label><input type="checkbox" id="follow-scroll">Follow the editor</label><p>Scroll the preview as you scroll your solution.</p>'+
+  '<h3>Keyboard shortcuts</h3><dl>'+
+  '<dt>Inline or display math</dt><dd><kbd>$</kbd> or <kbd>$$</kbd></dd>'+
+  '<dt>Choose a command</dt><dd><kbd>↑</kbd> <kbd>↓</kbd> <kbd>Tab</kbd></dd>'+
+  '<dt>Next or previous field</dt><dd><kbd>Tab</kbd> / <kbd>Shift</kbd> + <kbd>Tab</kbd></dd>'+
+  '<dt>Dismiss suggestions</dt><dd><kbd>Esc</kbd></dd>'+
+  '<dt>Save solution</dt><dd><kbd>Ctrl</kbd> or <kbd>⌘</kbd> + <kbd>Enter</kbd></dd></dl>'+
+  '<p>Inside math, type <code>ff</code>, <code>limn</code>, <code>eps</code> or <code>RR</code>, then press Tab. Find more shortcuts in the toolbox.</p>'+
+  '<p>Select text before inserting a fraction to use it as the numerator. Click a formula in the preview to edit its source.</p>'+
+  '<p>Attachments can be PNG, JPEG, WebP or PDF, up to 50 MiB each. Save a backup from My Problems before switching browsers.</p></dialog>';
+ const guide='<dialog id="shortcut-guide" aria-labelledby="guide-title">'+
+  '<header><h2 id="guide-title">Math shortcuts</h2><button id="close-guide" aria-label="Close shortcuts">'+icon('close')+'</button></header>'+
+  '<p>Inside math, type a shortcut and press Tab. Choose a row to insert it here.</p>'+
+  '<input type="search" id="guide-search" aria-label="Find a shortcut" placeholder="Search names, commands or shortcuts" autocomplete="off" spellcheck="false">'+
+  '<div id="guide-list"></div><p><kbd>Tab</kbd> Next field &nbsp; <kbd>Shift + Tab</kbd> Previous field &nbsp; <kbd>Esc</kbd> Close</p></dialog>';
+ const template=problem=>'<fieldset class="studio" aria-label="Solution editor">'+
+  '<div class="desk-header"><div class="desk-name"><button id="reference-toggle" aria-expanded="false" aria-controls="reference" hidden>'+icon('book')+' Problem '+id(problem)+'</button>'+
+  '<input type="text" id="solution-title" maxlength="200" autocomplete="off" aria-label="Solution title" placeholder="Solution title (optional)"></div>'+
+  '<div class="desk-switches">'+
+  '<button id="toggle-toolbox" aria-controls="math-toolbox">'+icon('toolbox')+'Toolbox</button>'+
+  '<button id="solution-preview" aria-controls="preview-pane" title="Toggle live preview">'+icon('preview')+'Preview</button>'+
+  '<button id="toggle-focus" aria-pressed="false" title="Focus mode">'+icon('focus')+'Focus</button>'+
+  '<button id="editor-options" aria-label="Editor settings and shortcuts" title="Editor settings and shortcuts" aria-haspopup="dialog">'+icon('settings')+'</button></div></div>'+
+  '<div id="reference" hidden></div>'+
+  '<div class="desk-grid">'+
+  '<div id="tool-shade" hidden></div><aside id="math-toolbox" aria-label="Math toolbox" hidden></aside>'+
+  '<section class="desk-pane write-pane"><div class="pane-head"><label for="solution-text">Write</label>'+
+  '<div id="slot-controls" hidden><button id="prev-slot" aria-label="Previous field" title="Previous field (Shift + Tab)">'+icon('left')+'</button>'+
+  '<button id="next-slot" title="Next field (Tab)">Next '+icon('right')+'</button></div>'+
+  '<div class="math-actions"><button id="insert-inline" title="Insert inline math ($…$)" aria-label="Insert inline math"><span>$</span> Inline</button>'+
+  '<button id="insert-display" title="Insert display math ($$…$$)" aria-label="Insert display math"><span>$$</span> Display</button></div></div>'+
+  '<div class="write-body"><textarea id="solution-text" rows="10" maxlength="200000" spellcheck="false" autocapitalize="off" autocorrect="off" autocomplete="off" placeholder="Write your proof or paste an image…"></textarea></div></section>'+
+  '<section id="preview-pane" class="desk-pane"><div class="pane-head"><span>Live preview</span><button id="math-issue" hidden></button></div>'+
+  '<div id="preview-content" tabindex="0" role="region" aria-label="Rendered solution" class="answer"></div></section>'+
+  '</div><div class="desk-bottom"><div class="desk-extras">'+
+  '<button id="attach-files">'+icon('attach')+'Attach Files</button><input id="solution-files" type="file" accept="image/png,image/jpeg,image/webp,application/pdf" multiple hidden>'+
+  '<button id="keyboard-help" title="Find a shortcut (Ctrl / ⌘ + /)" aria-label="Keyboard shortcuts" aria-haspopup="dialog">'+icon('keyboard')+'<span>Shortcuts</span></button></div>'+
+  '<div id="solution-status" role="status"></div><div class="desk-done">'+
+  '<button id="cancel-solution" title="Close and keep the draft">Cancel</button><button class="primary" id="save-solution" title="Save Solution (Ctrl / ⌘ + Enter)">Save Solution</button></div></div>'+
+  '<div id="editor-notice" role="status" class="note"></div><div class="actions"><button id="rescue" hidden>Download draft</button>'+
+  '<button id="abandon" hidden>Discard unsaved changes</button></div>'+
+  '<p class="note" id="file-note" role="status"></p><div id="solution-attachments"></div>'+
+  '<p class="desk-foot">Saved in this browser only. Back up your work in My Problems.</p>'+options+guide+'</fieldset>';
+ function setupGuide(insert,restore){
+  const dialog=$('shortcut-guide'),search=$('guide-search'),list=$('guide-list');
+  const rows=[];
+  function filter(){
+   const query=search.value.toLowerCase().trim().split(/\s+/);
+   let hits=0;
+   for(const row of rows){
+    row.el.hidden=!query.every(q=>row.terms.includes(q));if(!row.el.hidden)hits++;
+   }
+   list.classList.toggle('no-hits',!hits);list.scrollTop=0;
+  }
+  function open(){
+   if(!rows.length){
+    for(const item of Toolbox.items){
+     if(item.mode)continue;
+     const el=document.createElement('button');
+     const code=document.createElement('kbd'),name=document.createElement('span'),cmd=document.createElement('code');
+     code.textContent=item.key;name.textContent=item.name;
+     cmd.textContent=item.command||item.tex.replace(/[«»]/g,'');
+     el.type='button';el.append(code,name,cmd);el.title=cmd.textContent;
+     el.onclick=()=>{dialog.close();insert(item)};
+     list.append(el);
+     rows.push({el,terms:[item.group,item.tags,item.key,item.name,item.tex,item.command].join(' ').toLowerCase()});
+    }
+   }
+   search.value='';dialog.showModal();search.focus();filter();
+  }
+  search.oninput=filter;
+  search.onkeydown=e=>{
+   if(e.isComposing||e.keyCode===229)return;
+   const first=list.querySelector('button:not([hidden])');
+   if(e.key==='Enter'){e.preventDefault();first?.click()}
+   if(e.key==='ArrowDown'){e.preventDefault();first?.focus()}
+  };
+  $('close-guide').onclick=()=>dialog.close();
+  dialog.onclick=e=>{
+   if(e.target!==dialog)return;
+   const r=dialog.getBoundingClientRect();
+   if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close();
+  };
+  dialog.onclose=restore;
+  return {open,dialog};
+ }
+ function mount(box,problem){
+  const prefs=read(),abort=new AbortController(),opts={signal:abort.signal};
+  const input=$('solution-text'),view=$('preview-content'),studio=box.querySelector('.studio');
+  const preview=$('solution-preview'),tool=$('toggle-toolbox'),panel=$('math-toolbox'),shade=$('tool-shade');
+  const settings=$('studio-settings'),smart=$('smart-input'),operators=$('operator-input'),follow=$('follow-scroll');
+  const focus=$('toggle-focus'),ref=$('reference-toggle'),original=$('reference'),notice=$('editor-notice');
+  const compact=matchMedia('(max-width:1099px)');
+  let typing,toolbox,proof,disposed=false,noticeTimer,focusMode=false;
+  const persist=()=>{try{localStorage.setItem(key,JSON.stringify(prefs))}catch{/* Session only. */}};
+  const say=msg=>{
+   clearTimeout(noticeTimer);notice.textContent=msg;
+   if(msg)noticeTimer=setTimeout(()=>notice.textContent='',5000);
+  };
+  const active=()=>box.isConnected&&!disposed&&!studio.disabled;
+  const returnToInput=()=>{if(active())input.focus({preventScroll:true})};
+  const shortcuts=setupGuide(item=>typing?.insert(item),returnToInput);
+  // On mobile the software keyboard can cover much of the layout viewport.
+  // Keep the toolbox and the source line visible within the visual viewport.
+  function viewport(event){
+   const v=window.visualViewport;
+   if(!v||v.scale!==1)return;
+   const keyboard=innerHeight-v.height>100&&compact.matches;
+   studio.classList.toggle('with-keyboard',keyboard);
+   studio.style.setProperty('--usable',Math.floor(v.height)+'px');
+   studio.style.setProperty('--visible-top',Math.floor(v.offsetTop)+'px');
+   if(event?.type==='resize'&&keyboard&&document.activeElement===input&&panel.hidden){
+    const rect=input.getBoundingClientRect();
+    if(rect.top<v.offsetTop+8||rect.bottom>v.offsetTop+v.height-20)
+     input.closest('.desk-grid').scrollIntoView({block:'start'});
+   }
+  }
+  viewport();
+  window.visualViewport?.addEventListener('resize',viewport,opts);
+  window.visualViewport?.addEventListener('scroll',viewport,opts);
+  function changePreview(open){
+   $('preview-pane').hidden=!open;
+   studio.classList.toggle('no-preview',!open);
+   preview.setAttribute('aria-pressed',String(open));
+   proof?.refresh();
+  }
+  function changePanel(open){
+   panel.hidden=!open;
+   shade.hidden=!open||!compact.matches;
+   studio.classList.toggle('with-toolbox',open);
+   tool.setAttribute('aria-pressed',String(open));
+   tool.setAttribute('aria-expanded',String(open));
+   if(open&&!toolbox){
+    try{toolbox=Toolbox.mount(panel,item=>typing?.insert(item))}
+    catch{panel.textContent='The toolbox is unavailable. You can still enter LaTeX directly.'}
+   }
+  }
+  function reference(open){
+   if(open&&!original.hasChildNodes()){
+    const statement=document.querySelector('#body .statement');
+    if(statement)original.append(statement.cloneNode(true));
+   }
+   original.hidden=!open;ref.setAttribute('aria-expanded',String(open));
+   if(open)fitMath();
+  }
+  function setFocus(on){
+   focusMode=on;app.classList.toggle('desk-focused',on);
+   focus.innerHTML=icon(on?'restore':'focus')+(on?'Exit focus':'Focus');
+   focus.setAttribute('aria-pressed',String(on));
+   ref.hidden=!on;if(!on)reference(false);
+   fitMath();
+   box.scrollIntoView({block:on?'start':'nearest'});returnToInput();
+  }
+  function showSettings(){
+   if(compact.matches)changePanel(false);
+   settings.showModal();settings.scrollTop=0;
+  }
+  function toggleSmart(){
+   operators.disabled=!smart.checked;
+   typing?.setSmart(smart.checked);typing?.setOperators(smart.checked&&operators.checked);
+   prefs.smart=smart.checked;prefs.operators=operators.checked;persist();
+  }
+  app.classList.add('desk-active');
+  smart.checked=prefs.smart;operators.checked=prefs.operators;
+  operators.disabled=!smart.checked;follow.checked=prefs.follow;
+  smart.onchange=operators.onchange=toggleSmart;
+  follow.onchange=()=>{prefs.follow=follow.checked;persist()};
+  preview.onclick=()=>{changePreview(prefs.preview=!prefs.preview);persist()};
+  for(const b of [preview,tool,ref])b.onmousedown=e=>{
+   if(document.activeElement===input&&(!compact.matches||b!==tool))e.preventDefault();
+  };
+  tool.onclick=()=>{
+   changePanel(panel.hidden);
+   if(!compact.matches){prefs.panel=!panel.hidden;persist()}
+   else if(!panel.hidden)panel.querySelector('button')?.focus({preventScroll:true});
+   else returnToInput();
+  };
+  shade.onclick=()=>{changePanel(false);returnToInput()};
+  compact.addEventListener('change',()=>changePanel(!compact.matches&&prefs.panel),opts);
+  focus.onclick=()=>setFocus(!focusMode);
+  ref.onclick=()=>reference(original.hidden);
+  $('editor-options').onclick=showSettings;
+  $('keyboard-help').onclick=shortcuts.open;
+  $('close-settings').onclick=()=>settings.close();
+  settings.onclose=returnToInput;
+  settings.onclick=e=>{
+   if(e.target!==settings)return;
+   const r=settings.getBoundingClientRect();
+   if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)settings.close();
+  };
+  function keepSelection(btn,run){
+   btn.onmousedown=e=>e.preventDefault();
+   btn.onclick=run;
+  }
+  changePreview(prefs.preview);
+  try{
+   proof=ProofView.attach(input,view,$('math-issue'),follow);
+  }catch{say('Preview unavailable. You can still edit and save your solution.')}
+  try{
+   typing=Writing.mount(input,{
+    items:Toolbox.items,smart:prefs.smart,operators:prefs.smart&&prefs.operators,
+    onStep:show=>$('slot-controls').hidden=!show,onNotice:say,
+    onUse(item){
+     if(toolbox)toolbox.remember(item);else Toolbox.remember(item);
+     if(compact.matches&&!panel.hidden)changePanel(false);
+    }
+   });
+   changePanel(!compact.matches&&prefs.panel);
+   keepSelection($('insert-inline'),()=>typing.insert(Toolbox.items.find(t=>t.mode==='inline')));
+   keepSelection($('insert-display'),()=>typing.insert(Toolbox.items.find(t=>t.mode==='display')));
+   keepSelection($('prev-slot'),()=>typing.step(true));
+   keepSelection($('next-slot'),()=>typing.step(false));
+  }catch{
+   say('Typing assistance unavailable. You can still write and save LaTeX.');
+   for(const id of ['insert-inline','insert-display','toggle-toolbox'])$(id).disabled=true;
+  }
+  input.addEventListener('keydown',e=>{
+   if(e.defaultPrevented||e.isComposing||e.keyCode===229)return;
+   if(e.key==='Enter'&&(e.metaKey||e.ctrlKey)){
+    e.preventDefault();if(!e.repeat)$('save-solution').click();
+   }
+   if(e.key==='/'&&(e.metaKey||e.ctrlKey)){
+    e.preventDefault();if(!e.repeat)shortcuts.open();
+   }
+  },opts);
+  document.addEventListener('keydown',e=>{
+   if(!active()||e.defaultPrevented||settings.open||shortcuts.dialog.open||e.isComposing||e.key!=='Escape')return;
+   if(!panel.hidden&&compact.matches){changePanel(false);returnToInput()}
+   else if(focusMode)setFocus(false);
+  },opts);
+  input.focus({preventScroll:true});
+  requestAnimationFrame(()=>{
+   if(!active())return;
+   const rect=box.getBoundingClientRect();
+   if(rect.bottom>innerHeight||rect.top<0)box.scrollIntoView({block:rect.height>innerHeight?'start':'end'});
+  });
+  return {destroy(){
+   disposed=true;clearTimeout(noticeTimer);abort.abort();
+   app.classList.remove('desk-active','desk-focused');
+   for(const child of [proof,typing,toolbox]){
+    try{child?.destroy()}catch{/* Never leave a committed solution in the editor. */}
+   }
+  }};
+ }
+ return {template,mount};
+})();
+
 const Solutions=(()=>{
  let editor=null,urls=new Set();
- const macros={'\\R':'\\mathbb{R}','\\N':'\\mathbb{N}','\\Z':'\\mathbb{Z}','\\Q':'\\mathbb{Q}','\\C':'\\mathbb{C}'};
  const date=t=>new Date(t).toLocaleString('en-US',{dateStyle:'medium',timeStyle:'short'});
  const bytes=n=>n>=1048576?(n/1048576).toFixed(1)+' MiB':Math.max(1,Math.ceil(n/1024))+' KiB';
  const node=(tag,parent,cls='',text='')=>{
@@ -1786,33 +3507,6 @@ const Solutions=(()=>{
  };
  function button(parent,cls,text,action){
   const b=node('button',parent,cls,text);b.type='button';b.onclick=action;return b;
- }
- // Only KaTeX output is markup. User text, filenames and parsing errors are text nodes.
- function render(parent,text){
-  parent.replaceChildren();
-  let start=0,i=0,failed=false,count=0;
-  const plain=s=>parent.append(document.createTextNode(s));
-  while(i<text.length){
-   if(text[i]==='\\'&&text[i+1]==='$'){plain(text.slice(start,i)+'$');i+=2;start=i;continue}
-   if(text[i]!=='$'){i++;continue}
-   const display=text[i+1]==='$',sep=display?'$$':'$',begin=i+sep.length;
-   let j=begin;
-   while(j<text.length&&!text.startsWith(sep,j))j+=text[j]==='\\'?2:1;
-   if(j>=text.length){failed=true;break}
-   plain(text.slice(start,i));
-   const raw=text.slice(begin,j);start=j+sep.length;
-   try{
-    if(!raw.trim()||raw.length>8000||++count>400)throw Error();
-    const markup=katex.renderToString(raw,{displayMode:display,output:'mathml',trust:false,strict:'ignore',
-      throwOnError:true,maxSize:20,maxExpand:500,macros:{...macros}});
-    node('span',parent,display?'display':'inline').innerHTML=markup;
-   }catch{
-    failed=true;node('span',parent,'invalid',text.slice(i,start));
-   }
-   i=start;
-  }
-  plain(text.slice(start));
-  if(failed)node('p',parent,'note','Some math could not be rendered. Your original input is preserved.');
  }
  function release(container){
   for(const a of container.querySelectorAll('a[data-local]'))if(urls.delete(a.href))URL.revokeObjectURL(a.href);
@@ -1861,7 +3555,7 @@ const Solutions=(()=>{
     const el=node('section',historyBox,'entry');
     node('h3',el,'',r.title||'Solution '+(entries.length-i));
     node('div',el,'note',date(r.updated));
-    render(node('div',el,'answer'),r.text);
+    ProofView.history(node('div',el,'answer'),r.text);
     for(const f of r.files)fileView(f,el);
     const controls=node('div',el,'actions');
     button(controls,'edit-solution','Edit',()=>start(r));
@@ -1925,17 +3619,9 @@ const Solutions=(()=>{
     if(blob&&files.includes(f))blobs.set(f.id,blob);
    }catch{/* Saving will report any missing attachment and preserve the draft. */}
   }));
-  box.innerHTML='<fieldset><legend class="note">Only in this browser. Back up your work in My Problems.</legend>'+
-   '<label class="field" for="solution-title">Title (optional)</label><input id="solution-title" type="text" maxlength="200" autocomplete="off">'+
-   '<label class="field" for="solution-text">Solution</label><textarea rows="9" id="solution-text" maxlength="200000" spellcheck="false" placeholder="Write a proof or paste a screenshot."></textarea>'+
-   '<p class="note">Use $…$ for inline math and $$…$$ for display math. PNG, JPEG, WebP or PDF up to 50 MiB each.</p>'+
-   '<div class="actions tools"><button id="solution-preview" aria-expanded="false" aria-controls="preview-content">Preview</button><button id="attach-files">Attach Files</button>'+
-   '<input id="solution-files" type="file" accept="image/png,image/jpeg,image/webp,application/pdf" multiple hidden></div>'+
-   '<div id="preview-content" class="answer" hidden></div><div id="solution-attachments"></div><p class="note" id="file-note" role="status"></p>'+
-   '<div id="solution-status" role="status"></div><div class="actions"><button class="primary" id="save-solution">Save Solution</button><button id="cancel-solution" title="Close and keep the draft">Cancel</button>'+
-   '<button id="rescue" hidden>Download draft</button><button id="abandon" hidden>Discard unsaved changes</button></div></fieldset>';
+  box.innerHTML=Studio.template(problem);
   const title=$('solution-title'),body=$('solution-text'),fileInput=$('solution-files'),filesBox=$('solution-attachments'),
-   note=$('file-note'),status=$('solution-status'),preview=$('solution-preview'),view=$('preview-content'),
+   note=$('file-note'),status=$('solution-status'),
    fieldset=box.querySelector('fieldset'),rescue=$('rescue'),abandon=$('abandon');
   title.value=record.title;body.value=record.text;
   const snapshot=()=>({...record,files:[...files],title:title.value,text:body.value,updated:Date.now()});
@@ -1972,7 +3658,7 @@ const Solutions=(()=>{
    closing=(async()=>{
     await reading;
     if(!await save(publish)){fieldset.disabled=false;closing=null;return false}
-    editor=null;
+    desk.destroy();editor=null;
     close((publish?'Solution saved.':persisted?'Draft saved.':'')+(conflict?' A concurrent edit was kept separately.':''));
     return true;
    })();
@@ -2002,14 +3688,8 @@ const Solutions=(()=>{
     fileWork--;attachments();note.textContent=failures.join(' ');
    });
   }
-  function hidePreview(){
-   view.hidden=true;preview.textContent='Preview';preview.setAttribute('aria-expanded','false');
-  }
-  body.oninput=()=>{hidePreview();changed()};title.oninput=changed;
-  preview.onclick=()=>{
-   if(!view.hidden)return hidePreview();
-   render(view,body.value);view.hidden=false;preview.textContent='Hide Preview';preview.setAttribute('aria-expanded','true');
-  };
+  // The plain textarea is authoritative even if a preview or a helper fails.
+  body.oninput=changed;title.oninput=changed;
   $('attach-files').onclick=()=>fileInput.click();
   fileInput.onchange=()=>{add([...fileInput.files]);fileInput.value=''};
   body.onpaste=e=>{
@@ -2031,12 +3711,13 @@ const Solutions=(()=>{
   };
   abandon.onclick=async()=>{
    if(!confirm('Discard unsaved changes and keep the last saved version?'))return;
-   fieldset.disabled=true;await reading;clearTimeout(timer);await pending;editor=null;close('Editor closed.');
+   fieldset.disabled=true;await reading;clearTimeout(timer);await pending;desk.destroy();editor=null;close('Editor closed.');
   };
   if(!initial&&!files.length)Notebook.probe().catch(()=>{
    if(body.isConnected&&!version)state('Local storage is unavailable. Download your draft before leaving.',true);
   });
-  attachments();body.focus();
+  attachments();
+  const desk=Studio.mount(box,problem);
   return {dirty,finish,flush:()=>{if(!closing&&dirty())save(false)}};
  }
  window.addEventListener('beforeunload',e=>{

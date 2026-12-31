@@ -1,0 +1,61 @@
+/* Desktop sidebar and collapsible narrow-screen symbol palette. */
+.tb-palette{
+ display:flex;flex-direction:column;width:100%;height:100%;min-width:0;min-height:0;
+ font:14px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;color:#151515;background:white;border-radius:inherit;
+}
+.tb-palette :is(button,select,input){margin:0;color:inherit;font:inherit;box-shadow:none;min-width:0}
+.tb-palette button{display:flex;align-items:center;justify-content:center;border:0;padding:0;background:white;border-radius:4px}
+.tb-palette button:hover{color:#111;background:#eee}
+.tb-palette button:active{background:#ddd}
+.tb-palette :focus-visible{outline:2px solid #171717;outline-offset:-2px}
+.tb-palette .tb-search{padding:0 13px;display:flex;align-items:center;gap:9px;border-bottom:1px solid #ddd;flex:0 0 48px}
+.tb-palette .tb-search:focus-within{border-bottom-color:#222}
+.tb-palette .tb-search svg{color:#666;flex-shrink:0}
+.tb-palette .tb-search input[type=search]{background:transparent;border:0;outline:none;flex:auto;padding:0;min-height:35px;width:0}
+.tb-palette .tb-search input::placeholder{color:#676767;opacity:1}
+.tb-palette button.tb-close{display:none}
+@media(max-width:1099px){
+ .tb-palette button.tb-close{display:flex;flex:0 0 40px;height:40px;margin-right:-8px}
+}
+.tb-palette .tb-nav{display:flex;align-items:center;gap:2px;padding:8px 8px 6px}
+.tb-palette .tb-nav select{
+ flex:auto;min-width:0;max-width:100%;min-height:34px;font-size:13px;font-weight:600;
+ padding:4px;border:1px solid #dedede;border-radius:4px;text-overflow:ellipsis;
+}
+.tb-palette .tb-nav select:hover{background:#f4f4f4}
+.tb-palette .tb-nav button{color:#555;flex:0 0 33px;min-height:33px}
+.tb-palette .tb-nav button[aria-pressed=true],.tb-palette button.tb-edit[aria-pressed=true]{background:#181818;color:#fff}
+.tb-palette .tb-scroll{position:relative;overflow:auto;flex:1 1 auto;min-height:0;scrollbar-width:thin;overscroll-behavior:contain}
+.tb-palette .tb-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;padding:1px 10px 10px}
+.tb-palette .tb-symbol{position:relative;min-height:42px;font-size:19px;line-height:1.25;padding:4px 1px;background:#f7f7f7;color:#111}
+.tb-palette .tb-symbol:hover{background:#e9e9e9}
+.tb-palette .tb-symbol:active{background:#d9d9d9}
+.tb-palette .tb-symbol .katex{pointer-events:none;display:block;line-height:1.15}
+.tb-palette .tb-symbol math{font-family:"Cambria Math","STIX Two Math",math}
+.tb-palette .tb-span2{grid-column:span 2;font-size:17px}
+.tb-palette .tb-span4{grid-column:span 4;font-size:17px}
+.tb-palette .tb-pinned::after,.tb-palette .tb-pinning button::after{
+ content:"★";position:absolute;top:2px;right:2px;font:10px/1.1 "Segoe UI Symbol",sans-serif;color:#222;
+}
+.tb-palette .tb-pinning button:not(.tb-pinned)::after{content:"☆";color:#777}
+.tb-palette .tb-pinning button.tb-pinned{box-shadow:inset 0 0 0 1px #555}
+.tb-palette .tb-blank{padding:4px 14px;color:#555;font-size:13px;line-height:1.6}
+.tb-palette .tb-info{padding:7px 12px;border-top:1px solid #ddd;font-size:12px;color:#5a5a5a}
+.tb-palette .tb-hint{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:5px;align-content:center;min-height:36px;white-space:pre-line}
+.tb-palette .tb-hint :is(span,code){white-space:nowrap;text-overflow:ellipsis;min-width:0;overflow:hidden}
+.tb-palette .tb-hint span{color:#222;font-weight:500}
+.tb-palette .tb-hint code{grid-column:1/-1}
+.tb-palette .tb-hint :is(kbd,code){font:12px/1.5 Consolas,"SFMono-Regular",monospace}
+.tb-palette button.tb-edit{min-height:29px;padding:3px 6px;gap:6px;margin-left:-5px;color:#333}
+.tb-palette .tb-edit svg{width:14px;height:14px}
+.tb-palette .tb-live{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:767px),(pointer:coarse){
+ .tb-palette .tb-symbol{min-height:44px}
+ .tb-palette .tb-nav button{flex:0 0 40px;min-height:40px}
+ .tb-palette .tb-search input[type=search]{font-size:16px}
+ .tb-palette button.tb-edit{min-height:36px}
+}
+@media(max-width:767px) and (max-height:460px){
+ .tb-palette .tb-hint{display:none}
+ .tb-palette .tb-info{padding-block:2px}
+}

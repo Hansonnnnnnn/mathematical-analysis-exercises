@@ -59,9 +59,9 @@ def generate(db):
  errors=json.loads(read(C/'edition-errors.json'));assert not errors,errors
  html={n:preserve_alphabets(h)for n,h in json.loads(read(C/'edition-rendered.json')).items()}
  assert set(map(int,html))==set(range(1,len(db)+1))
- styles='\n'.join(read(T/f) for f in ['m3.css','search.css','solutions.css'])
+ styles='\n'.join(read(T/f) for f in ['m3.css','search.css','solutions.css','studio.css','toolbox.css','writing.css'])
  head=read(T/'layout.html').replace('</style>',styles+'\n</style>')
- modules='\n'.join(read(T/f) for f in ['search.js','notebook.js','backup.js','solutions.js'])
+ modules='\n'.join(read(T/f) for f in ['search.js','notebook.js','backup.js','toolbox.js','writing.js','proof.js','studio.js','solutions.js'])
  script=read(T/'complete.js').replace('__MAX_ID__',str(len(db))).replace('/* APP_MODULES */',modules)
  assert not any('katex-error' in item for item in html.values())
  data=bundle(dict(catalog=catalog,books=books,edited=html,supplement={},sourceNotes=notes,searchText=[r['statement'] for r in db]))
