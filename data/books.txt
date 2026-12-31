@@ -1,0 +1,21 @@
+Hardy|G. H. Hardy|A Course of Pure Mathematics|3rd ed. (1921)
+Tao I|Terence Tao|Analysis I|3rd ed.
+Abbott|Stephen Abbott|Understanding Analysis|2nd ed.
+Gelbaum & Olmsted|Bernard R. Gelbaum and John M. H. Olmsted|Counterexamples in Analysis|Dover reissue (2003)
+Bartle & Sherbert|Robert G. Bartle and Donald R. Sherbert|Introduction to Real Analysis|4th ed.
+Spivak|Michael Spivak|Calculus|4th ed. (2008)
+Courant I|Richard Courant|Differential and Integral Calculus I|2nd ed., 1961 printing
+Courant II|Richard Courant|Differential and Integral Calculus II|1961 printing
+Pólya & Szegő I|George Pólya and Gábor Szegő|Problems and Theorems in Analysis I|English ed., 1976 printing
+Lebl I|Jiří Lebl|Basic Analysis I|v6.3 (2026)
+Lebl II|Jiří Lebl|Basic Analysis II|v6.3 (2026)
+Apostol|Tom M. Apostol|Mathematical Analysis|2nd ed.
+Pólya & Szegő II|George Pólya and Gábor Szegő|Problems and Theorems in Analysis II|Front matter only
+Rudin|Walter Rudin|Principles of Mathematical Analysis|3rd ed.
+Demidovich|B. Demidovich (ed.)|Problems in Mathematical Analysis|Mir, 2nd printing
+Kaczor & Nowak I (?)|W. J. Kaczor and M. T. Nowak (attribution provisional)|Problems in Mathematical Analysis I|PDF metadata and body agree, cover credits A. D. Godase
+Pugh|Charles C. Pugh|Real Mathematical Analysis|2nd ed.
+Ross|Kenneth A. Ross|Elementary Analysis: The Theory of Calculus|2nd ed.
+Tao II|Terence Tao|Analysis II|Hindustan Book Agency (2006)
+Zorich I|Vladimir A. Zorich|Mathematical Analysis I|2nd ed.
+Zorich II|Vladimir A. Zorich|Mathematical Analysis II|2nd ed.

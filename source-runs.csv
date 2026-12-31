@@ -1,0 +1,728 @@
+﻿Book,Chapter or grouping,Number prefix,First,Last,Numbered positions,Internal gaps
+Rudin,1,,1,20,20,0
+Rudin,2,,1,30,30,0
+Rudin,3,,1,25,25,0
+Rudin,4,,1,26,26,0
+Rudin,5,,1,29,29,0
+Rudin,6,,1,19,19,0
+Rudin,7,,1,26,26,0
+Rudin,8,,1,31,31,0
+Rudin,9,,1,31,31,0
+Rudin,10,,1,32,32,0
+Rudin,11,,1,18,18,0
+Abbott,1,1.2.,1,13,13,0
+Abbott,1,1.3.,1,11,11,0
+Abbott,1,1.4.,1,8,8,0
+Abbott,1,1.5.,1,11,11,0
+Abbott,1,1.6.,1,10,10,0
+Abbott,2,2.2.,1,8,8,0
+Abbott,2,2.3.,1,13,13,0
+Abbott,2,2.4.,1,10,10,0
+Abbott,2,2.5.,1,9,9,0
+Abbott,2,2.6.,1,7,7,0
+Abbott,2,2.7.,1,14,14,0
+Abbott,2,2.8.,1,7,7,0
+Abbott,3,3.2.,1,15,15,0
+Abbott,3,3.3.,1,13,13,0
+Abbott,3,3.4.,1,9,9,0
+Abbott,3,3.5.,1,10,10,0
+Abbott,4,4.2.,1,11,11,0
+Abbott,4,4.3.,1,14,14,0
+Abbott,4,4.4.,1,14,14,0
+Abbott,4,4.5.,1,8,8,0
+Abbott,4,4.6.,1,11,11,0
+Abbott,5,5.2.,1,12,12,0
+Abbott,5,5.3.,1,12,12,0
+Abbott,5,5.4.,1,8,8,0
+Abbott,6,6.2.,1,15,15,0
+Abbott,6,6.3.,1,7,7,0
+Abbott,6,6.4.,1,10,10,0
+Abbott,6,6.5.,1,11,11,0
+Abbott,6,6.6.,1,10,10,0
+Abbott,6,6.7.,1,11,11,0
+Abbott,7,7.2.,1,7,7,0
+Abbott,7,7.3.,1,9,9,0
+Abbott,7,7.4.,1,11,11,0
+Abbott,7,7.5.,1,11,11,0
+Abbott,7,7.6.,1,19,19,0
+Abbott,8,8.1.,1,14,14,0
+Abbott,8,8.2.,1,18,18,0
+Abbott,8,8.3.,1,13,13,0
+Abbott,8,8.4.,1,23,23,0
+Abbott,8,8.5.,1,11,11,0
+Abbott,8,8.6.,1,9,9,0
+Tao I,2,2.2.,1,6,6,0
+Tao I,2,2.3.,1,5,5,0
+Tao I,3,3.1.,1,11,11,0
+Tao I,3,3.2.,1,3,3,0
+Tao I,3,3.3.,1,8,8,0
+Tao I,3,3.4.,1,11,11,0
+Tao I,3,3.5.,1,13,13,0
+Tao I,3,3.6.,1,10,10,0
+Tao I,4,4.1.,1,8,8,0
+Tao I,4,4.2.,1,6,6,0
+Tao I,4,4.3.,1,5,5,0
+Tao I,4,4.4.,1,3,3,0
+Tao I,5,5.1.,1,1,1,0
+Tao I,5,5.2.,1,2,2,0
+Tao I,5,5.3.,1,5,5,0
+Tao I,5,5.4.,1,8,8,0
+Tao I,5,5.5.,1,5,5,0
+Tao I,5,5.6.,1,3,3,0
+Tao I,6,6.1.,1,10,10,0
+Tao I,6,6.2.,1,2,2,0
+Tao I,6,6.3.,1,4,4,0
+Tao I,6,6.4.,1,10,10,0
+Tao I,6,6.5.,1,3,3,0
+Tao I,6,6.6.,1,5,5,0
+Tao I,6,6.7.,1,1,1,0
+Tao I,7,7.1.,1,5,5,0
+Tao I,7,7.2.,1,6,6,0
+Tao I,7,7.3.,1,3,3,0
+Tao I,7,7.4.,1,1,1,0
+Tao I,7,7.5.,1,3,3,0
+Tao I,8,8.1.,1,10,10,0
+Tao I,8,8.2.,1,6,6,0
+Tao I,8,8.3.,1,5,5,0
+Tao I,8,8.4.,1,3,3,0
+Tao I,8,8.5.,1,20,20,0
+Tao I,9,9.1.,1,15,15,0
+Tao I,9,9.2.,1,1,1,0
+Tao I,9,9.3.,1,5,5,0
+Tao I,9,9.4.,1,7,7,0
+Tao I,9,9.5.,1,1,1,0
+Tao I,9,9.6.,1,1,1,0
+Tao I,9,9.7.,1,2,2,0
+Tao I,9,9.8.,1,5,5,0
+Tao I,9,9.9.,1,6,6,0
+Tao I,9,9.10.,1,1,1,0
+Tao I,10,10.1.,1,7,7,0
+Tao I,10,10.2.,1,7,7,0
+Tao I,10,10.3.,1,5,5,0
+Tao I,10,10.4.,1,3,3,0
+Tao I,10,10.5.,1,2,2,0
+Tao I,11,11.1.,1,4,4,0
+Tao I,11,11.2.,1,4,4,0
+Tao I,11,11.3.,1,5,5,0
+Tao I,11,11.4.,1,4,4,0
+Tao I,11,11.5.,1,1,1,0
+Tao I,11,11.6.,1,5,5,0
+Tao I,11,11.8.,1,5,5,0
+Tao I,11,11.9.,1,3,3,0
+Tao I,11,11.10.,1,4,4,0
+Tao I,A,A.1.,1,6,6,0
+Tao I,A,A.5.,1,1,1,0
+Tao I,A,A.7.,1,1,1,0
+Tao I,B,B.1.,1,1,1,0
+Tao I,B,B.2.,1,4,4,0
+Tao II,12,12.1.,1,16,16,0
+Tao II,12,12.2.,1,4,4,0
+Tao II,12,12.3.,1,1,1,0
+Tao II,12,12.4.,1,8,8,0
+Tao II,12,12.5.,1,15,15,0
+Tao II,13,13.1.,1,7,7,0
+Tao II,13,13.2.,1,11,11,0
+Tao II,13,13.3.,1,6,6,0
+Tao II,13,13.4.,1,10,10,0
+Tao II,13,13.5.,1,17,17,0
+Tao II,14,14.1.,1,6,6,0
+Tao II,14,14.2.,1,4,4,0
+Tao II,14,14.3.,1,8,8,0
+Tao II,14,14.4.,1,4,4,0
+Tao II,14,14.5.,1,3,3,0
+Tao II,14,14.6.,1,1,1,0
+Tao II,14,14.7.,1,2,2,0
+Tao II,14,14.8.,1,8,8,0
+Tao II,15,15.1.,1,2,2,0
+Tao II,15,15.2.,1,8,8,0
+Tao II,15,15.3.,1,1,1,0
+Tao II,15,15.5.,1,10,10,0
+Tao II,15,15.6.,1,16,16,0
+Tao II,15,15.7.,1,10,10,0
+Tao II,16,16.1.,1,3,3,0
+Tao II,16,16.2.,1,6,6,0
+Tao II,16,16.3.,1,3,3,0
+Tao II,16,16.4.,1,3,3,0
+Tao II,16,16.5.,1,6,6,0
+Tao II,17,17.1.,1,4,4,0
+Tao II,17,17.2.,1,2,2,0
+Tao II,17,17.3.,1,4,4,0
+Tao II,17,17.4.,1,5,5,0
+Tao II,17,17.5.,1,1,1,0
+Tao II,17,17.6.,1,8,8,0
+Tao II,17,17.7.,1,3,3,0
+Tao II,18,18.2.,1,6,6,0
+Tao II,18,18.4.,1,10,10,0
+Tao II,18,18.5.,1,5,5,0
+Tao II,19,19.1.,1,3,3,0
+Tao II,19,19.2.,1,11,11,0
+Tao II,19,19.3.,1,3,3,0
+Lebl I,0,0.3.,1,27,27,0
+Lebl I,1,1.1.,1,14,14,0
+Lebl I,1,1.2.,1,17,17,0
+Lebl I,1,1.3.,1,9,9,0
+Lebl I,1,1.4.,1,10,10,0
+Lebl I,1,1.5.,1,9,9,0
+Lebl I,2,2.1.,1,23,23,0
+Lebl I,2,2.2.,1,16,16,0
+Lebl I,2,2.3.,1,20,20,0
+Lebl I,2,2.4.,1,9,9,0
+Lebl I,2,2.5.,1,17,17,0
+Lebl I,2,2.6.,1,15,15,0
+Lebl I,3,3.1.,1,16,16,0
+Lebl I,3,3.2.,1,19,19,0
+Lebl I,3,3.3.,1,17,17,0
+Lebl I,3,3.4.,1,17,17,0
+Lebl I,3,3.5.,1,9,9,0
+Lebl I,3,3.6.,1,15,15,0
+Lebl I,4,4.1.,1,16,16,0
+Lebl I,4,4.2.,1,15,15,0
+Lebl I,4,4.3.,1,11,11,0
+Lebl I,4,4.4.,1,8,8,0
+Lebl I,5,5.1.,1,15,15,0
+Lebl I,5,5.2.,1,18,18,0
+Lebl I,5,5.3.,1,13,13,0
+Lebl I,5,5.4.,1,11,11,0
+Lebl I,5,5.5.,1,14,14,0
+Lebl I,6,6.1.,1,14,14,0
+Lebl I,6,6.2.,1,22,22,0
+Lebl I,6,6.3.,1,9,9,0
+Lebl I,7,7.1.,1,13,13,0
+Lebl I,7,7.2.,1,18,18,0
+Lebl I,7,7.3.,1,14,14,0
+Lebl I,7,7.4.,1,20,20,0
+Lebl I,7,7.5.,1,18,18,0
+Lebl I,7,7.6.,1,11,11,0
+Lebl II,8,8.1.,1,20,20,0
+Lebl II,8,8.2.,1,19,19,0
+Lebl II,8,8.3.,1,16,16,0
+Lebl II,8,8.4.,1,10,10,0
+Lebl II,8,8.5.,1,11,11,0
+Lebl II,8,8.6.,1,7,7,0
+Lebl II,9,9.1.,1,9,9,0
+Lebl II,9,9.2.,1,15,15,0
+Lebl II,9,9.3.,1,10,10,0
+Lebl II,10,10.1.,1,13,13,0
+Lebl II,10,10.2.,1,9,9,0
+Lebl II,10,10.3.,1,16,16,0
+Lebl II,10,10.4.,1,13,13,0
+Lebl II,10,10.5.,1,9,9,0
+Lebl II,10,10.6.,1,7,7,0
+Lebl II,10,10.7.,1,6,6,0
+Lebl II,11,11.1.,1,9,9,0
+Lebl II,11,11.2.,1,10,10,0
+Lebl II,11,11.3.,1,11,11,0
+Lebl II,11,11.4.,1,11,11,0
+Lebl II,11,11.5.,1,7,7,0
+Lebl II,11,11.6.,1,11,11,0
+Lebl II,11,11.7.,1,14,14,0
+Lebl II,11,11.8.,1,13,13,0
+Bartle & Sherbert,1,1.1.,1,24,24,0
+Bartle & Sherbert,1,1.2.,1,20,20,0
+Bartle & Sherbert,1,1.3.,1,13,13,0
+Bartle & Sherbert,2,2.1.,1,26,26,0
+Bartle & Sherbert,2,2.2.,1,19,19,0
+Bartle & Sherbert,2,2.3.,1,14,14,0
+Bartle & Sherbert,2,2.4.,1,19,19,0
+Bartle & Sherbert,2,2.5.,1,17,17,0
+Bartle & Sherbert,3,3.1.,1,18,18,0
+Bartle & Sherbert,3,3.2.,1,24,24,0
+Bartle & Sherbert,3,3.3.,1,16,16,0
+Bartle & Sherbert,3,3.4.,1,19,19,0
+Bartle & Sherbert,3,3.5.,1,14,14,0
+Bartle & Sherbert,3,3.6.,1,10,10,0
+Bartle & Sherbert,3,3.7.,1,18,18,0
+Bartle & Sherbert,4,4.1.,1,17,17,0
+Bartle & Sherbert,4,4.2.,1,15,15,0
+Bartle & Sherbert,4,4.3.,1,13,13,0
+Bartle & Sherbert,5,5.1.,1,15,15,0
+Bartle & Sherbert,5,5.2.,1,15,15,0
+Bartle & Sherbert,5,5.3.,1,19,19,0
+Bartle & Sherbert,5,5.4.,1,16,16,0
+Bartle & Sherbert,5,5.5.,1,10,10,0
+Bartle & Sherbert,5,5.6.,1,15,15,0
+Bartle & Sherbert,6,6.1.,1,17,17,0
+Bartle & Sherbert,6,6.2.,1,20,20,0
+Bartle & Sherbert,6,6.3.,1,14,14,0
+Bartle & Sherbert,6,6.4.,1,24,24,0
+Bartle & Sherbert,7,7.1.,1,15,15,0
+Bartle & Sherbert,7,7.2.,1,20,20,0
+Bartle & Sherbert,7,7.3.,1,22,22,0
+Bartle & Sherbert,7,7.4.,1,15,15,0
+Bartle & Sherbert,7,7.5.,1,20,20,0
+Bartle & Sherbert,8,8.1.,1,24,24,0
+Bartle & Sherbert,8,8.2.,1,20,20,0
+Bartle & Sherbert,8,8.3.,1,17,17,0
+Bartle & Sherbert,8,8.4.,1,10,10,0
+Bartle & Sherbert,9,9.1.,1,16,16,0
+Bartle & Sherbert,9,9.2.,1,20,20,0
+Bartle & Sherbert,9,9.3.,1,15,15,0
+Bartle & Sherbert,9,9.4.,1,20,20,0
+Bartle & Sherbert,10,10.1.,1,24,24,0
+Bartle & Sherbert,10,10.2.,1,20,20,0
+Bartle & Sherbert,10,10.3.,1,20,20,0
+Bartle & Sherbert,10,10.4.,1,16,16,0
+Bartle & Sherbert,11,11.1.,1,24,24,0
+Bartle & Sherbert,11,11.2.,1,15,15,0
+Bartle & Sherbert,11,11.3.,1,10,10,0
+Bartle & Sherbert,11,11.4.,1,12,12,0
+Ross,1,1.,1,12,12,0
+Ross,1,2.,1,8,8,0
+Ross,1,3.,1,8,8,0
+Ross,1,4.,1,16,16,0
+Ross,1,5.,1,7,7,0
+Ross,1,6.,1,5,5,0
+Ross,2,7.,1,5,5,0
+Ross,2,8.,1,10,10,0
+Ross,2,9.,1,18,18,0
+Ross,2,10.,1,12,12,0
+Ross,2,11.,1,11,11,0
+Ross,2,12.,1,14,14,0
+Ross,2,13.,1,15,15,0
+Ross,2,14.,1,14,14,0
+Ross,2,15.,1,8,8,0
+Ross,2,16.,1,10,10,0
+Ross,3,17.,1,16,16,0
+Ross,3,18.,1,12,12,0
+Ross,3,19.,1,12,12,0
+Ross,3,20.,1,20,20,0
+Ross,3,21.,1,14,14,0
+Ross,3,22.,1,14,14,0
+Ross,4,23.,1,9,9,0
+Ross,4,24.,1,17,17,0
+Ross,4,25.,1,15,15,0
+Ross,4,26.,1,8,8,0
+Ross,4,27.,1,7,7,0
+Ross,5,28.,1,16,16,0
+Ross,5,29.,1,18,18,0
+Ross,5,30.,1,7,7,0
+Ross,5,31.,1,12,12,0
+Ross,6,32.,1,8,8,0
+Ross,6,33.,1,15,15,0
+Ross,6,34.,1,12,12,0
+Ross,6,35.,1,12,12,0
+Ross,6,36.,1,15,15,0
+Ross,7,37.,1,9,9,0
+Ross,7,38.,1,6,6,0
+Pugh,1,,0,52,53,0
+Pugh,2,,1,152,152,0
+Pugh,2,Prelim ,1,15,15,0
+Pugh,3,,1,74,74,0
+Pugh,4,,1,43,43,0
+Pugh,4,Prelim ,1,66,66,0
+Pugh,5,,1,71,71,0
+Pugh,6,,1,93,93,0
+Zorich I,1,1.1.,1,2,2,0
+Zorich I,1,1.2.,1,7,7,0
+Zorich I,1,1.3.,1,10,10,0
+Zorich I,1,1.4.,1,6,6,0
+Zorich I,2,2.2.,1,30,30,0
+Zorich I,2,2.3.,1,4,4,0
+Zorich I,2,2.4.,1,8,8,0
+Zorich I,3,3.1.,1,8,8,0
+Zorich I,3,3.2.,1,11,11,0
+Zorich I,4,4.2.,1,15,15,0
+Zorich I,5,5.1.,1,5,5,0
+Zorich I,5,5.2.,1,7,7,0
+Zorich I,5,5.3.,1,15,15,0
+Zorich I,5,5.4.,1,9,9,0
+Zorich I,5,5.5.,1,8,8,0
+Zorich I,5,5.6.,1,7,7,0
+Zorich I,5,5.7.,1,12,12,0
+Zorich I,6,6.1.,1,6,6,0
+Zorich I,6,6.2.,1,4,4,0
+Zorich I,6,6.3.,1,11,11,0
+Zorich I,6,6.4.,1,6,6,0
+Zorich I,6,6.5.,1,6,6,0
+Zorich I,7,7.1.,1,4,4,0
+Zorich I,7,7.2.,1,3,3,0
+Zorich I,8,8.3.,1,7,7,0
+Zorich I,8,8.4.,1,11,11,0
+Zorich I,8,8.5.,1,6,6,0
+Zorich I,8,8.6.,1,6,6,0
+Zorich I,8,8.7.,1,12,12,0
+Zorich I,Midterm 1,M1.,1,13,13,0
+Zorich I,Midterm 2,M2.,1,13,13,0
+Zorich I,Midterm 3,M3.,1,11,11,0
+Zorich I,Midterm 4,M4.,1,9,9,0
+Zorich I,Appendix A,A.,1,6,6,0
+Zorich I,Appendix C,C.,1,3,3,0
+Zorich I,Appendix D,D.,1,7,7,0
+Zorich I,Appendix E,E.,1,2,2,0
+Zorich I,Appendix F,F.,1,6,6,0
+Zorich II,9,9.1.,1,5,5,0
+Zorich II,9,9.2.,1,7,7,0
+Zorich II,9,9.3.,1,4,4,0
+Zorich II,9,9.4.,1,5,5,0
+Zorich II,9,9.5.,1,2,2,0
+Zorich II,9,9.6.,1,4,4,0
+Zorich II,9,9.7.,1,3,3,0
+Zorich II,10,10.1.,1,6,6,0
+Zorich II,10,10.2.,1,6,6,0
+Zorich II,10,10.3.,1,6,6,0
+Zorich II,10,10.4.,1,4,4,0
+Zorich II,10,10.5.,1,4,4,0
+Zorich II,10,10.6.,1,6,6,0
+Zorich II,10,10.7.,1,8,8,0
+Zorich II,11,11.1.,1,4,4,0
+Zorich II,11,11.2.,1,4,4,0
+Zorich II,11,11.3.,1,4,4,0
+Zorich II,11,11.4.,1,7,7,0
+Zorich II,11,11.5.,1,9,9,0
+Zorich II,11,11.6.,1,9,9,0
+Zorich II,12,12.1.,1,3,3,0
+Zorich II,12,12.2.,1,4,4,0
+Zorich II,12,12.3.,1,5,5,0
+Zorich II,12,12.4.,1,10,10,0
+Zorich II,12,12.5.,1,11,11,0
+Zorich II,13,13.1.,1,9,9,0
+Zorich II,13,13.2.,1,6,6,0
+Zorich II,13,13.3.,1,14,14,0
+Zorich II,14,14.1.,1,8,8,0
+Zorich II,14,14.2.,1,8,8,0
+Zorich II,14,14.3.,1,14,14,0
+Zorich II,14,14.4.,1,5,5,0
+Zorich II,15,15.1.,1,4,4,0
+Zorich II,15,15.2.,1,9,9,0
+Zorich II,15,15.3.,1,8,8,0
+Zorich II,15,15.4.,1,10,10,0
+Zorich II,16,16.1.,1,6,6,0
+Zorich II,16,16.2.,1,7,7,0
+Zorich II,16,16.3.,1,11,11,0
+Zorich II,16,16.4.,1,4,4,0
+Zorich II,17,17.1.,1,7,7,0
+Zorich II,17,17.2.,1,11,11,0
+Zorich II,17,17.3.,1,11,11,0
+Zorich II,17,17.4.,1,15,15,0
+Zorich II,17,17.5.,1,9,9,0
+Zorich II,18,18.1.,1,12,12,0
+Zorich II,18,18.2.,1,13,13,0
+Zorich II,18,18.3.,1,10,10,0
+Zorich II,19,19.1.,1,8,8,0
+Zorich II,19,19.2.,1,17,17,0
+Zorich II,Midterm 2,M2.,1,10,10,0
+Zorich II,Examination problems,Exam ,1,5,5,0
+Zorich II,Intermediate problems,Int. ,1,4,4,0
+Zorich II,Appendix A,A.,1,7,7,0
+Zorich II,Appendix C,C.,1,5,5,0
+Zorich II,Appendix D,D.,1,6,6,0
+Apostol,1,1.,1,50,50,0
+Apostol,2,2.,1,23,23,0
+Apostol,3,3.,1,52,52,0
+Apostol,4,4.,1,72,72,0
+Apostol,5,5.,1,37,37,0
+Apostol,6,6.,1,13,13,0
+Apostol,7,7.,1,37,37,0
+Apostol,8,8.,1,47,47,0
+Apostol,9,9.,1,38,38,0
+Apostol,10,10.,1,42,42,0
+Apostol,11,11.,1,39,39,0
+Apostol,12,12.,1,27,27,0
+Apostol,13,13.,1,16,16,0
+Apostol,14,14.,1,15,15,0
+Apostol,15,15.,1,15,15,0
+Apostol,16,16.,1,56,56,0
+Spivak,1,,1,25,25,0
+Spivak,2,,1,28,28,0
+Spivak,3,,1,28,28,0
+Spivak,4,,1,23,23,0
+Spivak,4A,,1,7,7,0
+Spivak,4B,,1,3,3,0
+Spivak,4C,,1,10,10,0
+Spivak,5,,1,42,42,0
+Spivak,6,,1,17,17,0
+Spivak,7,,1,21,21,0
+Spivak,8,,1,20,20,0
+Spivak,8A,,1,4,4,0
+Spivak,9,,1,30,30,0
+Spivak,10,,1,35,35,0
+Spivak,11,,1,71,71,0
+Spivak,11A,,1,13,13,0
+Spivak,12,,1,27,27,0
+Spivak,12A,,1,10,10,0
+Spivak,13,,1,40,40,0
+Spivak,13A,,1,5,5,0
+Spivak,14,,1,30,30,0
+Spivak,15,,1,33,33,0
+Spivak,16,,1,2,2,0
+Spivak,18,,1,49,49,0
+Spivak,19,,1,49,49,0
+Spivak,19A,,1,13,13,0
+Spivak,20,,1,28,28,0
+Spivak,21,,1,8,8,0
+Spivak,22,,1,33,33,0
+Spivak,23,,1,30,30,0
+Spivak,24,,1,31,31,0
+Spivak,25,,1,12,12,0
+Spivak,26,,1,10,10,0
+Spivak,27,,1,19,19,0
+Spivak,28,,1,11,11,0
+Spivak,29,,1,2,2,0
+Spivak,30,,1,5,5,0
+Hardy,1,Examples I ,1,4,4,0
+Hardy,1,Examples II ,1,5,5,0
+Hardy,1,Examples III ,1,5,5,0
+Hardy,1,Examples IV ,1,9,9,0
+Hardy,1,Examples V ,1,10,10,0
+Hardy,1,Examples VI ,1,8,8,0
+Hardy,1,Examples VII ,1,4,4,0
+Hardy,1,Examples VIII ,1,12,12,0
+Hardy,1,Examples IX ,1,4,4,0
+Hardy,1,Misc. ,1,38,38,0
+Hardy,2,Examples X ,1,8,8,0
+Hardy,2,Examples XI ,1,4,4,0
+Hardy,2,Examples XII ,1,5,5,0
+Hardy,2,Examples XIII ,1,4,4,0
+Hardy,2,Examples XIV ,1,7,7,0
+Hardy,2,Examples XV ,1,16,16,0
+Hardy,2,Examples XVI ,1,11,11,0
+Hardy,2,Examples XVII ,1,6,6,0
+Hardy,2,Examples XVIII ,1,4,4,0
+Hardy,2,Examples XIX ,1,10,10,0
+Hardy,3,Examples XX ,1,7,7,0
+Hardy,3,Examples XXI ,1,21,21,0
+Hardy,3,Examples XXII ,1,10,10,0
+Hardy,3,Misc. ,1,32,32,0
+Hardy,4,Examples XXIII ,1,9,9,0
+Hardy,4,Examples XXIV ,1,20,20,0
+Hardy,4,Examples XXV ,1,12,12,0
+Hardy,4,Examples XXVI ,1,3,3,0
+Hardy,4,Examples XXVII ,1,13,13,0
+Hardy,4,Examples XXVIII ,1,5,5,0
+Hardy,4,Examples XXIX ,1,9,9,0
+Hardy,4,Examples XXX ,1,18,18,0
+Hardy,4,Examples XXXI ,1,18,18,0
+Hardy,4,Examples XXXII ,1,7,7,0
+Hardy,4,Examples XXXIII ,1,5,5,0
+Hardy,4,Misc. ,1,30,30,0
+Hardy,5,Examples XXXIV ,1,5,5,0
+Hardy,5,Examples XXXV ,1,8,8,0
+Hardy,5,Examples XXXVI ,1,22,22,0
+Hardy,5,Examples XXXVII ,1,22,22,0
+Hardy,5,Examples XXXVIII ,1,5,5,0
+Hardy,5,Misc. ,1,26,26,0
+Hardy,6,Examples XXXIX ,1,6,6,0
+Hardy,6,Examples XL ,1,2,2,0
+Hardy,6,Examples XLI ,1,10,10,0
+Hardy,6,Examples XLII ,1,4,4,0
+Hardy,6,Examples XLIII ,1,3,3,0
+Hardy,6,Examples XLIV ,1,19,19,0
+Hardy,6,Examples XLV ,1,16,16,0
+Hardy,6,Examples XLVI ,1,34,34,0
+Hardy,6,Examples XLVII ,1,4,4,0
+Hardy,6,Examples XLVIII ,1,7,7,0
+Hardy,6,Examples XLIX ,1,17,17,0
+Hardy,6,Examples L ,1,10,10,0
+Hardy,6,Examples LI ,1,2,2,0
+Hardy,6,Examples LII ,1,3,3,0
+Hardy,6,Examples LIII ,1,7,7,0
+Hardy,6,Examples LIV ,1,15,15,0
+Hardy,6,Misc. ,1,50,50,0
+Hardy,7,Examples LV ,1,15,15,0
+Hardy,7,Examples LVI ,1,2,2,0
+Hardy,7,Examples LVII ,1,3,3,0
+Hardy,7,Examples LVIII ,1,6,6,0
+Hardy,7,Examples LIX ,1,16,16,0
+Hardy,7,Examples LX ,1,5,5,0
+Hardy,7,Examples LXI ,1,5,5,0
+Hardy,7,Examples LXII ,1,9,9,0
+Hardy,7,Examples LXIII ,1,10,10,0
+Hardy,7,Examples LXIV ,1,6,6,0
+Hardy,7,Examples LXV ,1,15,15,0
+Hardy,7,Examples LXVI ,1,21,21,0
+Hardy,7,Misc. ,1,50,50,0
+Hardy,8,Examples LXVII ,1,14,14,0
+Hardy,8,Examples LXVIII ,1,4,4,0
+Hardy,8,Examples LXIX ,1,3,3,0
+Hardy,8,Examples LXX ,1,3,3,0
+Hardy,8,Examples LXXI ,1,6,6,0
+Hardy,8,Examples LXXII ,1,2,2,0
+Hardy,8,Examples LXXIII ,1,11,11,0
+Hardy,8,Examples LXXIV ,1,6,6,0
+Hardy,8,Examples LXXV ,1,4,4,0
+Hardy,8,Examples LXXVI ,1,25,25,0
+Hardy,8,Examples LXXVII ,1,6,6,0
+Hardy,8,Examples LXXVIII ,1,7,7,0
+Hardy,8,Examples LXXIX ,1,6,6,0
+Hardy,8,Examples LXXX ,1,5,5,0
+Hardy,8,Examples LXXXI ,1,9,9,0
+Hardy,8,Misc. ,1,38,38,0
+Hardy,9,Examples LXXXII ,1,4,4,0
+Hardy,9,Examples LXXXIII ,1,2,2,0
+Hardy,9,Examples LXXXIV ,1,9,9,0
+Hardy,9,Examples LXXXV ,1,3,3,0
+Hardy,9,Examples LXXXVI ,1,5,5,0
+Hardy,9,Examples LXXXVII ,1,40,40,0
+Hardy,9,Examples LXXXVIII ,1,7,7,0
+Hardy,9,Examples LXXXIX ,1,8,8,0
+Hardy,9,Examples XC ,1,15,15,0
+Hardy,9,Examples XCI ,1,18,18,0
+Hardy,9,Examples XCII ,1,7,7,0
+Hardy,9,Misc. ,1,54,54,0
+Hardy,10,Examples XCIII ,1,12,12,0
+Hardy,10,Examples XCIV ,1,16,16,0
+Hardy,10,Examples XCV ,1,20,20,0
+Hardy,10,Examples XCVI ,1,13,13,0
+Hardy,10,Examples XCVII ,1,4,4,0
+Hardy,10,Examples XCVIII ,1,6,6,0
+Hardy,10,Misc. ,1,39,39,0
+Courant I,1,Set 29 / ,1,10,10,0
+Courant I,1,Set 42 / ,1,4,4,0
+Courant I,1,Set 52 / ,1,17,17,0
+Courant I,1,Set 65 / ,1,3,3,0
+Courant I,1,Set 71 / ,1,5,5,0
+Courant I,1,Set 86 / ,1,6,6,0
+Courant I,1,Set 91 / ,1,5,5,0
+Courant I,2,Set 135 / ,1,3,3,0
+Courant I,2,Set 137 / ,1,1,1,0
+Courant I,2,Set 146 / ,1,5,5,0
+Courant I,2,Set 151 / ,1,1,1,0
+Courant I,3,Set 159 / ,1,18,18,0
+Courant I,3,Set 168 / ,1,11,11,0
+Courant I,3,Set 173 / ,1,21,21,0
+Courant I,3,Set 182 / ,1,18,18,0
+Courant I,3,Set 193 / ,1,13,13,0
+Courant I,3,Set 199 / ,1,4,4,0
+Courant I,3,Set 205 / ,1,4,4,0
+Courant I,3,Set 211 / ,1,9,9,0
+Courant I,3,Set 219 / ,1,6,6,0
+Courant I,4,Set 241 / ,1,19,19,0
+Courant I,4,Set 250 / ,1,14,14,0
+Courant I,4,Set 257 / ,1,19,19,0
+Courant I,4,Set 270 / ,1,16,16,0
+Courant I,4,Set 271 / ,1,15,15,0
+Courant I,5,Set 283 / ,1,12,12,0
+Courant I,5,Set 306 / ,1,26,26,0
+Courant I,5,Set 327 / ,1,2,2,0
+Courant I,6,Set 335 / ,1,3,3,0
+Courant I,6,Set 341 / ,1,2,2,0
+Courant I,6,Set 346 / ,1,21,21,0
+Courant I,6,Set 357 / ,1,13,13,0
+Courant I,7,Set 364 / ,1,3,3,0
+Courant I,7,Set 380 / ,1,1,1,0
+Courant I,8,Set 392 / ,1,7,7,0
+Courant I,8,Set 398 / ,1,18,18,0
+Courant I,8,Set 413 / ,1,10,10,0
+Courant I,8,Set 425 / ,1,32,32,0
+Courant I,8,Set 439 / ,1,8,8,0
+Courant I,9,Set 453 / ,1,5,5,0
+Courant I,9,Set 462 / ,1,8,8,0
+Courant I,10,Set 478 / ,1,1,1,0
+Courant I,10,Set 481 / ,1,3,3,0
+Courant I,10,Set 488 / ,1,3,3,0
+Courant I,10,Set 495 / ,1,10,10,0
+Courant I,10,Set 501 / ,1,5,5,0
+Courant I,10,Set 515 / ,1,6,6,0
+Courant I,11,Set 525 / ,1,7,7,0
+Courant I,11,Set 535 / ,1,5,5,0
+Courant I,11,Set 543 / ,1,23,23,0
+Courant I,Misc.,,1,225,225,0
+Courant II,1,Set 24 / ,1,5,5,0
+Courant II,1,Set 30 / ,1,6,6,0
+Courant II,1,Set 38 / ,1,5,5,0
+Courant II,1,Set 49 / ,1,9,9,0
+Courant II,2,Set 61 / ,1,6,6,0
+Courant II,2,Set 70 / ,1,5,5,0
+Courant II,2,Set 89 / ,1,8,8,0
+Courant II,2,Set 112 / ,1,2,2,0
+Courant II,2,Set 122 / ,1,2,2,0
+Courant II,3,Set 134 / ,1,5,5,0
+Courant II,3,Set 143 / ,1,13,13,0
+Courant II,3,Set 179 / ,1,6,6,0
+Courant II,3,Set 194 / ,1,8,8,0
+Courant II,3,Set 214 / ,1,15,15,0
+Courant II,4,Set 234 / ,1,5,5,0
+Courant II,4,Set 259 / ,1,9,9,0
+Courant II,4,Set 267 / ,1,8,8,0
+Courant II,4,Set 287 / ,1,10,10,0
+Courant II,4,Set 310 / ,1,1,1,0
+Courant II,4,Set 319 / ,1,2,2,0
+Courant II,4,Set 329 / ,1,6,6,0
+Courant II,4,Set 332 / ,1,3,3,0
+Courant II,4,Set 350 / ,1,5,5,0
+Courant II,5,Set 371 / ,1,2,2,0
+Courant II,5,Set 404 / ,1,1,1,0
+Courant II,5,Set 413 / ,1,3,3,0
+Courant II,5,Set 418 / ,1,2,2,0
+Courant II,5,Set 419 / ,1,15,15,0
+Courant II,6,Set 440 / ,1,5,5,0
+Courant II,6,Set 444 / ,1,6,6,0
+Courant II,6,Set 456 / ,1,8,8,0
+Courant II,6,Set 461 / ,1,6,6,0
+Courant II,6,Set 493 / ,1,3,3,0
+Courant II,6,Set 501 / ,1,8,8,0
+Courant II,7,Set 509 / ,1,2,2,0
+Courant II,7,Set 517 / ,1,9,9,0
+Courant II,7,Set 522 / ,1,1,1,0
+Courant II,7,Set 526 / ,1,1,1,0
+Courant II,7,Set 530 / ,1,1,1,0
+Courant II,7,Set 532 / ,1,2,2,0
+Courant II,7,Misc. VII / ,1,5,5,0
+Courant II,8,Set 541 / ,1,4,4,0
+Courant II,8,Set 548 / ,1,8,8,0
+Courant II,8,Set 557 / ,1,2,2,0
+Courant II,8,Set 562 / ,1,1,1,0
+Courant II,8,Set 563 / ,1,1,1,0
+Courant II,8,Set 565 / ,1,5,5,0
+Courant II,8,Set 570 / ,1,2,2,0
+Courant II,8,Set 579 / ,1,13,13,0
+Courant II,Misc.,,1,78,78,0
+Gelbaum & Olmsted,1,,1,11,11,0
+Gelbaum & Olmsted,2,,1,27,27,0
+Gelbaum & Olmsted,3,,1,13,13,0
+Gelbaum & Olmsted,4,,1,14,14,0
+Gelbaum & Olmsted,5,,1,9,9,0
+Gelbaum & Olmsted,6,,1,29,29,0
+Gelbaum & Olmsted,7,,1,12,12,0
+Gelbaum & Olmsted,8,,1,41,41,0
+Gelbaum & Olmsted,9,,1,19,19,0
+Gelbaum & Olmsted,10,,1,24,24,0
+Gelbaum & Olmsted,11,,1,9,9,0
+Gelbaum & Olmsted,12,,1,22,22,0
+Gelbaum & Olmsted,13,,1,9,9,0
+Pólya & Szegő I,Part 1,,1,210,210,0
+Pólya & Szegő I,Part 2,,1,226,226,0
+Pólya & Szegő I,Part 3,,1,340,340,0
+Kaczor & Nowak I (?),1,1.1.,1,28,28,0
+Kaczor & Nowak I (?),1,1.2.,1,50,50,0
+Kaczor & Nowak I (?),2,2.1.,1,42,42,0
+Kaczor & Nowak I (?),2,2.2.,1,58,58,0
+Kaczor & Nowak I (?),2,2.3.,1,26,26,0
+Kaczor & Nowak I (?),2,2.4.,1,31,31,0
+Kaczor & Nowak I (?),2,2.5.,1,87,87,0
+Kaczor & Nowak I (?),3,3.1.,1,48,48,0
+Kaczor & Nowak I (?),3,3.2.,1,86,86,0
+Kaczor & Nowak I (?),3,3.3.,1,17,17,0
+Kaczor & Nowak I (?),3,3.4.,1,37,37,0
+Kaczor & Nowak I (?),3,3.5.,1,17,17,0
+Kaczor & Nowak I (?),3,3.6.,1,15,15,0
+Kaczor & Nowak I (?),3,3.7.,1,37,37,0
+Kaczor & Nowak I (?),3,3.8.,1,42,42,0
+Demidovich,All,,1,3193,3193,0
+Hardy,2,Misc. ,1,26,26,0
+Courant I,2,Set 125 / ,1,4,4,0
+Courant I,1,Set 44 / ,1,7,7,0
+Courant I,2,Set 103 / ,1,8,8,0
+Courant I,1,Set 61 / ,1,5,5,0
+Courant I,4,Set 233 / ,1,29,29,0
+Courant I,5,Set 314 / ,1,6,6,0
+Courant I,6,Set 351 / ,1,10,10,0
+Courant I,7,Set 371 / ,1,4,4,0
+Courant I,7,Set 376 / ,1,7,7,0
+Courant II,2,Set 93 / ,1,4,4,0
+Courant II,2,Set 105 / ,1,11,11,0
+Courant II,2,Set 119 / ,1,4,4,0
+Courant II,3,Set 169 / ,1,9,9,0
+Courant II,4,Set 297 / ,1,14,14,0
+Courant II,6,Set 477 / ,1,14,14,0
+Courant II,7,Set 527 / ,1,2,2,0
+Courant II,8,Set 547 / ,1,1,1,0
+Courant II,3,Set 220 / ,1,1,1,0
+Courant II,8,Set 571 / ,1,1,1,0
+Courant I,2,Unnumbered / PDF ,98,98,1,0
+Courant I,3,Unnumbered / PDF ,218,218,1,0
+Courant I,4,Unnumbered / PDF ,264,264,1,0
+Courant I,5,Unnumbered / PDF ,304,304,1,0
+Courant I,11,Unnumbered / PDF ,522,522,1,0
+Courant II,4,Unnumbered / PDF ,352,352,1,0
+Courant II,8,Unnumbered / PDF ,571,571,1,0

@@ -1,0 +1,23 @@
+﻿Book,Source pages,Prior IDs,Added,Indexed,Edited,From solutions,LaTeX,Text without formulas,Image only,Foundations,Topology,Limits,Continuity,Differentiation,Integration,Series,1 stars,2 stars,3 stars,4 stars,5 stars,6 stars,7 stars,Title,Edition,Source notes
+Rudin,351,287,0,287,287,0,281,6,0,29,35,21,33,60,78,31,5,60,107,78,33,4,0,Principles of Mathematical Analysis,3rd ed.,
+Abbott,320,467,0,467,467,0,463,4,0,65,64,77,54,43,86,78,12,151,226,68,10,0,0,Understanding Analysis,2nd ed.,
+Tao I,366,326,0,326,326,0,323,3,0,167,14,42,21,22,35,25,5,125,147,42,7,0,0,Analysis I,3rd ed.,
+Tao II,276,264,0,264,264,0,264,0,0,21,71,31,36,25,48,32,5,76,121,57,5,0,0,Analysis II,Hindustan Book Agency (2006),
+Lebl I,312,539,0,539,539,0,536,3,0,86,58,140,94,59,69,33,54,236,190,52,7,0,0,Basic Analysis I,v6.3 (2026),
+Lebl II,217,276,0,276,276,0,273,3,0,34,15,20,20,51,104,32,15,98,110,42,9,2,0,Basic Analysis II,v6.3 (2026),
+Bartle & Sherbert,418,856,0,856,856,0,845,11,0,163,51,206,100,67,171,98,47,425,328,54,2,0,0,Introduction to Real Analysis,4th ed.,
+Ross,416,447,0,447,447,0,443,4,0,75,29,133,59,46,62,43,18,221,180,25,3,0,0,Elementary Analysis: The Theory of Calculus,2nd ed.,
+Pugh,487,567,0,567,567,0,534,33,0,46,150,65,99,65,125,17,11,114,231,135,60,14,2,Real Mathematical Analysis,2nd ed.,
+Zorich I,630,316,0,316,316,0,316,0,0,75,11,15,22,118,51,24,4,70,145,80,15,2,0,Mathematical Analysis I,2nd ed.,
+Zorich II,729,413,0,413,413,0,413,0,0,5,58,11,10,104,174,51,4,46,161,148,44,10,0,Mathematical Analysis II,2nd ed.,
+Apostol,505,576,3,579,579,0,579,0,0,80,73,42,51,83,160,90,26,184,266,93,10,0,0,Mathematical Analysis,2nd ed.,
+Spivak,703,821,3,824,824,0,812,12,0,188,3,99,77,240,163,54,16,261,369,152,25,1,0,Calculus,4th ed. (2008),
+Hardy,587,1310,0,1310,1310,0,1293,17,0,343,4,207,43,259,235,219,69,537,572,128,4,0,0,A Course of Pure Mathematics,3rd ed. (1921),
+Courant I,633,691,100,791,791,0,773,18,0,56,0,91,22,237,231,154,45,321,339,81,5,0,0,Differential and Integral Calculus I,"2nd ed., 1961 printing",
+Courant II,695,338,63,401,401,0,392,9,0,52,3,5,7,202,116,16,1,69,163,147,21,0,0,Differential and Integral Calculus II,1961 printing,
+Gelbaum & Olmsted,220,239,0,239,239,0,181,58,0,21,39,23,32,29,65,30,4,34,100,66,22,8,5,Counterexamples in Analysis,Dover reissue (2003),Counterexamples restated as construction tasks.
+Pólya & Szegő I,412,821,11,832,832,10,818,14,0,102,7,92,27,141,259,204,8,139,334,269,74,8,0,Problems and Theorems in Analysis I,"English ed., 1976 printing","Printed p. 146 is absent. Part III, Ch. 5, 207–216 reconstructed from numbered solutions."
+Kaczor & Nowak I (?),376,620,1,621,621,0,614,7,0,75,4,245,0,1,2,294,16,203,310,86,6,0,0,Problems in Mathematical Analysis I,"PDF metadata and body agree, cover credits A. D. Godase",Provisional attribution. Cover and PDF metadata disagree.
+Demidovich,511,3193,0,3193,3193,0,3153,40,0,206,0,211,40,1356,1058,322,209,1616,1219,149,0,0,0,Problems in Mathematical Analysis,"Mir, 2nd printing",
+Pólya & Szegő II,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Problems and Theorems in Analysis II,Front matter only,No exercise pages in supplied file.
+Total,9170,13367,181,13548,13548,10,13306,242,0,1889,689,1776,847,3208,3292,1847,574,4986,5618,1952,362,49,7,,,All prior IDs retained. Counts refer to the available material. Some source files are incomplete.

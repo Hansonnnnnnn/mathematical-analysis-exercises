@@ -1,0 +1,646 @@
+﻿ID,Source key,Editorial note
+6,13|1|6,The previous transcription used a strict inequality in part (c). Restored the printed t less than or equal to x.
+19,13|1|19,The printed problem asks for positive radius even when the two points coincide. Treated the coincident case separately and omitted the printed solution.
+42,13|2|22,"In the definition of separability, 'countable' includes finite sets here, unlike the strict terminology in Definition 2.4. This covers finite metric spaces as well."
+43,13|2|23,"In the definition of separability, 'countable' includes finite sets here, unlike the strict terminology in Definition 2.4. This covers finite metric spaces as well."
+44,13|2|24,"In the definition of separability, 'countable' includes finite sets here, unlike the strict terminology in Definition 2.4. This covers finite metric spaces as well."
+45,13|2|25,"In the definition of separability, 'countable' includes finite sets here, unlike the strict terminology in Definition 2.4. This covers finite metric spaces as well."
+48,13|2|28,"In the definition of separability, 'countable' includes finite sets here, unlike the strict terminology in Definition 2.4. This covers finite metric spaces as well."
+49,13|2|29,The open components may be rays or the whole line. Allowed unbounded intervals explicitly.
+56,13|3|6,In part (d) the complex parameter can make a denominator vanish. Included that case separately from the convergence question.
+64,13|3|14,"In part (e), take a positive finite bound M and choose m for sufficiently large n. This permits the strict bound by M times epsilon and keeps m nonnegative."
+68,13|3|18,"Retained the starting condition x_1 greater than the square root of alpha from Exercise 16, since Exercise 18 only replaces the recursion."
+114,13|5|13,"The printed factor x^a need not be real for negative x and arbitrary real a. Use |x|^a on the stated two-sided interval, preserving the seven regularity thresholds."
+126,13|5|25,Nonnegative second derivative allows Newton's iteration to reach the root exactly. Restrict strict decrease and the intermediate point of Taylor's theorem to steps before that event. Choose a positive upper bound M so division by A is defined.
+144,13|6|14,"The instruction to proceed similarly to the preceding exercise is ambiguous. The two explicit estimates are retained. The closing questions extend the preceding exercise's parts (c) and (d) with the natural scaling e^x, as a separate comparison."
+148,13|6|18,The printed formula for the third curve is undefined at the left endpoint. Specify its continuous extension there.
+174,13|7|25,The piecewise linear approximants may lack derivatives at the grid points. The derivative bound is asserted on the open subintervals. The residual is set to zero on the grid as in the source.
+181,13|8|6,The nonzero proviso from (a) is retained in (b). Without it the identically zero function is a continuous exception to the conclusion.
+190,13|8|15,The printed quotient is 0/0 at multiples of 2π. Its values there are specified by continuous extension.
+218,13|9|12,The parametrization is periodic and has no global inverse. Replaced the notation for evaluating gradients at the inverse of a point by an equivalent statement about parameter values mapping to that point.
+224,13|9|18,"Expanded the request for analogous questions using the same base point as the preceding problem. The question now asks where the Jacobian vanishes, since it need not be nonzero everywhere."
+225,13|9|19,Specified local solvability near each solution in keeping with the implicit function theorem context. Global uniqueness is not asserted.
+228,13|9|22,"The reference to a similar discussion calls for finding and classifying all critical points, without importing the different count or extremum types of the preceding cubic."
+237,13|9|31,Not all second derivatives being zero still permits a singular semidefinite Hessian. Asked what can be determined from the Taylor polynomial and for examples if inconclusive.
+246,13|10|9,Paired the angular bounds with the angular differential and the radial bounds with the radial differential. The displayed order of bounds in the source could be read in reverse under standard nested integral notation.
+259,13|10|22,Part (c) must have h(s) nonzero for every s so the parametrized surface lies in the specified domain of the form.
+260,13|10|23,Assumed n at least 2 to keep the question about exactness within the book's convention for positive-degree forms. The case k=1 is included in part (a).
+264,13|10|27,The requested special primitive for the solid angle form requires the lower limit c=0 and a box avoiding the z-axis. Made that choice explicit in the application.
+280,13|11|11,"Made explicit the book's convention identifying functions equal almost everywhere, which is necessary for a metric."
+285,13|11|16,"Interpreted increasing as strictly increasing, so that the sequence of frequencies tends to infinity as required by the statement."
+287,13|11|18,The printed equivalence fails if f vanishes almost everywhere while g does not. Asked for a decision and the corrected equivalence.
+305,2|1|1.3.5,"For negative scale factors, an upper bound on the original set alone need not give a finite supremum for its image. Asked explicitly about existence."
+319,2|1|1.4.8,"Used the book's bounded closed intervals in (d), in contrast to the explicitly unbounded intervals in (c)."
+337,2|1|1.6.7,Removed the subsequent paragraph of the general proof that had been captured with the previous exercise. Its setup belongs to 338.
+350,2|2|2.3.2,The initial terms can vanish. The reciprocal sequence is understood on the eventually nonzero tail.
+358,2|2|2.3.10,"In (c) the printed conclusion contains an unbound a. Used a as the limit of the first sequence, including the printed special case a=0."
+418,2|3|3.2.10,Made the source convention explicit that countable means countably infinite. Allowing finite sets would change which requests can be realized.
+428,2|3|3.3.5,Specified a nonempty family in (a) to avoid ambiguity about the empty intersection in the ambient real line.
+429,2|3|3.3.6,Added the nonempty condition in (a) because the empty finite set has no maximum.
+433,2|3|3.3.10,Made explicit the need to show the endpoint belongs to the set of finitely covered initial intervals. Equality of the supremum with the endpoint alone does not suffice.
+438,2|3|3.4.2,The printed definition permits the empty set. Explicitly asked about the intended nonempty case as well.
+439,2|3|3.4.3,The reference to Theorem 3.4.2 is to Example 3.4.2 on the Cantor set.
+448,2|3|3.5.3,"The author intentionally repeats 3.2.15, so both 423 and 448 are retained."
+465,2|4|4.2.10,Stated the implicit two-sided accumulation hypothesis so that the one-sided limits are well defined.
+496,2|4|4.5.2,Made the finite-endpoint interval convention explicit. Allowing unbounded closed rays would change part (b).
+498,2|4|4.5.4,The printed set definition switches from g to f. Used g consistently.
+505,2|4|4.6.3,Specified both sides of accumulation to make both one-sided formulations meaningful.
+506,2|4|4.6.4,The quoted theorem only says limit point. Stated the implicit two-sided accumulation assumption required for both one-sided limits.
+507,2|4|4.6.5,"Used the section’s domain of the full real line. For an arbitrary domain, a point approached from only one side can require a different classification."
+520,2|5|5.2.7,Explicitly required a real power defined at all nonzero reals. The requested fractional exponent need not make sense on negative inputs unless chosen appropriately.
+535,2|5|5.3.10,"The printed exponent in g is positive, despite the comparison with the zero-over-zero rule. Retained that sign after checking the source image."
+541,2|5|5.4.4,The prose uses the open interval and the displayed definition uses the closed interval. Retained the displayed definition and requested an interior example.
+553,2|6|6.2.8,"The initial functions may vanish. The reciprocals are required only for the eventual tail, where their existence must also be shown."
+565,2|6|6.3.5,The printed rational functions in part (c) have poles at $-2n$. On each bounded interval only the eventually defined tail is used.
+617,2|7|7.3.1,The source defines $h$ but calls it $f$ in the sums. Used $h$ consistently.
+621,2|7|7.3.5,"Made the surrounding bounded-function convention explicit. Finite discontinuity sets alone do not ensure boundedness, which affects (b)."
+624,2|7|7.3.8,"With the source's strict inequality $r_n<x$, the summand for $r_n=1$ is zero everywhere. Restricted the claim of rational discontinuities to $[0,1)$."
+660,2|7|7.6.13,Continuity on the possibly nonclosed range of $g$ does not ensure $f\circ g$ is bounded. Added boundedness of $f$ on that range in part (b).
+664,2|7|7.6.17,The source leaves the splices unspecified. Required continuously differentiable joins with a common derivative bound so that arbitrary splices cannot invalidate Riemann integrability.
+669,2|8|8.1.3,Count terms after cancellation by identical subintervals to make the combinatorial question precise.
+679,2|8|8.1.13,When a tag is an endpoint the corresponding error and length both vanish. Used non-strict comparison there and retained strict comparison for positive lengths. Distinguished local slope tolerance from final integral tolerance.
+693,2|8|8.2.13,The complement is taken after closure as in the printed overline. Density of the complement of the original set alone is insufficient.
+715,2|8|8.4.4,A root with denominator zero is undefined. Use positive denominators while keeping all integer numerators.
+719,2|8|8.4.8,The proposed recurrence at zero contradicts the prescribed value at zero for a finite real extension. Ask where it can hold.
+733,2|8|8.4.22,Specified the continuous reciprocal extension convention at negative integers.
+735,2|8|8.5.1,Distinguish negative integers and zero from noninteger frequencies.
+739,2|8|8.5.5,Continuity on the whole periodic extension is made explicit.
+744,2|8|8.5.10,Defined every Fourier mean and the normalization of both kernels on the same page.
+819,1|3|3.6.8,The printed assertion that any injection A to B yields a surjection B to A omits the empty-domain exception. The exercise asks for the proof for nonempty A and for an analysis of the remaining case.
+865,1|5|5.6.1,Lemma 5.6.6(c) calls the nth root positive even for x=0. The standalone exercise separates the zero case from strict positivity and specifies strict monotonicity for 0<x<1 only.
+899,1|6|6.6.3,The printed hint's initial threshold j=0 allows a zero term. The standalone exercise omits that hint and explicitly requires nonzero subsequence terms.
+936,1|8|8.2.6,"The last display in 8.2.6 uses infinite tails. Expressed divergence to positive infinity by limits of partial sums, matching the stated goal."
+944,1|8|8.4.3,The printed converse treats existence of an arbitrary injection as if it provided a right inverse of the given surjection. Kept the weak converse as a question and asked for the proof with a right inverse. The comparison with 3.6.8 requires nonempty A.
+957,1|8|8.5.13,"The exercise's abbreviated claim says upper bound. Its proof context states strict upper bound and supplies the missing definition of good sets, both restored."
+960,1|8|8.5.16,Corrected the quantified elements and total orders to concern X rather than the set of orders on X.
+979,1|9|9.1.15,Added the nonempty hypothesis needed for a finite real supremum.
+983,1|9|9.3.3,The printed cross-reference calls 9.3.18 a lemma. It is the proposition on locality of limits.
+1013,1|10|10.1.5,Handled exponent zero separately to avoid interpreting zero times an undefined inverse at the origin.
+1014,1|10|10.1.6,The printed assertion says differentiable on all real numbers. Used the stated domain excluding zero for negative powers.
+1029,1|10|10.4.2,"Explicitly excluded x equal to one from the quotient limit, since this book includes the limiting point when it belongs to the specified set."
+1032,1|10|10.5.2,"The printed reference to Exercise 1.2.12 is to Example 1.2.12. Included both examples and both rules, with the oscillatory numerator extended to zero."
+1056,1|11|11.8.1,"The printed domain of the integrator need only contain the interval, but the weight evaluates both endpoints even when excluded. Required the closure as in the endpoint convention."
+1057,1|11|11.8.2,Specified the integrator on the closure so every endpoint used in a step weight has a value.
+1058,1|11|11.8.3,Specified the integrator on all relevant interval closures so endpoint weights are defined.
+1059,1|11|11.8.4,Specified the integrator on the closure so endpoint weights are defined.
+1061,1|11|11.9.1,"The printed claim includes the endpoints, where domain-relative differentiability is one-sided. Retained the interior claim and asked students to test the endpoint claim separately."
+1063,1|11|11.9.3,Separated the endpoint cases from the interior equivalence. The one-sided derivative of the integral need not determine the endpoint value of the integrand.
+1079,1|B|B.2.3,"Made the book's signed decimal convention explicit for zero, whose two signs must be distinguished if the printed count is to hold."
+1111,18|12|12.5.2,Specified a nonempty metric space because the printed boundedness definition requires a ball with center in the space.
+1124,18|12|12.5.15,"The final displayed intersection in the source uses equality with the empty set, contrary to its preceding words. Used the stated nonempty-intersection conclusion."
+1140,18|13|13.2.9,"The printed target is an arbitrary metric space, but iterated limsup and liminf need an order. Used real values consistently with the example and the comparison in Volume I."
+1144,18|13|13.3.2,The extreme value claim requires a nonempty domain for the asserted maximizing and minimizing points.
+1154,18|13|13.4.6,Specified a nonempty family since the text excludes the empty set from its definition of connectedness.
+1155,18|13|13.4.7,Made the nonempty-set assumption explicit to agree with the text's definition of connectedness.
+1159,18|13|13.5.1,Specified a nonempty set to conform to the book's convention that the empty set is neither connected nor disconnected.
+1162,18|13|13.5.4,The trivial topology only fails the Hausdorff test when the set has at least two points.
+1163,18|13|13.5.5,"The printed interval rule excludes endpoints of ordered spaces, including the very infinities used in the question. Added open rays at endpoints and the whole space as basic neighborhoods."
+1164,18|13|13.5.6,The cofinite topology on this infinite set is not Hausdorff. Retained the assertion as a prove-or-disprove prompt.
+1165,18|13|13.5.7,The cocountable topology on this uncountable set is not Hausdorff. Retained the assertion as a prove-or-disprove prompt.
+1166,18|13|13.5.8,The stated cocountable distinguished-point topology is not compact in the printed open-cover sense. Preserved both original claims for testing.
+1167,18|13|13.5.9,The printed sequential compactness implication fails for general compact topological spaces. Kept the proposed proof strategy for analysis and requested a proof or counterexample.
+1171,18|13|13.5.13,Nested nonempty compact sets may have empty intersection in non-Hausdorff spaces. Asked for the Hausdorff and general cases.
+1172,18|13|13.5.14,A compact subset of a non-Hausdorff space need not be closed. Requested tests of the original properties with and without separation.
+1175,18|13|13.5.17,Added nonemptiness for attainment of extrema.
+1176,18|14|14.1.1,The punctured limit requires adherence to the punctured set. Kept the assertion for unpunctured limits at isolated points.
+1177,18|14|14.1.2,The printed equivalence allows overwriting a conflicting value at x0 in E. Retained compatibility at x0 as a condition in the extension criterion.
+1178,18|14|14.1.3,"For the topological extension equivalence, required compatibility when the base point belongs to E. Unique limits are a separate question without that restriction."
+1180,18|14|14.1.5,"Fixed E to be a subset of X, the second limit to use g(y), and the composite to vary with x instead of the printed constant x0."
+1193,18|14|14.3.8,Both uniform bounds are on X as required by the domains. The printing refers to all real x.
+1194,18|14|14.4.1,Explicit nonempty domain so the real supremum in the metric exists without an empty-supremum convention.
+1195,18|14|14.4.2,Explicit nonempty domain for the real supremum.
+1196,18|14|14.4.3,Explicit nonempty domain for the real supremum.
+1200,18|14|14.5.3,Explicit nonempty domain for the real supremum.
+1205,18|14|14.8.2,Part (c) refers to a nonexistent Lemma 14.8.2. Its hint and the displayed statement on PDF page 97 identify Lemma 14.8.8.
+1209,18|14|14.8.6,"The constant in Lemma 14.8.14 is not valid for small M and delta. Preserved the printed bound as a prove-or-disprove problem, with a request for a valid uniform estimate if necessary."
+1218,18|15|15.2.5,The printed summation uses the exponent n on (x-b) inside the sum. Corrected it to m per the binomial identity.
+1226,18|15|15.5.4,The definition in the supplied printing omits x=0. Its smoothness and flatness question requires f(0)=0.
+1238,18|15|15.6.6,"The printed exercise repeats the reference to 15.6.6. The hint, context and proof pointer at Lemma 15.6.11 identify the modulus properties as the intended result."
+1250,18|15|15.7.2,The printed punctured neighborhood has an unbound x. Centered it at the given zero x_0.
+1254,18|15|15.7.6,The source phrase “complex real number” is interpreted as a complex number in the polar representation problem.
+1277,18|16|16.5.4,"For the book's period-one normalization the derivative multiplier is 2πin, not the printed in. Corrected to agree with Definition 16.3.7."
+1284,18|17|17.2.1,Added that the base point must be an accumulation point for the deleted-domain limit.
+1287,18|17|17.3.2,The sign in the parenthetical expression conflicts with the accompanying words. Used the one-sided directional derivative definition.
+1296,18|17|17.6.1,The strict derivative inequality does not by itself imply a uniform Lipschitz factor below one. Asked whether the assertion holds and added a continuous-derivative case.
+1298,18|17|17.6.3,The requested example is impossible for Definition 17.6.1. Asked whether it exists under that definition and under strict pointwise distance reduction.
+1319,18|18|18.4.7,Kept finite additivity in extended values and restricted the difference formula to avoid infinity minus infinity.
+1340,18|19|19.2.10,The stated almost uniform convergence on the full line is not assured. The exercise now tests the claim and separately asks the finite-measure version.
+1402,9|1|1.2.17,Specified that the denominators are positive and both numerators may be negative. In part (d) the strict comparisons apply to nonzero exponents of the indicated signs.
+1406,9|1|1.3.4,Restored the nonempty-domain hypothesis in the cited proposition so the real infima exist.
+1428,9|1|1.5.7,The period means the least positive eventual period. Arbitrary multiples of a period do not have the stated bound.
+1463,9|2|2.2.10,Qualified the optional difference-quotient hint so it does not divide by zero when a term equals the limit.
+1511,9|2|2.5.13,"Interpreted part (b) as requiring that the terms do not tend to zero. If their limit exists and the even partial sums converge, that limit must be zero."
+1520,9|2|2.6.5,Used the book's convention that a convergent power series converges at some point distinct from its center.
+1565,9|3|3.2.19,The displayed convexity inequality divides by b-a. Require a<b when testing points of the closed segment.
+1596,9|3|3.4.14,Corrected the printed verb “fund” to a request to find an example.
+1608,9|3|3.5.9,"The condition g composed with phi equals f does not by itself determine phi for a noninjective periodic f. The intended inverse substitution is now specified directly, including its value at zero."
+1612,9|3|3.6.4,"The printed jump set includes k=1, which would make zero a discontinuity. The formula gives right continuity at zero. Use k at least 2 and ask for separate endpoint checks."
+1631,9|4|4.1.8,"At n=0 and a zero of f, the displayed power rule would formally contain 0 times an undefined reciprocal. Treat the constant zeroth power separately."
+1718,9|5|5.3.12,"Part (a) covers interior jumps only. Part (b) explicitly includes the rational endpoints, so the formulation requires checking one-sided derivatives there without implying the unmodified primitive will suffice."
+1727,9|5|5.4.8,The convexity inequality uses b-a in its denominator. Require a<b.
+1742,9|5|5.5.12,The size bound alone does not give Riemann integrability on finite subintervals. Make the local integrability hypothesis in the definition of an improper integral explicit.
+1743,9|5|5.5.13,"Interpret (e) as continuity on the entire closed interval and differentiability at zero, ensuring that all truncated integrals exist."
+1830,9|7|7.3.10,"Completed the distance definition symmetrically, assigning zero to the distance from each infinite endpoint to itself."
+1845,9|7|7.4.11,Interpreted quadratic polynomial according to the displayed polynomial with unrestricted coefficients. Requiring a nonzero quadratic coefficient would change the compactness claim.
+1847,9|7|7.4.13,"The balls must be in the ambient real line, as in the covering lemma. Balls in the subspace of integers would always be singletons for small enough radii."
+1855,9|7|7.5.1,Made X nonempty so the range of a constant function is a singleton as stated.
+1864,9|7|7.5.10,Part (c) requires both compact sets to be nonempty for a minimizing pair to exist.
+1865,9|7|7.5.11,Specified a nonempty domain for the supremum in the metric definition.
+1870,9|7|7.5.16,Assumed that the cluster point p belongs to the domain S because the question evaluates f(p).
+1882,9|7|7.6.10,Assumed a nonempty space to ensure the asserted constant value belongs to the space.
+1907,10|8|8.2.4,"The hint about the convex hull of finitely many points describes the closed ball. Retained the requested open ball B(0,1) and omitted that hint."
+1954,10|8|8.5.6,The map has one real input and two outputs. Used the vector derivative f'(t) instead of the gradient notation for a scalar function.
+1958,10|8|8.5.10,"Required the regular curve to pass through the given point, as intended by the claim about level sets."
+1966,10|8|8.6.7,Changed the ball in part (b) to a punctured ball because the strict inequality at the origin would read 0 < 0.
+1976,10|9|9.2.1,Restated regularity separately on closed subintervals so the required continuity does not become an assumption.
+1983,10|9|9.2.8,"Matched the trace interval to the stated domain [0,1]."
+1989,10|9|9.2.14,A trace can have two loops traversed with independent choices of orientation. The equality up to a single sign is posed as a question.
+2000,10|9|9.3.10,Separated distinct intersection points from parameter values. Repeated turns around the same circle affect the winding number.
+2054,10|10|10.5.3,Boundedness is needed for the proper Riemann integral. Included a question about the original assumptions.
+2072,10|10|10.7.5,Distinguished zero extension outside the specified neighborhood from using possible additional preimages elsewhere.
+2073,10|10|10.7.6,The Jacobian need not be bounded on the open domain. Distinguished proper integration from an integral defined by exhaustion.
+2115,10|11|11.5.1,Supplied the nonvanishing assumption from the full lemma.
+2147,10|11|11.8.1,Removed the illustrative plot and incidental commentary. The complete series and both convergence requirements are stated.
+2213,4|1|1.3.10,The diagonal order and starting index are supplied in place of Figure 1.3.1.
+2308,4|2|2.5.14,The printed decimal claim permits trailing zeroes. Retained the original as a validity question and added the nonzero final digits condition for the proof.
+2345,4|3|3.2.16,The ratio criterion may not apply to b^n/2^n with b>1. The prompt asks to identify the applicable range.
+2362,4|3|3.3.9,"Increasing is nondecreasing, as required for sets with isolated maxima."
+2382,4|3|3.4.13,The interval selection rule including left-half tie breaking is given in full.
+2429,4|3|3.7.17,Specified a sufficiently large starting index to keep logarithms positive.
+2430,4|3|3.7.18,Specified a starting index to keep logarithms positive.
+2431,4|4|4.1.1,The source prints 1 divided by 10 to the power minus three in (b). Retained the printed bound despite the unusual scale.
+2436,4|4|4.1.6,Excluded a degenerate interval so the point is an accumulation point as required by the definition of a limit.
+2447,4|4|4.1.17,Excluded a singleton interval so that the restricted function has a meaningful limit.
+2472,4|4|4.3.10,"Corrected the printed membership sign to set inclusion for a domain in the real line, in the statement of Theorem 4.3.14."
+2474,4|4|4.3.12,Interpreted “such functions” to retain the vanishing difference in the second request.
+2511,4|5|5.3.6,Made explicit the continuity of temperature along the equator in the physical application.
+2515,4|5|5.3.10,Included the textbook's convention that the initial midpoint is indexed by one.
+2577,4|6|6.1.12,"For positive rational powers with even reduced denominator, the printed function is undefined for negative inputs. Used the absolute value of x there to retain the requested real domain and two-sided derivative."
+2585,4|6|6.2.3,Included endpoints as candidates in line with the text's definition of relative extrema.
+2604,4|6|6.3.2,"Retained the regularity hypotheses but dropped the finite quotient hypothesis from the preceding exercise, which is inconsistent with the requested infinite limits."
+2610,4|6|6.3.8,Verified the unusual constant denominator e cubed in part (d) against the printed page and retained it.
+2616,4|6|6.3.14,The claimed identity for every positive c has an undefined right side at c equal to the reciprocal of e. Separated this exceptional case.
+2627,4|6|6.4.11,The printed strict inequality is false at zero. Restricted strictness to positive x and retained zero as an equality case.
+2650,4|7|7.1.10,"The sequence of partitions in the source is on an unspecified interval. Used the stated domain of g, the unit interval."
+2654,4|7|7.1.14,In (a) changed the strict lower bound on the preceding partition point to a weak inequality because the first endpoint may be zero.
+2675,4|7|7.2.20,The stated interval of continuity need not contain every squared argument for a greater than one. Extended the domain assumption to include the full image of the squaring map.
+2684,4|7|7.3.9,In part (c) restricted x to points where both integration limits belong to the domain of the integrand.
+2714,4|7|7.5.2,Supplied the missing upper inequality sign in the printed chain of Simpson error bounds.
+2716,4|7|7.5.4,"Clarified that the threshold concerns the guarantee from the second derivative estimate, not the smallest actual error."
+2718,4|7|7.5.6,Clarified the guarantee from the fourth derivative estimate and the even mesh requirement.
+2723,4|7|7.5.11,"Corrected the squared interval length to its cube for the integrated error. The printed bound fails under rescaling. Kept the printed even subinterval count and constant, using that the absolute integral of the unit-panel second derivative error kernel is 1/81."
+2729,4|7|7.5.17,Made the removable endpoint convention explicit.
+2769,4|8|8.2.13,Made explicit the continuous extension at the lower endpoint for the case a equal to zero.
+2818,4|9|9.1.15,Specified enumeration of index pairs to preserve repeated equal entries of the double series.
+2841,4|9|9.3.2,Made the alternating-series test's monotonicity and zero-limit hypotheses explicit. Alternation with convergence alone does not imply the stated remainder estimate.
+2855,4|9|9.4.1,Excluded minus one in part (d) because the denominator vanishes there for odd indices. Kept the book's exclusion of zero.
+2886,4|10|10.1.12,"Used the usual upper minus lower endpoint order in the displayed would-be evaluation. The printed order is reversed, and both differences happen to be zero."
+2888,4|10|10.1.14,"At exceptional tags chose radii small enough to cover the closed gauge interval, so the estimate also applies to endpoints at exactly the gauge distance."
+2891,4|10|10.1.17,"In (c) assigned zero at the undefined endpoint, as in the substitution theorem convention."
+2896,4|10|10.1.22,Corrected a repeated uppercase Psi in the printed derivative definition to lowercase psi. Restored the exceptional set from the preceding exercise.
+2935,4|10|10.3.17,Clarified that an unbounded multiplier at zero can be used in Abel's test only after separating a tail away from zero.
+2941,4|10|10.4.3,Set the undefined endpoint in part (b) to zero. The question asks for discussion and does not presume the integrals exist.
+2950,4|10|10.4.12,Read the printed almost everywhere bound as holding outside one null set for all parameter values.
+2954,4|10|10.4.16,Restored the missing measure symbol inside the limit in part (f).
+2986,4|11|11.2.8,"Specified a nonempty collection because the ambient real line, the intersection over an empty family, is not compact."
+3056,17|1|4.13,Clarified the interval convention for nonpositive radii. All three conditions then fail.
+3126,17|2|11.10,Replaced the arrows in Figure 11.2 with the equivalent alternating diagonal order and explicit initial terms.
+3127,17|2|11.11,Restored the nonempty condition needed for a sequence in the set to exist.
+3175,17|2|15.5,Specified the harmonic-series comparison used in the printed proof. Other comparison arguments are possible for p greater than one.
+3182,17|2|16.4,"Retained the unbarred digit in part (a) and the single unbarred initial digit in part (f), as confirmed on the printed page."
+3188,17|2|16.10,Clarified that the last question asks what follows from irrationality of the square alone.
+3204,17|3|17.16,Made the positive extra charge explicit. A zero charge would eliminate the claimed jumps.
+3207,17|3|18.3,Retained the half-open domain and allowed a requested extremum to be absent.
+3275,17|3|22.13,"The positive-input formula is vector-valued, but the printed value at zero is scalar 0. Used the zero vector and the literal graph in three dimensions. The planar image has an equivalent graph description."
+3285,17|4|23.9,Main topic adjusted from Series to Limits.
+3313,17|4|25.11,Replaced Figure 25.1 with the absolute-value wave extended with period two.
+3321,17|4|26.4,The printed expansion of the exponential starts at one in the premise. Restored the missing constant term by starting at zero.
+3325,17|4|26.8,"Restored the missing minus sign in the alternating factor in (a), consistent with the right-hand side, the printed hint and part (b)."
+3337,17|5|28.5,"Specified the book’s punctured-interval convention for ordinary limits, essential for part (c)."
+3348,17|5|28.16,Used a candidate derivative L in the criterion to avoid presupposing that the derivative exists.
+3429,17|6|35.9,"The general statement gives a point in the closed interval. The cited weighted theorem uses the open interval, so its stronger location is made explicit."
+3432,17|6|35.12,"The printed summability assumption on positive integers is impossible for an infinite sequence. Positive real weights are intended, consistent with the preceding example."
+3446,17|6|36.14,Part (d) implicitly uses the positive weights of the referenced exercise. Restored strict positivity in (d) only because the stated nonnegativity permits zero weights everywhere.
+3463,16|1|0,"Retained the exercise statement only, excluding the worked proof and its figure."
+3477,16|1|14,Corrected the source's set-builder typo r = Q to membership in the rationals.
+3480,16|1|17,Even powers are not increasing on all real numbers. Kept the unrestricted claim for evaluation and used the positive domain for the root comparison.
+3493,16|1|30,Interpreted increasing slopes as nondecreasing to include affine functions.
+3502,16|1|39,Excluded constant trigonometric polynomials consistently with the nonconstant polynomial premise.
+3510,16|1|47,Retained the intended real inner product formulation. The source's extended hint has a misprint in the mixed-variable identity and is omitted.
+3511,16|1|48,Replaced the diagram of a closed overhand knot with an equivalent parametrized trefoil.
+3513,16|1|50,Replaced the Klein bottle figure by the equivalent square-gluing description.
+3596,16|2|81,Replaced the figure with an explicit description of the joining arc.
+3604,16|2|89,The printed conclusion repeats compactness of A. The continuous image theorem referenced here concerns f(A).
+3649,16|2|134,Specify using a representative free of zero terms for division by a nonzero class.
+3651,16|2|136,"The original requests a comparison with another book, Munkres (2nd ed., pp. 271-274). Summarized the comparison at the level of the direct polygonal method. The exact external construction was not available for independent comparison."
+3654,16|2|139,Made the shrinking diameters condition explicit for the ordinary many-link necklace. Part (b) retains the task of choosing the two-link placement.
+3657,16|2|142,Interpreted the unspecified combination of the two spaces as a product.
+3667,16|2|152,Retained the creative task and summarized the themes of the five example jingles.
+3688,16|3|6,Made nonvanishing of the denominator derivative explicit for the ratio near infinity.
+3689,16|3|7,Made nonvanishing of the denominator derivative explicit for the ratio near the endpoint.
+3693,16|3|11,Printed centered second difference gives f'(x) on the right. Corrected to f''(x).
+3699,16|3|17,"The printed negative exponent in (d) has denominator x^2-1, inconsistent with the product in (c). Used 1-x^2."
+3705,16|3|23,The covering intervals can overlap. Replaced the printed disjoint union in (a) by an ordinary union.
+3714,16|3|32,"The printed dyadic ruler assigns different values to different representations of one point. Specified the least nonnegative exponent and used [0,1] for integration."
+3726,16|3|44,"The converse in (b) fails, for example for constant maps. Asked to prove or disprove in the stated generality, including (c) and (e). In (d) the printed reference 35(a) does not appear to follow from (c), so retained the referenced construction and asked about the link."
+3739,16|3|57,Changed the integrand in the second symmetric limit from the printed f to g.
+3740,16|3|58,Made local Riemann integrability explicit so the only improper endpoint is infinity.
+3747,16|3|65,"The asserted equality of root and ratio upper limits in (a) is false. Asked whether it holds, then requested the comparison needed to justify subordination."
+3750,16|3|68,"Started both examples at k=2 so the first factor in (a) is not trivially zero, consistent with the product convention and part (b)."
+3772,16|4|16,Defined the otherwise unspecified class C^mu by the preceding problem's global modulus inequality.
+3780,16|4|24,The printed assertion omits continuity of the pointwise limit needed in Dini's theorem. Retained the hypotheses and asked whether both conclusions follow.
+3799,16|4|43,Transcribed the visual elements of the illustrated joke without giving its answer.
+3809,16|4|Prelim 10,Changed summation start from zero to one to avoid the undefined arguments 1/0 and -1/0.
+3838,16|4|Prelim 39,The printed assertion is false with only the sine coefficients specified. Kept the hypotheses and requested a proof or counterexample.
+3868,16|5|3,Excluded the zero domain because its unit sphere is empty.
+3869,16|5|4,The proposed inscribed-ball formula fails for rectangular maps. Asked for proof or disproof in the printed dimensions.
+3891,16|5|26,Specified domain dimension at least two for testing by two-dimensional parallelograms.
+3893,16|5|28,Part (d) asserts a symmetric plus alternating decomposition that fails for general order higher than two. Kept it as a prove-or-disprove question.
+3894,16|5|29,Specified the C^r hypothesis for the optional integration method only. Pointwise higher differentiability alone does not justify integrating the derivative that way.
+3895,16|5|30,Reworded the informal impossibility of explicit solution as a question about elementary isolation. Special functions could otherwise solve the equation.
+3903,16|5|38,The printed local dimension two is incorrect for rank-one real 2 by 2 matrices. Asked students to test and correct the dimension.
+3912,16|5|47,Corrected inconsistent x and y arguments of the outer functions. The variable of the outer integral is y.
+3915,16|5|50,"Made regularity, orientation and the graph-based staircase approximation explicit. Arbitrary nearby curves need not give convergent integrals."
+3916,16|5|51,Main topic adjusted from Series to Topology.
+3916,16|5|51,"The printed smooth graph definition is ambiguous at endpoints with vertical tangents, affecting (d) and (i). Flagged the endpoint convention for the student."
+3923,16|5|58,Specified smooth paths as needed by the proposed Stokes argument.
+3931,16|5|66,"Replaced ambiguous arctan notation by the connected positive-radius helicoid using a lifted angle, and corrected the primitive equation to use the pullback on H."
+3935,16|5|70,Supplied the defining cutoff and clarified that the radial ratio at zero is interpreted by continuity.
+3936,16|5|71,Main topic adjusted from Integration to Topology.
+3936,16|5|71,Specified regular curves and continuous variation of tangent directions for the stated turning argument.
+3945,16|6|9,Distinguished finite from infinite inner and outer measures because equality at infinity is insufficient.
+3954,16|6|18,Restricted (a) and (b) to finite positive measure and (c) to finite positive inner measure. Null or infinite sets cannot in general meet the stated approximation by one positive-measure compactum.
+3955,16|6|19,Omitted the optional binary digit hint. It overlooks ambiguous binary expansions in split coordinates and does not define the claimed bijection everywhere.
+3961,16|6|25,Retained the transfinite induction construction without requiring an external forum lookup.
+3967,16|6|31,"With the printed real-valued semicontinuity convention and only measurability of f, the requested bounds need not exist for functions not locally integrable. Recast as prove or disprove."
+3969,16|6|33,Specified scalar nonnegative functions in the Fatou part because the printed vector setting gives no canonical ordering.
+3982,16|6|46,Corrected the claim of an infinite signed Lebesgue integral. The absolute integral diverges and the positive and negative parts both have infinite integrals.
+3982,16|6|46,Main topic adjusted from Series to Integration.
+3983,16|6|47,"Clarified canonical expressions by excluding empty-set terms, allowing the empty sum and ignoring ordering."
+3988,16|6|52,"The proposed pointwise slicing equivalence is not generally valid. For y=1, take f(x)=1+x^2 off zero and f(0)=2. Retained the requested conditional deduction and asked students to test the pointwise statement."
+3992,16|6|56,The assumed fixed fractional ratio of outer measures may itself be inconsistent. Retained the conditional question without asserting such a set exists.
+3998,16|6|62,Required a valid geometric constant in the density test to avoid a vacuous family of shrinking sets.
+4004,16|6|68,"The variation formula in (c) need not hold with jumps, for instance for a step function. Asked for proof or disproof under the printed bounded variation assumption."
+4022,16|6|86,"Clarified that for fixed x only the eventual inner limits are needed, since the base of the power can equal -1 for some initial indices."
+4025,16|6|89,Passed to equivalence classes modulo equality almost everywhere so the stated distance is a metric.
+4026,16|6|90,Main topic adjusted from Series to Integration.
+4026,16|6|90,Retained the requested verification of equivalence on nonnegative functions without requiring access to the external reference.
+4027,16|6|91,Replaced the tetrahedron diagram with the equivalent task on all ordered pairs of the four convergence modes.
+4037,19|1|1.2.6,Nonemptiness of the containing product alone cannot ensure the printed converse. Kept that case for evaluation.
+4050,19|1|1.4.2,The printed candidate for the containing power set may omit mixed pairs. Asked to evaluate it and supplied the valid containing set.
+4080,19|2|2.2.26,Part (d) requests addition but displays a multiplication sign. Both readings retained.
+4100,19|3|3.1.4,Allowed zero integer part. Corrected P2 and asked students to evaluate the printed unconditional approximation bound by parity.
+4112,19|3|3.2.8,Excluded zero factors in part (c) because the book requires a nonzero product.
+4116,19|4|4.2.1,The definition in the text gives R(0)=1 while the exercise exempts zero. Included both conventions.
+4125,19|4|4.2.10,Use degree at most n throughout the approximation problems. Exact degree can prevent attainment.
+4134,19|5|5.1.4,Made speed dependence and curve smoothness explicit when computing total acceleration.
+4155,19|5|5.3.13,Existence of the stated Peano expansion is not automatic for an arbitrary function. Retained that question and supplied a sufficient condition.
+4158,19|5|5.4.1,Equal positive entries give equal means at all orders. Asked for exact strictness conditions.
+4165,19|5|5.4.8,Endpoint jumps can invalidate biconjugation for a convex function on a nonopen interval. Asked explicitly to discuss them.
+4166,19|5|5.4.9,The circular radius printed in (b) and (c) lacks the square of speed. Restored it consistently with the requested coordinate formula.
+4179,19|5|5.6.5,Corrected the potential energy coefficient to k in the oscillator energy.
+4181,19|5|5.6.7,Restricted the ellipticity claim to bound noncollision orbits.
+4182,19|5|5.7.1,Zero logarithmic remainder is a separate case.
+4184,19|5|5.7.3,Corrected repeated printed root index and accounted for the sign of the real radical.
+4186,19|5|5.7.5,Corrected the fourth power in the transformed quartic denominator and sign convention for real substitutions. Distinguished degenerate cases.
+4188,19|5|5.7.7,The printed Ei(x) = li(x) requires a logarithm in the first argument.
+4203,19|6|6.2.4,"Added nonnegativity for the reverse Minkowski inequality, which fails for opposite functions."
+4211,19|6|6.3.8,Corrected the denominator exponent from n to n+1 in the second Legendre integral.
+4212,19|6|6.3.9,Corrected Lagrange product indices and changed the false midpoint error formula into a bound and check.
+4225,19|6|6.5.5,"The oriented integral defining erf is odd, despite the printed even."
+4233,19|7|7.2.3,The unit sphere needs ambient dimension at least two.
+4237,19|8|8.3.4,Restored density in the gravitational pressure term. Allowed boundary friction in the tea-leaf discussion.
+4243,19|8|8.4.3,"Corrected the exponent of Euclidean distance to 2-m, the harmonic radial power."
+4261,19|8|8.6.4,Rank equality at one point does not imply dependence. Added neighborhood rank hypothesis.
+4267,19|8|8.7.4,"Used C2 near a regular level for smooth normals, local level components to exclude remote ones and both signed offsets for unsigned distance."
+4272,19|8|8.7.9,Orthogonality applies to columns with the given indexing and to nonzero extrema. Singular minima need not have orthogonal columns.
+4299,19|Midterm 2|M2.11,Exact rest at the summit is an equilibrium. Added the limiting interpretation for the intended sliding motion.
+4300,19|Midterm 2|M2.12,"The zero-order limit is the geometric mean, mislabeled harmonic in the source."
+4320,19|Midterm 4|M4.8,"Explicitly track the sign in the ordered pairing, which changes under exchanging the arguments."
+4330,19|Appendix C|C.3,Corrected the cube of the second derivative in the inverse third-derivative identity.
+4333,19|Appendix D|D.3,Corrected power k-1 in the formal inverse difference series.
+4336,19|Appendix D|D.6,Corrected signs and endpoint terms in harmonic and logarithmic expansions for the stated Bernoulli convention.
+4346,20|9|9.1.1,Used concave in the sense of a graph above its chords to disambiguate “convex upward”.
+4350,20|9|9.1.5,Nonempty bounded sets ensure a finite Hausdorff metric.
+4362,20|9|9.4.1,For unrestricted spaces the separation criterion uses disjoint traces on E.
+4365,20|9|9.4.4,Local connectedness requires arbitrarily small connected neighborhoods.
+4385,20|10|10.2.4,The Euclidean matrix estimates require orthonormal coordinates.
+4388,20|10|10.3.1,D is locally nilpotent on all polynomials. The full degree-at-most-n basis has n+1 vectors.
+4391,20|10|10.3.4,The final nonexistence assertion concerns real logarithms.
+4392,20|10|10.3.5,"Distinguished spatial and body angular velocities, which the printed formulas conflate away from the identity."
+4403,20|10|10.6.2,Required symmetric Taylor coefficients and restored the permutation sum in the nth derivative of inversion.
+4410,20|10|10.7.3,Two dependent variables generally require two equations for invertible partial derivative.
+4413,20|10|10.7.6,Kernel containment alone can yield an unbounded factor. Distinguished the split surjection case.
+4415,20|10|10.7.8,"Global continuation as printed lacks local uniqueness, and growth does not imply properness in general infinite dimension. Posed these extensions as investigations."
+4423,20|11|11.2.4,"Clarified the equality cases. Either singleton suffices, and full-dimensional convex bodies must be homothetic."
+4424,20|11|11.3.1,Isolated positive values can defeat the claimed equality. Supremum was retained with a support hypothesis.
+4425,20|11|11.3.2,Reverse inequality needs sign restrictions. Equality by proportionality requires p>1.
+4433,20|11|11.4.6,The n-fold iterated integral has kernel exponent n-1.
+4445,20|11|11.6.2,"Interpreted the first exhaustion as squares, supplying the missing bound on the second coordinate."
+4447,20|11|11.6.4,The kernel requires a positive approach to zero.
+4448,20|11|11.6.5,Compactness rules out a nonclosed surface accumulating densely on unrelated parts of the boundary.
+4450,20|11|11.6.7,"Restored the union for G_n and strengthened the subsequence estimate by n, as required for the final step."
+4452,20|11|11.6.9,Separated absolutely convergent and regularized integrals. The inverse matrix formula needs nonsingularity.
+4462,20|12|12.3.3,Corrected the spherical angles and included the equator and cube faces in the manifolds with boundary.
+4464,20|12|12.3.5,"Separated topological charts from smooth ambient flattening, which needs a smooth embedding."
+4472,20|12|12.4.8,A connected chart cannot cover disconnected surviving components. Distinguished open parameter sets from a single box.
+4473,20|12|12.4.9,Asked for comparison directly because this construction does not give limits below cylinder area.
+4477,20|12|12.5.3,Restored the factorial after regrouping the differential factors.
+4493,20|13|13.1.8,Reversed the printed heat-ratio inequality to agree with the Clausius inequality and efficiency bound.
+4499,20|13|13.2.5,Retained the printed squared denominator as a specified mathematical interaction law.
+4500,20|13|13.2.6,"The distribution of absolute values determines the integral of phi(abs(f)), not phi(f) for arbitrary signed f."
+4506,20|13|13.3.6,Regular convex support assumptions ensure the unsigned perimeter and area formulas.
+4509,20|13|13.3.9,The printed area and volume integrals over the unit sphere omit the surface-area Jacobian and fail scaling. Retained them as claims to check.
+4510,20|13|13.3.10,The three-dimensional radial flux kernel requires r squared in the denominator.
+4529,20|14|14.2.7,Corrected fundamental-solution signs for the positive sum of second derivatives and outward orientation.
+4532,20|14|14.3.2,Distinguished the energy test from its unrestricted converse.
+4533,20|14|14.3.3,"Requested the signed term for the given locations, since the printed sign disagrees with the dipole direction."
+4542,20|14|14.3.12,Used the magnetostatic sign consistent with the vector Poisson equation and Maxwell equations.
+4557,20|15|15.2.4,Replaced a homeomorphism onto a dense line in a torus by an injective immersion. The intrinsic and subspace topologies differ.
+4558,20|15|15.2.5,Manifold conclusion stated for free actions because finite stabilizers can produce singular quotients.
+4580,20|15|15.4.10,Nondegeneracy alone need not give onto maps to infinite-dimensional algebraic duals.
+4596,20|16|16.3.3,Restored the factorial and standard matching parameters in the hypergeometric series and equation.
+4606,20|16|16.4.2,"Added the constant term, since all listed ramps vanish at a."
+4607,20|16|16.4.3,The endpoint condition is insufficient with only nonnegative frequencies. Kept the claim as a check and separated trigonometric polynomials.
+4609,20|17|17.1.1,Assumed compact E for uniform control in the second part.
+4618,20|17|17.2.3,Restored t in the denominator and the standard normalization J0(0)=1 for half the symmetric interval.
+4619,20|17|17.2.4,Restored the missing square root of n in the last limit.
+4622,20|17|17.2.7,The arctangent integral requires a factor two.
+4627,20|17|17.3.1,"Removed the printed nth root in (e), which makes the integral diverge."
+4647,20|17|17.4.10,"The last odd kernel tends to the derivative of log absolute value, not the logarithm."
+4650,20|17|17.4.13,Restored the negative sign in the derivative of principal value.
+4657,20|17|17.5.5,Used dimensionally normalized mollifiers with unit-ball support and distinct statements for local and global norms.
+4659,20|17|17.5.7,Corrected the negative fundamental-solution sign with the stated gradient convention.
+4668,20|18|18.1.7,Used the same colatitude argument for both angular factors.
+4669,20|18|18.1.8,Corrected the Gaussian exponent in the Hermite functions.
+4673,20|18|18.1.12,"Used the construction depicted in the requested figure, numbered Example 13 in this edition."
+4674,20|18|18.2.1,Restored the square on pi in the constant term for x squared.
+4676,20|18|18.2.3,Unshifted families need not be complete on an arbitrary shifted interval. Separated the standard and shifted cases.
+4677,20|18|18.2.4,"Added continuity for pointwise recovery, corrected the strip for e^{ikz} and the imaginary parts of the two last identities."
+4681,20|18|18.2.8,Distinguished the one-sided polynomial extension of B1 from its Fourier values at the jump.
+4682,20|18|18.2.9,Restricted frequencies to 1 through n to avoid the constant mode and aliasing.
+4683,20|18|18.2.10,Separated the zero-endpoint and zero-mean equality cases.
+4685,20|18|18.2.12,Matched coefficient normalization and convolution signs to the expansion. Specified continuity for pointwise identification of the mean limit.
+4687,20|18|18.3.1,"Made transform normalization consistent and asked for derivations where printed signs, imaginary factors and the cosine argument conflict with it."
+4688,20|18|18.3.2,Added regularity and horizontal growth bounds to exclude nonunique solutions with only vertical pointwise decay.
+4689,20|18|18.3.3,Schwartz decay alone need not give analyticity. Included a sufficient exponential moment and retained the question about Schwartz functions.
+4698,20|19|19.1.2,Started the logarithmic sum at 2 to cover negative powers.
+4701,20|19|19.1.5,An arbitrary sequence of multipliers can contain zeros. Qualified the uniqueness claim and retained the unrestricted case for examination.
+4705,20|19|19.2.1,Distinguished the truncated tail from the integral over the full interval.
+4706,20|19|19.2.2,Started the sum with denominator 2k at k=1.
+4708,20|19|19.2.4,The double factorial formula is for even powers.
+4710,20|19|19.2.6,The printed equivalent uses x^t instead of the displayed t^x. Asked students to distinguish the two integrals.
+4711,20|19|19.2.7,Restored the factor n in the gamma identity and made the overly strong error bound a claim to test.
+4716,20|19|19.2.12,Restored alternating signs and endpoint phases in the repeated integration by parts formula.
+4717,20|19|19.2.13,Used smooth cutoffs because sharp truncation can introduce endpoint contributions.
+4718,20|19|19.2.14,Used the signature phase consistent with the leading term.
+4719,20|19|19.2.15,Required smooth localization to exclude spurious boundary terms.
+4726,20|Midterm 2|M2.5,Restored the cotangent missing from the printed Abel sum.
+4728,20|Midterm 2|M2.7,"Retained the printed integral normalization, which is half the usual Bessel function."
+4729,20|Midterm 2|M2.8,Replaced the printed e to minus alpha by e to minus x in the incomplete gamma expansion.
+4749,20|Appendix C|C.2,The printed fixed-cap Gaussian equivalent requires a shrinking cap parameter. Made it a claim to evaluate and stated an isotropy assumption for the physical models.
+4752,20|Appendix C|C.5,Corrected the Gaussian density normalization and clarified relative shell thickness.
+4792,11|1|1.34,Included the point and empty-set cases of the displayed equation.
+4866,11|3|3.35,The scan cuts off the last symbol under the closure bar. Restored B from the open-intersection statement and surrounding exercises.
+4900,11|4|4.17,Required x+y in the domain in the final part.
+4928,11|4|4.45,Injection and continuity alone do not imply a topological embedding when the target dimension is larger. Kept the claim as a test.
+4942,11|4|4.59,The referenced tangent formula has poles. Distinguished the natural domain from excluded points.
+5002,11|6|6.10,Reversed the real coordinate on the second branch of H so it traces the specified boundary.
+5003,11|6|6.11,"The scan also contained 6.12 and 6.13. Moved both into new records. Crop the original 6.11 to [[152,0.6216,0.703]]."
+5051,11|8|8.11,In the first recurrence the printed a_{2n+1} on the right forces a two-cycle contradicting the stated limit. Replaced it by a_{2n-1} to match the preceding pair.
+5119,11|9|9.32,Excluded an undefined quotient at removable common zeros and asked for its interpretation.
+5170,11|11|11.3,Started the projection sum at k=0 so that the first vector is also removed.
+5185,11|11|11.18,The periodic second Bernoulli function has a derivative jump at each integer. Restricted that derivative identity accordingly.
+5212,11|12|12.6,A quotient excluding y_k=x_k cannot control arbitrary values along that slice if assumed at one point only. Distinguished the pointwise and neighborhood hypotheses.
+5217,11|12|12.11,Uniqueness applies to the signed maximum. The absolute directional derivative has two opposite maximizers.
+5224,11|12|12.18,Euler’s differential identity gives homogeneity along positive ray segments. Stated the needed domain qualification and retained the wider converse as a question.
+5246,11|13|13.13,The unqualified extremum claim fails for some odd powers at zero. Asked for the missing case analysis.
+5248,11|13|13.15,A symmetric form alone need not give a bounded section or positive roots. Made positivity on the constraint plane explicit.
+5259,11|14|14.10,"Excluded dimension one, in which a rectifiable interval has positive length."
+5264,11|14|14.15,Specified the first quadrant required by the triangular region. The printed pair of parallel inequalities alone describes an unbounded strip.
+5265,11|15|15.1,The printed vertices and integration limits specify different triangles. Distinguished the two and retained both.
+5278,11|15|15.14,"The source crop includes 15.15. Moved that exercise to a new record. Crop 15.14 to [[445,0.712,0.811]]."
+5291,11|16|16.13,Excluded the automatic equality at z0=0 in the rigidity clause.
+5308,11|16|16.30,Retained the printed full-period integral without its incorrect half-sized answer.
+5311,11|16|16.33,Kept the full real line as printed and omitted the supplied half-line answer.
+5325,11|16|16.47,"Included infinity on the boundary, required a nonreal interior parameter, and distinguished prescribed matching from mapping the triples as sets."
+5331,11|16|16.53,Excluded the zero function from a factorization with a nonzero leading coefficient.
+5333,11|16|16.55,Added analyticity of f on the connected disk for the global identity theorem. Retained the weaker wording as a question.
+5342,5|1|8,Expanded the positive cone axioms into the statement.
+5454,5|4C|6,"The cosine calculation uses x=a, while the source names y=a. Kept both orientations explicitly."
+5499,5|5|41,"The last item on the same page, Chapter 5 exercise 42, now has its own permanent ID."
+5536,5|7|20,Separated Chapter 7 exercise 21 from the end of this page.
+5599,5|10|9,Speeds do not determine directions. The statement requests both travel directions.
+5616,5|10|26,Used degree at most 2n-1 in Hermite interpolation since arbitrary data may include all zeros.
+5633,5|11|8,The unsigned point-to-line distance requires an absolute value.
+5644,5|11|19,The diagram places B on the shorter arc between A and C. The first sentence misidentifies the fixed endpoints.
+5671,5|11|46,Ordinary interpolation error needs distinct nodes.
+5688,5|11|63,"Excluded the linear exponent, which gives the identity for every pair of arguments."
+5690,5|11|65,Strict Bernoulli inequality needs n>1. The case n=1 is listed as equality.
+5698,5|11A|2,"The derivative graph is Figure 31, not the paper-folding diagram printed as Figure 30. Its turning points and signs are included."
+5704,5|11A|8,Jensen’s inequality is strict only if the input points are not all equal.
+5744,5|12A|8,The cycloid relation needs the appropriate inverse-cosine branch away from the first half arch.
+5753,5|13|7,Figure 15 specifies the endpoints and heights. The area is independent of the horizontal peak positions and of the value at zero.
+5794,5|14|3,Part (i) is constant separately on the two components of its domain.
+5796,5|14|5,The second identity requires nonnegative x and an improper integral at zero.
+5806,5|14|15,Reconstructed both variable boundaries in Figure 7.
+5853,5|15|32,Restored parts (c) and (d) from PDF 342 after a page break. Explicit regularity ensures the integrals are defined.
+5856,5|18|1,Part (vii) as printed has no nonempty real domain. Retained the printed expression and allowed a domain objection.
+5867,5|18|12,The source includes the point x=1 in the quotient's domain although the quotient there is undefined.
+5890,5|18|35,Source states a strict inequality even for equal inputs. Restored the equality exception.
+5891,5|18|36,Positive integrable functions can have nonintegrable logarithms. Required a positive lower bound for finite Darboux sums and Riemann integrals.
+5925,5|19|21,Restored the three formulas from PDF 396.
+5927,5|19|23,"Added the necessary nonnegative domain. The left side is even, the right side odd."
+5933,5|19|29,A discontinuous change of parameter may skip part of the curve. Made continuity explicit.
+5940,5|19|36,Tail version of Abel's bound needs bounds for the partial sums beginning at k. Made this explicit.
+5964,5|19A|11,"Specified the width condition depicted in Figure 20, avoiding ambiguity in “just covered”."
+5975,5|20|9,Part (c) uses a limit at zero in the scan despite a general center a. Formulated the local statement at a.
+5982,5|20|16,"Excluded x=-1, where the logarithm and the bound both fail to be defined."
+5992,5|20|26,Made the bound in part (d) uniform on each fixed compact interval as used in part (e).
+6028,5|22|26,Corrected inconsistent a versus b sequence labels in the scan and replaced the circular reference in (e) by the actual preceding assertion.
+6034,5|22|32,Used the stated open interval convention. The example counts in the book are inconsistent with it.
+6043,5|23|8,The strict error estimate requires strict decrease or another nondegeneracy assumption.
+6055,5|23|20,Figure 5 gives alternating triangular lobes of unit height and dyadic bases. The horizontal vertex positions do not affect either requested quantity.
+6078,5|24|13,"Excluded sequences eventually equal to zero, which do not yield uniqueness."
+6091,5|24|26,Expanded the hypotheses of Theorem 3 from PDF 524.
+6103,5|25|7,Added the nonreal-root condition in part (b) since a real root can be simple.
+6104,5|25|8,Included rational coefficients for the inverse rule because the integer-coefficient set need not contain inverses.
+6108,5|25|12,Excluded the degenerate case where all three numbers are zero.
+6140,5|28|3,Replaced the two tables by their full equivalent operation rules.
+6150,5|29|2,The source sketches field verification after defining addition and does not require a full axiom-by-axiom proof.
+6214,0|1|Misc. 2,Trailing zero factorial digits are omitted for uniqueness.
+6215,0|1|Misc. 3,Require a final digit greater than one for a nontrivial expansion to remove the standard ambiguity of finite continued fractions.
+6221,0|2|Examples X 1,Several of Hardy's numbered examples are expositions rather than question sentences. Recast the same examples as direct tasks.
+6224,0|2|Examples X 4,Specified a non-overlapping domain at the switch in the idealized pressure law.
+6248,0|2|Examples XIV 7,Retained the role of the quintic as an illustration of algebraicity. The book explicitly postpones non-solvability by radicals.
+6299,0|3|Examples XX 4,Original converse needs coefficients summing to zero for a fixed origin. Included a test of the unrestricted claim.
+6301,0|3|Examples XX 6,"The two constructed lines may be parallel, so the exceptional configuration is requested separately."
+6322,0|3|Examples XXI 20,The printed ratio for the center uses the reciprocal of the ratio in the displayed locus. Corrected for the displayed modulus convention.
+6335,0|3|Misc. 2,The printed bars mean directed complex vectors. The assertion fails for ordinary lengths.
+6349,0|3|Misc. 16,The coefficient filter requires a primitive root. The unrestricted printed claim is tested separately.
+6363,0|3|Misc. 30,For general parameters the unqualified cycloid claim depends on terminology. Asked explicitly about the generalization.
+6436,0|4|Examples XXIX 9,The printed expansion treats 1 as prime. Both conventions retained explicitly.
+6578,0|5|Misc. 2,The printed claim about arbitrary shifts needs a positive shift. All signs now included.
+6593,0|5|Misc. 17,Corrected first floor coefficient to +1/2 to match the piecewise definition.
+6601,0|5|Misc. 25,"At y=1 the zero endpoint denotes the continuous extension, not a positive root."
+6602,0|5|Misc. 26,At y=1 the zero endpoint denotes the continuous extension of the branch.
+6622,0|6|Examples XLII 2,Restored missing factor 2 in printed derivative.
+6695,0|6|Examples XLVI 33,The printed value need not be attained with both coordinates positive. Coefficient restrictions are now part of the task.
+6720,0|6|Examples XLIX 13,A plus is required before d/c in the substitution for two affine radicals.
+6758,0|6|Examples LIV 12,With x=a cos t and y=b sin t the printed sine-squared integrand needs a quarter-turn shift.
+6765,0|6|Misc. 4,The printed interval includes inputs outside the domain of real arcsine. The second derivative vanishes at zero.
+6823,0|7|Examples LV 12,"Without a nonzero derivative, the conclusion about the Taylor remainder point may fail."
+6935,0|7|Misc. 11,The sign (-1)^n is necessary with Hardy's difference convention.
+6953,0|7|Misc. 29,The original vanishing-Wronskian implication requires an added condition such as analyticity.
+6959,0|7|Misc. 35,The negative sign in the printed arctangent branch contradicts positivity of the integrand.
+6998,0|8|Examples LXX 3,The printed proposed bound fails for small positive m. Included the direct comparison bound and original claim to assess.
+7124,0|9|Examples LXXXIV 6,"The third printed expression does not decay, so this is asked explicitly."
+7131,0|9|Examples LXXXVI 1,At n=6 the upper bound exceeds 2.9. A larger n is allowed.
+7151,0|9|Examples LXXXVII 16,Distinguished multiplicity from distinct roots.
+7162,0|9|Examples LXXXVII 27,With y positive the equations require a sign adjustment for negative x.
+7190,0|9|Examples LXXXIX 8,Printed n=0 term contains log 0. Started at n=1.
+7241,0|9|Misc. 16,Printed negative sign is inconsistent with the argument being greater than one for x>1. Requested direct evaluation.
+7260,0|9|Misc. 35,"Printed comparison appears to reverse the sign of a-b, so the criterion is to be derived."
+7327,0|10|Examples XCV 20,The source has the upper and lower signs reversed.
+7351,0|10|Misc. 1,The exponential factor in the printed expression for the real part appears to have the wrong sign. Asked for direct derivation.
+7559,6|4|Set 241 / 13,The source gives m ≠ 1. Retained this and asked for the exceptional case since m = −1 is also possible.
+7597,6|4|Set 270 / 6,The quartic in the source changes sign inside the interval. Made the complex square-root convention explicit.
+7607,6|4|Set 270 / 16,Stated h → 0+ since the two-sided limit printed in the source has opposite one-sided values for positive and negative h.
+7665,6|6|Set 335 / 3,"The source actually prints 30 ≤ x ≤ 31, beyond the interval of convergence. Kept the numbers and allowed the question to have no such truncation."
+7756,6|8|Set 425 / 17,The printed lower index n = 1 produces division by zero. Began at n = 2.
+7767,6|8|Set 425 / 28,The upper bound in (b) is obscured in the scan. Included arbitrary 0 < c < 1 and the likely special case 1/2.
+7779,6|8|Set 439 / 8,"The printed product starts at ν = 1, missing the factor 1 + x. Corrected the initial index to 0."
+7781,6|9|Set 453 / 2,"The scan prints cos t, independent of n. Retained that literal numerator."
+7783,6|9|Set 453 / 4,The printed Fejér identity lacks the factor 1/2 required by the definition of σ and the normalization in the next problem.
+7786,6|9|Set 462 / 2,Excluded jumps from equality of the function with the Fourier series. Included their behavior as a question.
+7791,6|9|Set 462 / 7,Part (c) requires 7π⁴/720. The scan prints 7π²/720.
+7818,6|10|Set 515 / 6,The source says triangular prism but lists four vertices of a tetrahedron. Used the listed vertices.
+7876,6|Misc. / Ch. 1|23,The printed zero is false for this root limit. Asked for a justified evaluation.
+7877,6|Misc. / Ch. 1|24,The printed zero is false for this odd root limit. Asked for a justified evaluation.
+7917,6|Misc. / Ch. 2|64,"Corrected the factor in part (b) from 2^(n+1) to 2^(2n+1), as verified by part (a)."
+7937,6|Misc. / Ch. 3|84,Added m > −1 because an integral from a fixed positive lower limit need not have the stated power order for m ≤ −1.
+7945,6|Misc. / Ch. 3|92,In (a) the printed denominator x + 1 in the second coefficient is inconsistent with Rodrigues' formula. Corrected it to n + 1.
+7968,6|Misc. / Ch. 4|115,Corrected the printed denominator n + 1 to 2n + 1 in the Legendre norm formula.
+7990,6|Misc. / Ch. 5|137,"Corrected the conic parameter ranges to compare with squared semiaxes, matching the stated denominators."
+7999,6|Misc. / Ch. 5|146,Specified strict monotonicity of positive curvature because circles with constant curvature are otherwise counterexamples.
+8020,6|Misc. / Ch. 6|167,Part (e) really prints x → ∞. Stated the positive-base domain and allowed nonexistence.
+8055,6|Misc. / Ch. 8|202,The scan uses a superscript in the first display and subscripts in the following problem. Covered general coefficients and the printed geometric specialization.
+8164,7|3|Set 214 / 7,"Tangency is permitted, as an ellipse strictly containing the compact circle in its interior can be shrunk."
+8193,7|4|Set 267 / 8,The source omits the factor π in the disk integral. The normalization of J₁ in the same book gives 2πJ₁(r)/r.
+8223,7|5|Set 404 / 1,"With a_ik = ∂x_i/∂p_k, orthogonal coordinates require orthogonal columns. The printed relations use rows and require transposition. Specified positive orientation."
+8227,7|5|Set 418 / 1,The nonzero Hessian determinant gives local invertibility. A global uniqueness assertion would need extra hypotheses.
+8228,7|5|Set 418 / 2,Added a domain requirement since a radial field with nonzero flux through a sphere cannot have a global smooth vector potential there.
+8240,7|5|Set 419 / 12,Solid angle is invariant under deformations avoiding the vertex. The sign 4π in the book requires inward orientation for the vector A−M.
+8242,7|5|Set 419 / 14,Restored the factor 2 multiplying dy in the second display and the full 0 to 2π polar-curve parameter interval.
+8244,7|6|Set 440 / 2,Replaced the geometric central angle by the continuous eccentric anomaly required by Kepler's equation.
+8247,7|6|Set 440 / 5,The printed repulsive force is inconsistent with the combination 1−μ/h². Retained the repulsive problem and asked for comparison with the proposed attractive formulas.
+8262,7|6|Set 461 / 1,Restored the missing factor y in the last term of the printed homogeneous linear equation.
+8282,7|7|Set 517 / 4,Nonexistence across x = 0 requires distinct endpoint heights. Constant curves were omitted in the original wording.
+8319,7|8|Set 570 / 2,"The printed formula uses sine instead of cosecant and fails already at n = 2, m = 1. Repaired the reciprocal."
+8347,7|Misc.|15,Added the nonvanishing hypothesis to the converse for product solutions.
+8349,7|Misc.|17,A regular functional relation is required. The identically zero relation imposes no restriction.
+8350,7|Misc.|18,The mixed term printed with a product of first derivatives was corrected to the mixed second derivative.
+8357,7|Misc.|25,The curvature of a helix requires division by 1 + a² instead of the printed 1 + a. Used unsigned curvature and standard signed torsion.
+8391,7|Misc.|59,The exterior potential in the scan has an erroneous factor 3. Corrected by direct integration.
+8393,7|Misc.|61,The printed attraction formula is a potential. Distinguished both quantities and assumed c>=a for the single-valued radial relation.
+8394,7|Misc.|62,Interpreted the isolated slash in (y-4)/dy as a printing error.
+8397,7|Misc.|65,"Corrected the exponent to 2 with the surface element, equivalent to 3/2 with projected area."
+8435,3|2|14,The original construction uses a complex-valued function. For real-valued maps on an interval this request would be impossible.
+8447,3|2|26,"The text uses linear to mean additive, not real-linear."
+8457,3|3|9,"The target is complex, as in the original example."
+8475,3|4|14,Specified the mesh convention because integrability for refinements of a fixed partition behaves differently.
+8511,3|6|27,The two endpoints of the Fourier interval represent one point. Prescribing different convergence at them would be impossible.
+8617,3|11|8,"The positive three-dimensional measure is that of the surface itself. Surface area is interpreted parametrically, since Hausdorff area would be infinite."
+8820,"8|Part 1, Ch. 4|147",The inverse powers require x nonzero.
+8825,"8|Part 1, Ch. 4|152","Infinity is approached along the ray of z, in particular toward negative infinity for negative real z."
+8828,"8|Part 1, Ch. 4|155",Uses modern signed even Bernoulli numbers in place of the source's positive magnitudes.
+8835,"8|Part 1, Ch. 4|162",Printed 2 as the threshold for log log(a_n)/n. For natural logarithms the correct threshold is log(2). The maximum avoids undefined logarithms when a_n is small.
+8847,"8|Part 1, Ch. 4|174",Added continuity to ensure every starting point reaches the asymptotic regime. Without it the iterates may approach a positive discontinuity.
+8858,"8|Part 1, Ch. 4|184",The exceptional value zero requires an empty finite radical since nonempty finite radicals are nonzero.
+9018,"8|Part 2, Ch. 3|116",The reference to VI 31 has been expanded using the Fourier coefficient identity confirmed by the source solution.
+9022,"8|Part 2, Ch. 3|119",Split separately numbered 119a into its own record from the same original image.
+9091,"8|Part 2, Ch. 4|185",A Riemann integrable function in several variables need not remain Riemann integrable along a line. Upper and lower time integrals cover that case.
+9154,"8|Part 3, Ch. 1|21",The strict last bound requires a nonzero lower coefficient.
+9160,"8|Part 3, Ch. 1|27",The target is the segment joining the two values. The image of a compact region cannot cover a full unbounded line.
+9167,"8|Part 3, Ch. 1|34",Specified A as the denominator product to exclude extraneous factors if some poles coincide.
+9173,"8|Part 3, Ch. 1|40",Zero is excluded because its averages are all one.
+9218,"8|Part 3, Ch. 2|80",Corrected the printed radius condition to pair the smaller inner radius with the larger ellipse for the inverse branch.
+9247,"8|Part 3, Ch. 3|109",Strict positivity corresponds to transverse intersections. A single tangential contact need not destroy set-theoretic star-shapedness.
+9248,"8|Part 3, Ch. 3|110",The source's boundary formulation uses the circle bounding the star-shaped image. Univalence clarifies the orientation and excludes repeated tracing.
+9259,"8|Part 3, Ch. 3|121",Equality occurs if no zero is strictly inside the disk.
+9294,"8|Part 3, Ch. 4|156",The printed condition lambda positive needs lambda greater than one for existence of the positive root and convergence.
+9295,"8|Part 3, Ch. 4|157",Corrected the dummy integration variable in the first formula and used the equivalent ordinary generating function.
+9341,"8|Part 3, Ch. 4|203","Excluded the identically zero limit, where the asserted conclusion need not hold."
+9372,"8|Part 3, Ch. 5|242",Printed 242 gives z0 rather than 1/z0 for this ratio. Asked for the actual limit.
+9392,"8|Part 3, Ch. 5|262","Specified the pole case on the imaginary axis, including starting at zero."
+9424,"8|Part 3, Ch. 6|294",Printed equality alternative requires cancelling the factors at prescribed zeros.
+9425,"8|Part 3, Ch. 6|295",Excluded the automatic equalities at the prescribed zeros.
+9445,"8|Part 3, Ch. 6|315","Reconstructed the force law from Part III, solution 31."
+9447,"8|Part 3, Ch. 6|317",Made the conformal mapping assumption explicit. An arbitrary many-to-one disk map need not preserve starlikeness.
+9448,"8|Part 3, Ch. 6|318","Made injectivity explicit, as required for the conformal image assertion."
+9462,"8|Part 3, Ch. 6|332",Nonconstancy is necessary and was implicit in 332.
+9495,15|1|1.1.25,For n=0 the assertion can fail when the fractional part exceeds one half.
+9530,15|1|1.2.32,The printed numerator uses undeclared a_j. Used the given c_j consistently.
+9538,15|1|1.2.40,The strict lower bounds require n at least 2.
+9583,15|2|2.1.35,The printed arithmetic–geometric mean claim contradicts the invariant product a_n b_n. Asked for a comparison instead.
+9587,15|2|2.1.39,"Separated x=0, where the sequence is constant."
+9636,15|2|2.2.46,"The outer exponent in the supplied scan is p, not n."
+9640,15|2|2.2.50,"Retained tan k as printed, with an optional irrationality-measure fact for the non-elementary radians interpretation."
+9668,15|2|2.3.20,Added positivity to ensure real roots and avoid a zero initial factor.
+9672,15|2|2.3.24,The source repeats 2.3.22 in summation form at 2.3.24. Both IDs retained.
+9714,15|2|2.5.9,"Matching wording at IDs 9714, 9790. Distinct original numbers retained."
+9743,15|2|2.5.38,The printed claim can fail for discontinuous increasing diagonal maps with an upward jump below a. Separated the unrestricted question from the continuous case.
+9749,15|2|2.5.44,The sine has different parity limits. Asked for existence explicitly.
+9787,15|2|2.5.82,The printed statement for arbitrary signed arrays neglects cancellation. Preserved the original as a question and added a sufficient bound.
+9790,15|2|2.5.85,"Matching wording at IDs 9714, 9790. Distinct original numbers retained."
+9790,15|2|2.5.85,Same expression as 2.5.9. Both original exercise IDs retained.
+9917,15|3|3.2.77,The printed first strict sign fails for unit block lengths. Included the equality case.
+9942,15|3|3.3.16,The printed inverse requires unbounded range. Ignored any undefined initial indices.
+9943,15|3|3.4.1,In (f) started at 2 to avoid 0^0 in the first term.
+9955,15|3|3.4.13,Second sum starts at 2 to avoid 0^0.
+9956,15|3|3.4.14,Equal adjacent terms can give zero or equality at the endpoint. Distinguished strict and non-strict monotonicity.
+9979,15|3|3.4.37,"The printed second condition, exact equality for every row, is stronger than necessary. Preserved it as a separate question."
+10028,15|3|3.7.17,"The block criterion characterizes universal preservation, not preservation for just one series."
+10043,15|3|3.7.32,"Corrected the sign of the diagonal correction, counted twice by the two triangles."
+10053,15|3|3.8.5,At k=2 the printed factor vanishes. Specified the nonzero-tail convention for this product.
+10082,15|3|3.8.34,Specified tail convergence to allow isolated zero factors at exceptional parameters.
+10318,14|1|228,"Matching wording at IDs 10318, 10878. Distinct original numbers retained."
+10736,14|2|646,Restored the square in the equation for the orthogonal hyperbolas.
+10878,14|2|788,"Matching wording at IDs 10318, 10878. Distinct original numbers retained."
+11065,14|3|975,"Matching wording at IDs 11065, 11070. Distinct original numbers retained."
+11065,14|3|975,"Same printed function as 980, both source numbers retained."
+11070,14|3|980,"Matching wording at IDs 11065, 11070. Distinct original numbers retained."
+11070,14|3|980,"Same printed function as 975, both source numbers retained."
+11763,14|5|1673,The printed plus sign is retained and the difference from the usual tractrix is noted.
+11988,14|6|1898,The denominator specifies three differentiations. The numerator has been made consistent with it.
+12051,14|6|1961,The point is not regular for the chosen dependent variables. The statement asks which derivatives exist.
+12281,14|7|2191,Outer upper limit corrected to 1 to keep the inner radical real. Printed 2 recorded in the exercise.
+12373,14|7|2283,"Read the damaged upper limit as infinity, consistent with the answer entry."
+12406,14|7|2316,Interpreted the line containing the quadrant bisector as the full line to specify both endpoints.
+12457,14|7|2367,Editorial note. The final sign in the scan is unclear. This reading agrees with the book's result.
+12457,14|7|2367,The damaged sign before the z cubed term is positive according to the book’s flux value.
+12842,14|9|2752,Editorial note. The printed left side lacks the prime and has been read as a derivative in this differential-equations exercise.
+12842,14|9|2752,The derivative mark on the left is restored from the equation type and the answer.
+12912,14|9|2822,Editorial note. The numerator in the scan resembles a letter
+12912,14|9|2822,The numerator is 4 as verified by differentiating the printed solution family.
+13032,14|9|2942,A classical twice differentiable solution at the initial point need not exist. Retained equations without presuming existence.
+13196,14|9|3106,The uniform initial extension and free-end boundary condition are explicit.
+13197,14|9|3107,The two endpoint conditions have been restored from the book's corresponding data.
+13298,0|1|Misc. 19,Specified the nondegenerate case of four rational intersections so the condition cannot hold vacuously.
+13303,0|1|Misc. 24,The generalization needs a stronger hypothesis for composite m. For instance p=4 and m=4 give dependent powers.
+13307,0|1|Misc. 28,Preserved the printed coefficient as a test and corrected 9 to 8 in the proof request by expanding the cubes.
+13336,0|2|Misc. 19,"Corrected a sign in the approximation. The printed x-1 gives a pole in (0,1), while 1-x gives the stated accuracy."
+13341,0|2|Misc. 24,"Restricted the output to the unit line, since a distance between arbitrary points with rational coordinates may be irrational."
+13353,0|8|Misc. 37,The source defines peaks beginning at n=1 but sums from n=0. Converted the assertion to an explicit indexing check.
+13354,0|8|Misc. 38,The first kernel gives -1/2 rather than the printed -1. Converted the assertion to a check.
+13361,7|3|Set 214 / 15,"The equation in 1/l² gives a semiaxis, not the full axis length. Explicitly specified the semiaxis."
+13533,"8|Part 3, Ch. 5|207",Reconstructed from the numbered solution. The exercise page is missing from this scan.
+13534,"8|Part 3, Ch. 5|208",Reconstructed from the numbered solution. The exercise page is missing from this scan.
+13535,"8|Part 3, Ch. 5|209",Reconstructed from the numbered solution. The exercise page is missing from this scan.
+13536,"8|Part 3, Ch. 5|210",Reconstructed from the numbered solution. The exercise page is missing from this scan.
+13537,"8|Part 3, Ch. 5|211",Reconstructed from the numbered solution. The exercise page is missing from this scan.
+13538,"8|Part 3, Ch. 5|212",Reconstructed from the numbered solution. The exercise page is missing from this scan.
+13539,"8|Part 3, Ch. 5|213",Reconstructed from the numbered solution. The exercise page is missing from this scan.
+13540,"8|Part 3, Ch. 5|214",Reconstructed from the numbered solution. The exercise page is missing from this scan.
+13541,"8|Part 3, Ch. 5|215",Reconstructed from the numbered solution. The exercise page is missing from this scan.
+13542,"8|Part 3, Ch. 5|216",Reconstructed from the numbered solution. The exercise page is missing from this scan.

@@ -1,0 +1,36 @@
+{
+  "edition": "Complete",
+  "draft": false,
+  "errors": [],
+  "requests": [],
+  "checks": [
+    {
+      "width": 1120,
+      "count": 13548,
+      "listEntries": 13548,
+      "reachable": true,
+      "formulas": 64736,
+      "scrollableFormulas": 0,
+      "failures": 0,
+      "examples": []
+    },
+    {
+      "width": 390,
+      "count": 13548,
+      "listEntries": 13548,
+      "reachable": true,
+      "formulas": 64736,
+      "scrollableFormulas": 394,
+      "failures": 0,
+      "examples": []
+    }
+  ],
+  "interaction": "all 7 topic flows, range, count, no replacement, exclusion, resume, marks, import and export passed",
+  "archive": [
+    13548,
+    13548,
+    13548,
+    0
+  ],
+  "compatibility": "legacy v1 marks and session, last ID, reconstruction labels, full pool passed"
+}

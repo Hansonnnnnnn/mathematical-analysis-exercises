@@ -1,0 +1,25 @@
+{
+  "source_runs": 727,
+  "numbering_gaps": [],
+  "source_repetitions": [
+    [
+      9714,
+      9790
+    ],
+    [
+      10318,
+      10878
+    ],
+    [
+      11065,
+      11070
+    ]
+  ],
+  "original_IDs_preserved": 13367,
+  "review_notes": 645,
+  "last_id": 13548,
+  "previously_only_images": 7905,
+  "remaining_images": 0,
+  "all_source_page_bounds_valid": true,
+  "unresolved_numeric_references_detected": 0
+}

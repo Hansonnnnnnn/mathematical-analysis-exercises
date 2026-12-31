@@ -1,0 +1,42 @@
+{
+  "count": 13548,
+  "prior": 13367,
+  "previously_edited": 4029,
+  "completed": 9338,
+  "added": 181,
+  "unique_sources": 13548,
+  "image_only": 0,
+  "reconstructed_ids": [
+    13533,
+    13534,
+    13535,
+    13536,
+    13537,
+    13538,
+    13539,
+    13540,
+    13541,
+    13542
+  ],
+  "topics": {
+    "Foundations": 1889,
+    "Topology": 689,
+    "Limits": 1776,
+    "Series": 1847,
+    "Continuity": 847,
+    "Differentiation": 3208,
+    "Integration": 3292
+  },
+  "ratings": {
+    "2": 4986,
+    "1": 574,
+    "4": 1952,
+    "3": 5618,
+    "5": 362,
+    "6": 49,
+    "7": 7
+  },
+  "plain": 242,
+  "formulas": 64736,
+  "html_bytes": 27368591
+}
